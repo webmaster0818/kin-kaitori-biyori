@@ -727,7 +727,7 @@ export const localStores: Record<string, CityStores> = {
     updated: "2026-07-07",
     stores: [
       { name: "大黒屋 枚方市駅前店", chain: "大黒屋", address: "大阪府枚方市岡東町17-5 小澤ビル105号室", postalCode: "573-0032", hours: "9:30〜18:00", closed: "年中無休", access: "京阪本線 枚方市駅2番出口より徒歩2分", tel: "072-861-1030", sourceUrl: "https://shop.e-daikoku.com/info/spot/detail?code=0000000358" },
-      { name: "大黒屋 枚方関西外大前買取センター", chain: "大黒屋", address: "大阪府枚方市都丘町2-6 102", postalCode: "573-1165", hours: "10:30〜19:00", closed: "木曜", tel: "072-896-9548", sourceUrl: "https://shop.e-daikoku.com/info/spot/detail?code=0000000378" },
+      { name: "大黒屋 質枚方関西外大前買取センター", chain: "大黒屋", address: "大阪府枚方市都丘町2-6 102", postalCode: "573-1165", hours: "10:30〜19:00", closed: "木曜", access: "枚方市駅より車で8分", parking: "店舗前に専用無料駐車場2台", tel: "072-896-9548", sourceUrl: "https://shop.e-daikoku.com/info/spot/detail?code=0000000378" },
       { name: "なんぼや くずはモール店", chain: "なんぼや", address: "大阪府枚方市楠葉花園町15-1 くずはモール3F", postalCode: "573-1121", hours: "平日10:00〜20:00／土日祝10:00〜21:00", access: "京阪本線 樟葉駅より徒歩1分", sourceUrl: "https://nanboya.com/shop/osaka/kuzuha-mall-brandshop/" },
       { name: "おたからや 宮之阪駅前店", chain: "おたからや", address: "大阪府枚方市宮之阪2-2-1", postalCode: "573-0022", hours: "10:00〜19:00", closed: "年中無休", access: "京阪交野線 宮之阪駅より徒歩3分", tel: "0120-120-250", sourceUrl: "https://www.otakaraya-shop.jp/miyanosakaten/" },
       { name: "買取大吉 枚方長尾元町店", chain: "買取大吉", address: "大阪府枚方市長尾元町5-21-10", hours: "10:00〜19:00", closed: "年中無休", access: "JR学研都市線 長尾駅より徒歩1分", tel: "0120-117-207", sourceUrl: "https://www.kaitori-daikichi.jp/store/nagaomotomachi/" },
@@ -738,8 +738,8 @@ export const localStores: Record<string, CityStores> = {
     updated: "2026-07-07",
     stores: [
       { name: "買取大吉 八王子店", chain: "買取大吉", address: "東京都八王子市横山町5-10", hours: "10:00～19:00", closed: "年中無休", access: "JR八王子駅より徒歩9分", tel: "0120-381-048", telNote: "総合受付", sourceUrl: "https://www.kaitori-daikichi.jp/store/hachioji/" },
-      { name: "大黒屋 質八王子店", chain: "大黒屋", address: "東京都八王子市中町7-9 中町ビル1F", postalCode: "192-0085", hours: "10:00～19:00", closed: "なし", access: "JR八王子駅北口より徒歩5分", tel: "042-620-5223", sourceUrl: "https://shop.e-daikoku.com/info/spot/detail?code=0000000049" },
-      { name: "大黒屋 高尾狭間買取センター", chain: "大黒屋", address: "東京都八王子市狭間町1455-2 宮田ビル1階", postalCode: "193-0941", hours: "月～金 10:00～17:30／土日祝 10:00～16:00", closed: "なし", access: "京王高尾線 狭間駅より徒歩3分", tel: "042-669-5520", sourceUrl: "https://shop.e-daikoku.com/info/spot/detail?code=0000000259" },
+      { name: "大黒屋 質八王子店", chain: "大黒屋", address: "東京都八王子市中町7-9 中町ビル1F", postalCode: "192-0085", hours: "10:00～19:00", closed: "なし", access: "八王子駅より徒歩5分", tel: "042-620-5223", sourceUrl: "https://shop.e-daikoku.com/info/spot/detail?code=0000000049" },
+      { name: "大黒屋 高尾狭間買取センター", chain: "大黒屋", address: "東京都八王子市狭間町1455-2 宮田ビル1階", postalCode: "193-0941", hours: "月～土 10:00～18:30／日祝 10:00～16:00", closed: "なし", access: "京王高尾線 狭間駅より徒歩3分", tel: "042-669-5520", sourceUrl: "https://shop.e-daikoku.com/info/spot/detail?code=0000000259" },
       { name: "なんぼや 八王子オクトーレ店", chain: "なんぼや", address: "東京都八王子市旭町9-1 八王子オクトーレ8F", postalCode: "192-0083", hours: "10:00～20:00", access: "JR八王子駅北口より徒歩2分", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/shop/tokyo/hachioji-tokyu-brandshop/" },
       { name: "おたからや 八王子オーパ店", chain: "おたからや", address: "東京都八王子市旭町1-12 八王子オーパ1F", postalCode: "192-0083", hours: "10:00～21:00", closed: "年中無休", access: "JR八王子駅直結通路よりすぐ", tel: "0120-518-488", sourceUrl: "https://www.otakaraya.jp/shop/hachioji-opa/" },
     ],
