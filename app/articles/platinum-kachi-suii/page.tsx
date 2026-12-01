@@ -9,7 +9,7 @@ import Image from "next/image";
    USGS Mineral Commodity Summaries 2026、田中貴金属「プラチナの価値」。確認日 2026-11-15。最新値は gold-spot-prices.json（毎朝更新） */
 const TITLE = "プラチナは価値がなくなる？田中貴金属の53年分の価格と需要・供給の公表データで確認";
 const URL = "https://gold-biyori.com/articles/platinum-kachi-suii/";
-const DESC = "プラチナの価値について、田中貴金属の年次価格推移（1973〜2025年）、金との価格の逆転、WPICが公表した2025年の需要・供給、USGSの国別生産量を並べました。将来の価格の予測は行っていません。";
+const DESC = "プラチナは2015年以降、年平均で毎年金を下回り2025年は金の約39%。一方で円建ての年平均は2020年1g 3,114円→2025年6,747円と5年連続で上昇、2025年の需給は1,440kozの供給不足（WPIC）。田中貴金属53年分の公表値で確認。予測はしていません。";
 
 const PT_RETAIL = goldData.tanaka_official.pt_retail_per_g as number;
 const PT_BUY = goldData.tanaka_official.pt_buyback_per_g as number;
@@ -38,7 +38,7 @@ function Schemas() {
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gold-biyori.com/articles/" },
     { "@type": "ListItem", position: 3, name: "プラチナの価値の推移", item: URL },
   ] };
-  const art = { "@context": "https://schema.org", "@type": "Article", headline: TITLE, description: DESC, datePublished: "2026-11-15", dateModified: "2026-11-15",
+  const art = { "@context": "https://schema.org", "@type": "Article", headline: TITLE, description: DESC, datePublished: "2026-11-15", dateModified: "2026-12-01",
     author: { "@type": "Organization", name: "金買取びより編集部" }, publisher: { "@type": "Organization", name: "金買取びより", url: "https://gold-biyori.com" } };
   const faq = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
   return (<>
@@ -80,6 +80,16 @@ export default function PlatinumKachiSuiiPage() {
       <article className="prose">
         <h1 className="text-2xl md:text-3xl font-bold mb-2 !border-none !pb-0 !mt-0">プラチナは価値がなくなるのか — 53年分の価格と需要・供給の公表データ</h1>
         <p className="text-warm-gray text-sm mb-8">公開: 2026年11月15日／最新の価格: {pubLabel}の田中貴金属の公表値（毎朝自動更新）</p>
+
+        <div className="not-prose mb-8 rounded-xl border-2 border-accent/30 bg-white p-5 text-sm leading-relaxed">
+          <p className="font-bold mb-2">公表データでの答え（予測ではなく過去の値）</p>
+          <ul className="space-y-1">
+            <li>・<strong>金との比較では下がった</strong>：年平均でプラチナが金を下回っているのは2015年以降の毎年。2025年はプラチナ 1g 6,747円・金 17,302円で、金の約39%（田中貴金属・税抜の年平均）</li>
+            <li>・<strong>円建ての価格は上がっている</strong>：年平均 2020年 3,114円 → 2025年 6,747円と5年続けて上昇。2025年は1g 12,326円をつけ、1980年の年間最高値 8,240円を初めて上回った</li>
+            <li>・<strong>2025年は需要が供給を上回った</strong>：需要 8,671koz・供給 7,231koz で1,440koz の不足（WPIC 2026年9月公表）。需要の35%は自動車</li>
+          </ul>
+          <p className="mt-2 text-xs text-warm-gray">出典は本文の各表の下に記載（確認日 2026年11月15日）。当サイトは将来の価格を予測していません。</p>
+        </div>
 
         <p>「プラチナは価値がなくなる」という話題について、田中貴金属の<strong>1973〜2025年の年次価格</strong>、WPIC（ワールド・プラチナ・インベストメント・カウンシル）が公表した<strong>2025年の需要・供給</strong>、米国地質調査所（USGS）の<strong>国別生産量</strong>を並べました。当サイトは将来の価格を予測していません。</p>
         <ul>
