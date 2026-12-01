@@ -996,3 +996,12 @@ major都市8のde-thin: 浜松5/姫路5/藤沢5/東大阪5/枚方6/八王子5/�
 - 確認日（updated）は 7/7 のまま: エコリング 岐阜市橋店は eco-ring.com がドメイン全体 403（curl・WebFetch とも。回避せず）で未照合。hirakata と同じ扱い
 - precheck ✅（339頁）・ASP計測リンク 0=0・外部href 6916=6916・表示テキストが変わったのは gifu＋TOP（「12月1日の公表値は未反映」の自動表示）・__next*.txt 0。source 2d85c95 / deploy 803d9bc0da（09:23 push・09:48 本番反映）。Indexing 1件(200)
 - 点検 C3 /author/「監修者」＝「掲載していないもの 執筆者・監修者の個人名…」の否定文脈・Person schema 0＝誤検知（変更なし）
+
+### 2026-12-01 20:00 kwexp（競合ベンチマーク型ページ拡張・ultra-b.jp の queue 初日）: 新規2ページ（queue の空欄を使い切り）
+- 作成: 貴金属 鑑定士(56)→/articles/kikinzoku-kanteishi/・金 ライター 買取(32)→/articles/kin-lighter-kaitori/
+- skip: 金価格 最高値（kin-kakaku-boraku-kako と重複＝年間最高値・2026年の記録期間の最高値を掲載済み）／マン島キャット金貨（Pobjoy 公式に規格なし・2023年12月販売終了）／金 仏具 買取（仏具・金仏壇の金の使い方を公式で確認できず・経産省 403＝要確認）／金 アクセサリー 資産価値（kin-gram-keisan と重複・投資判断の語）。**queue の空欄は0**
+- 一次情報（12/1 確認）: 厚労省 技能検定（133職種・R8.3.3、職種一覧 PDF 001294212＝貴金属・装身具関係は時計修理・貴金属装身具製作）・JAVADA 作業内容／JJA ジュエリーコーディネーター（1997年創設・3級年2回・登録3年19,000円・第53回3級 2027-03-03）／e-Gov 古物営業法 3・12・15条／S.T.Dupont 公式 5製品（素材 真鍮・仕上げ・サイズ・重量・価格）・ダンヒル公式 2製品（真鍮にゴールドプレート）／RE:TANAKA（買取不可：危険物＝ライター、メッキ品。パーツごとに品位特定・貴金属以外の価値は評価しない）
+- 独自: 資格・制度4つを同じ項目で比較した表／デュポンの公式寸法から外形表面積×仮定厚み×密度でめっき層の金の量（日次 json 連動）
+- ⚠️報告のみ: kowareta-kin-kaitori の表「金のライター 着火不良 → 買取可（金部分のみ）」は、RE:TANAKA がライターを危険物として買取不可にしている点と食い違う（出典なしの行・未変更）
+- 内部リンク: metadata +2（kin-lighter-kaitori=product・kikinzoku-kanteishi=howto）、relatedSlugs 追加 k24gp-toha・kin-mekki-mikata・kowareta-kin-kaitori→kin-lighter-kaitori、kin-nisemono-mikata・kin-kaitori-hajimete→kikinzoku-kanteishi。sitemap 153
+- trust-audit check_page 2頁とも指摘0・precheck ✅全項目OK（341頁）・scaled-content-lint 違反0・heading-lint 該当0・ASP計測リンク 0。本番 200・h1 一致（20:17）。Indexing は未送信（親が実施）。source d646ec8 / deploy e260bf0e63
