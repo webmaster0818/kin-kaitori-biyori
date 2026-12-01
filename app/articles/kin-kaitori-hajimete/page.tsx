@@ -246,7 +246,7 @@ export default function KinKaitoriHajimetePage() {
         <ExpertQA category="howto" />
         <RelatedArticles
           currentSlug="kin-kaitori-hajimete"
-          relatedSlugs={["hikakaku-kin-kaitori-kuchikomi", "k24-kaitori", "kinseido-kaitori-guide", "k22-kaitori", "kin-takaku-uru", "kaitori-houhou-hikaku", "kin-kaitori-sagi", "kin-kaitori-souba", "daikichi-vs-nanboya", "tentou-vs-takuhai", "tokyo-kin-kaitori", "kin-necklace-kaitori", "kin-yubiwa-kaitori", "kin-bracelet-kaitori", "ueda-kin-kaitori"]}
+          relatedSlugs={["kikinzoku-kanteishi", "hikakaku-kin-kaitori-kuchikomi", "k24-kaitori", "kinseido-kaitori-guide", "k22-kaitori", "kin-takaku-uru", "kaitori-houhou-hikaku", "kin-kaitori-sagi", "kin-kaitori-souba", "daikichi-vs-nanboya", "tentou-vs-takuhai", "tokyo-kin-kaitori", "kin-necklace-kaitori", "kin-yubiwa-kaitori", "kin-bracelet-kaitori", "ueda-kin-kaitori"]}
         />
 
         <h2>まとめ</h2>
