@@ -747,10 +747,10 @@ export const localStores: Record<string, CityStores> = {
   "gifu-kin-kaitori": {
     updated: "2026-07-07",
     stores: [
-      { name: "買取大吉 岐阜早田大通店", chain: "買取大吉", address: "岐阜県岐阜市早田大通1-35-1 松栄ビルC号室", access: "岐阜バス「忠節」バス停徒歩1分", sourceUrl: "https://www.kaitori-daikichi.jp/store/sodenodori/" },
-      { name: "買取大吉 岐阜柳津店", chain: "買取大吉", address: "岐阜県岐阜市柳津町丸野1-71-1", postalCode: "501-6115", hours: "10:00～19:00", closed: "年中無休", tel: "0120-755-025", sourceUrl: "https://www.kaitori-daikichi.jp/store/ct-gifu/" },
-      { name: "おたからや 加納城東店", chain: "おたからや", address: "岐阜県岐阜市東明見町11番地 エレガンシア21 1F", tel: "058-227-3975", sourceUrl: "https://www.otakaraya.jp/shop/gifu/gifu_shi/" },
-      { name: "おたからや 長良店", chain: "おたからや", address: "岐阜県岐阜市福光東2-7-25", access: "岐阜バス「長良上天神」より徒歩2分", tel: "058-377-3892", sourceUrl: "https://www.otakaraya.jp/shop/gifu/gifu_shi/" },
+      { name: "買取大吉 岐阜早田大通店", chain: "買取大吉", address: "岐阜県岐阜市早田大通1-35-1 松栄ビルC号室", hours: "10:00〜18:00", closed: "金曜日", access: "バス停「忠節橋」から徒歩2分", tel: "0120-928-816", sourceUrl: "https://www.kaitori-daikichi.jp/store/sodenodori/" },
+      { name: "買取大吉 岐阜柳津店", chain: "買取大吉", address: "岐阜県岐阜市柳津町丸野1-71-1", postalCode: "501-6115", hours: "10:00～19:00", closed: "年中無休", access: "カラフルタウン岐阜より徒歩4分・岐阜県道154号笠松墨俣線沿い", tel: "058-325-9776", sourceUrl: "https://www.kaitori-daikichi.jp/store/ct-gifu/" },
+      { name: "おたからや 加納城東店", chain: "おたからや", address: "岐阜県岐阜市東明見町11番地 エレガンシア21 1F", postalCode: "500-8436", hours: "10:00〜17:30", closed: "火曜日・水曜日", access: "名鉄名古屋本線 茶所駅から徒歩10分", tel: "058-227-3975", sourceUrl: "https://www.otakaraya-shop.jp/kanojoto/" },
+      { name: "おたからや 長良店", chain: "おたからや", address: "岐阜県岐阜市福光東2-7-25", postalCode: "502-0813", hours: "10:00〜17:00", closed: "年中無休", access: "岐阜バス「長良上天神」より徒歩2分", tel: "058-377-3892", sourceUrl: "https://www.otakaraya-shop.jp/nagara/" },
       { name: "エコリング 岐阜市橋店", chain: "エコリング", address: "岐阜県岐阜市市橋1-14-11 河合ビル1階", hours: "11:00～18:30", closed: "水曜・年末年始", access: "JR西岐阜駅より徒歩6分", tel: "0120-387-850", sourceUrl: "https://www.eco-ring.com/shop/gifu" },
     ],
   },
