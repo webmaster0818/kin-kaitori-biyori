@@ -755,12 +755,12 @@ export const localStores: Record<string, CityStores> = {
     ],
   },
   "fukuyama-kin-kaitori": {
-    updated: "2026-07-07",
+    updated: "2026-12-02",
     stores: [
-      { name: "ザ・ゴールド 福山東店", chain: "ザ・ゴールド", address: "広島県福山市手城町4丁目6-4", postalCode: "721-0966", hours: "10:00～18:00", closed: "年中無休（一部除く）", access: "JR東福山駅より徒歩15分、国道2号線沿い", tel: "084-973-2422", sourceUrl: "https://www.the-gold.jp/shop/okayamahiroshima/23.html" },
-      { name: "ザ・ゴールド 福山神辺店", chain: "ザ・ゴールド", address: "広島県福山市神辺町川南813-8", postalCode: "720-2124", hours: "10:00～18:00", closed: "年中無休（一部除く）", access: "国道182号線沿い", tel: "084-966-3895", sourceUrl: "https://www.the-gold.jp/shop/okayamahiroshima/21.html" },
-      { name: "おたからや 天満屋福山ポートプラザ店", chain: "おたからや", address: "広島県福山市入船町3丁目1-25 天満屋福山ポートプラザ1階", postalCode: "720-0801", hours: "9:00～19:00", closed: "年中無休", tel: "0120-555-600", sourceUrl: "https://www.otakaraya.jp/shop/fukuyama-portplaza/" },
-      { name: "エコリング 福山南蔵王店", chain: "エコリング", address: "広島県福山市南蔵王町3丁目8-30", postalCode: "721-0973", hours: "11:00～18:30", closed: "水曜・年末年始", tel: "0120-594-850", sourceUrl: "https://www.eco-ring.com/shop/hiroshima/fukuyama/fukuyamaminamizaou" },
+      { name: "ザ・ゴールド 福山東店", chain: "ザ・ゴールド", address: "広島県福山市手城町4丁目6-4", postalCode: "721-0966", hours: "10:00～18:00", closed: "年中無休（一部夏季・年末年始は除く）", access: "JR東福山駅より徒歩15分、国道2号線沿い", parking: "5台", tel: "084-973-2422", sourceUrl: "https://www.the-gold.jp/shop/okayamahiroshima/23.html" },
+      { name: "ザ・ゴールド 福山神辺店", chain: "ザ・ゴールド", address: "広島県福山市神辺町川南813-8", postalCode: "720-2124", hours: "10:00～18:00", closed: "年中無休（一部夏季・年末年始は除く）", access: "国道182号線沿い", parking: "ドコモショップ神辺店・キングファミリー神辺川南店と共同", tel: "084-966-3895", sourceUrl: "https://www.the-gold.jp/shop/okayamahiroshima/21.html" },
+      { name: "おたからや 天満屋福山ポートプラザ店", chain: "おたからや", address: "広島県福山市入船町3丁目1-25 天満屋福山ポートプラザ1階", postalCode: "720-0801", hours: "10:00～21:00", closed: "年中無休（年末年始は除く）", access: "各路線バス「新橋」バス停より徒歩すぐ", parking: "施設併設の駐車場（建物直結・無料）", tel: "0120-555-600", sourceUrl: "https://www.otakaraya.jp/shop/fukuyama-portplaza/" },
+      { name: "エコリング 福山南蔵王店", chain: "エコリング", address: "広島県福山市南蔵王町3丁目8-30", postalCode: "721-0973", hours: "11:00～18:30", closed: "水曜日・年末年始", access: "東福山駅より徒歩20分", parking: "敷地内無料駐車場4台", tel: "0120-594-850", sourceUrl: "https://www.eco-ring.com/shop/hiroshima/fukuyama/fukuyamaminamizaou" },
     ],
   },
 };
