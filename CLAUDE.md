@@ -1005,3 +1005,10 @@ major都市8のde-thin: 浜松5/姫路5/藤沢5/東大阪5/枚方6/八王子5/�
 - ⚠️報告のみ: kowareta-kin-kaitori の表「金のライター 着火不良 → 買取可（金部分のみ）」は、RE:TANAKA がライターを危険物として買取不可にしている点と食い違う（出典なしの行・未変更）
 - 内部リンク: metadata +2（kin-lighter-kaitori=product・kikinzoku-kanteishi=howto）、relatedSlugs 追加 k24gp-toha・kin-mekki-mikata・kowareta-kin-kaitori→kin-lighter-kaitori、kin-nisemono-mikata・kin-kaitori-hajimete→kikinzoku-kanteishi。sitemap 153
 - trust-audit check_page 2頁とも指摘0・precheck ✅全項目OK（341頁）・scaled-content-lint 違反0・heading-lint 該当0・ASP計測リンク 0。本番 200・h1 一致（20:17）。Indexing は未送信（親が実施）。source d646ec8 / deploy e260bf0e63
+
+### 2026-12-02 朝ルーチン: fukuyama（福山）掲載4店を公式店舗ページで照合 → おたからやの営業時間を訂正・確認日 7/7→12/2
+- 選定: 確認日 7/4〜7/7 で未照合の最後の1地域＝fukuyama（hirakata・gifu はエコリング 403、hachioji はおたからや八王子オーパの判断待ちで 7/7 据え置き）
+- 訂正: ①おたからや 天満屋福山ポートプラザ店（otakaraya.jp/shop/fukuyama-portplaza/）営業時間 9:00～19:00（＝電話受付時間）→店舗表の「10:00～21:00」、定休「年中無休」→「年中無休（年末年始は除く）」、アクセス「各路線バス『新橋』バス停より徒歩すぐ」・駐車場「施設併設（建物直結・無料）」を追加 ②ザ・ゴールド 福山東店（/shop/okayamahiroshima/23.html）・福山神辺店（/21.html）定休「年中無休（一部除く）」→公式「年中無休(一部夏季・年末年始は除く)」、駐車場（東店 5台／神辺店 ドコモショップ神辺店・キングファミリー神辺川南店と共同）を追加。〒・住所・10:00～18:00・TEL は一致 ③エコリング 福山南蔵王店: **今日は eco-ring.com が 200 で取得できた**（hirakata・gifu では 403 だった）→〒721-0973・11:00～18:30・水曜日・年末年始・0120-594-850 一致、アクセス「東福山駅 徒歩20分」・敷地内無料駐車場4台を追加
+- 全4店を照合できたため updated 7/7→2026-12-02、dateModified 06-05→12-02、sitemap lastmod 12-02
+- precheck ✅全項目OK（341頁）・ASP計測リンク 0・__next*.txt 0・表示テキストが変わったのは fukuyama＋TOP（11:05 前の「12月2日の公表値は未反映」自動表示）のみ。source 5c5135c / deploy ca66d7f51e（09:25 push）
+- 次: エコリングが取得できる日に hirakata（枚方店）・gifu（岐阜市橋店）を照合すれば、両地域の確認日を進められる（hirakata は他5店 11/29 照合済み、gifu は他4店 12/1 照合済み）。hachioji はオーパの判断待ち
