@@ -61,12 +61,12 @@ function ArticleSchema() {
   const articleData = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "名古屋の金・ブランド買取｜栄生・近鉄名古屋・本陣・ささしまライブ 駅別の店舗と徒歩分【2026年10月】",
+    headline: "名古屋の金・ブランド買取｜栄生・近鉄名古屋・本陣・ささしまライブ 駅別の店舗と徒歩分【2026年12月】",
     datePublished: "2026-04-24",
     dateModified: "2026-11-20",
     author: { "@type": "Organization", name: "金買取びより" },
     publisher: { "@type": "Organization", name: "金買取びより", url: "https://gold-biyori.com" },
-    description: "栄生駅は徒歩5分に買取大吉（金・宝石・ブランド品）、近鉄名古屋駅は正面出口徒歩1分になんぼや、ささしまライブ駅は直線約470mにおたからや。本陣駅は徒歩6分にエコリング（金・宝石・ブランド）。駅別に金・宝石・ブランドの買取店を公式で確認（2026年11月20日）。",
+    description: "栄生駅は徒歩5分に買取大吉（金・宝石・ブランド品）、近鉄名古屋駅は正面出口徒歩1分になんぼや、ささしまライブ駅は直線約470mにおたからや。本陣駅は徒歩6分にエコリング（金・宝石・ブランド）。駅別に金・宝石・ブランドの買取店を公式で確認（2026年12月2日）。",
   };
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleData) }} />;
 }
@@ -75,9 +75,9 @@ const [, _pm, _pd] = goldData.date.split("-").map(Number);
 const priceDateJa = `2026年${_pm}月${_pd}日`;
 
 export const metadata: Metadata = {
-  title: "名古屋の金・ブランド買取｜栄生・近鉄名古屋・本陣・ささしまライブ 駅別の店舗と徒歩分【2026年10月】",
+  title: "名古屋の金・ブランド買取｜栄生・近鉄名古屋・本陣・ささしまライブ 駅別の店舗と徒歩分【2026年12月】",
   description:
-    "栄生駅は徒歩5分に買取大吉（金・宝石・ブランド品）、近鉄名古屋駅は正面出口徒歩1分になんぼや、ささしまライブ駅は直線約470mにおたからや。本陣駅は徒歩6分にエコリング（金・宝石・ブランド）。駅別に金・宝石・ブランドの買取店を公式で確認（2026年11月20日）。",
+    "栄生駅は徒歩5分に買取大吉（金・宝石・ブランド品）、近鉄名古屋駅は正面出口徒歩1分になんぼや、ささしまライブ駅は直線約470mにおたからや。本陣駅は徒歩6分にエコリング（金・宝石・ブランド）。駅別に金・宝石・ブランドの買取店を公式で確認（2026年12月2日）。",
   robots: { index: true, follow: true },
   alternates: { canonical: "https://gold-biyori.com/articles/nagoya-kin-kaitori/" },
 };
@@ -118,7 +118,7 @@ export default function NagoyaKinKaitoriPage() {
         </div>
 
         <article className="prose">
-        <h1 className="text-2xl md:text-3xl font-bold mb-2 !border-none !pb-0 !mt-0">名古屋の金・ブランド買取｜栄生・近鉄名古屋・本陣・ささしまライブ 駅別の店舗と徒歩分【2026年10月】</h1>
+        <h1 className="text-2xl md:text-3xl font-bold mb-2 !border-none !pb-0 !mt-0">名古屋の金・ブランド買取｜栄生・近鉄名古屋・本陣・ささしまライブ 駅別の店舗と徒歩分【2026年12月】</h1>
         <p className="text-warm-gray text-sm mb-8">最終更新: {priceDateJa}（相場は毎朝自動更新）</p>
 
         <div className="bg-white border-2 border-accent/30 rounded-xl p-5 md:p-6 mb-6 not-prose">
@@ -144,8 +144,8 @@ export default function NagoyaKinKaitoriPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-warm-gray mt-2">○＝各店の公式店舗ページの買取品目に載っているもの（2026年11月20日確認）。出典：<a href="https://www.otakaraya-shop.jp/taiko/" target="_blank" rel="noopener noreferrer nofollow">おたからや マックスバリュ太閤店</a>／<a href="https://www.eco-ring.com/shop/aichi/nagoya-nakamura/nagoyanakamura" target="_blank" rel="noopener noreferrer nofollow">エコリング 名古屋中村店</a>／<a href="https://www.kaitori-daikichi.jp/store/nakamura-sako/" target="_blank" rel="noopener noreferrer nofollow">買取大吉 中村栄生店</a></p>
-          <p className="text-xs text-warm-gray mt-3">各社の公式店舗ページの表記（2026年11月7日に全店を再確認。ささしまライブ・本陣・栄生の3店は11月20日に再確認。それ以前の確認日は下の早見表の出典欄）。ほかの駅は<a href="#stations" className="text-accent-dark underline">駅別早見表</a>へ。</p>
+          <p className="text-xs text-warm-gray mt-2">○＝各店の公式店舗ページの買取品目に載っているもの（2026年12月2日確認）。出典：<a href="https://www.otakaraya-shop.jp/taiko/" target="_blank" rel="noopener noreferrer nofollow">おたからや マックスバリュ太閤店</a>／<a href="https://www.eco-ring.com/shop/aichi/nagoya-nakamura/nagoyanakamura" target="_blank" rel="noopener noreferrer nofollow">エコリング 名古屋中村店</a>／<a href="https://www.kaitori-daikichi.jp/store/nakamura-sako/" target="_blank" rel="noopener noreferrer nofollow">買取大吉 中村栄生店</a></p>
+          <p className="text-xs text-warm-gray mt-3">各社の公式店舗ページの表記（2026年11月7日に全店を再確認。ささしまライブ・本陣・栄生の3店と近鉄名古屋駅のなんぼや 名古屋サンロード店は12月2日に再確認。それ以前の確認日は下の早見表の出典欄）。ほかの駅は<a href="#stations" className="text-accent-dark underline">駅別早見表</a>へ。</p>
         </div>
 
         <div className="bg-gold-bg border-2 border-accent/30 rounded-xl p-5 md:p-6 mb-8 not-prose">
