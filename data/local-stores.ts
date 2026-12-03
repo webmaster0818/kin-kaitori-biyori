@@ -724,34 +724,33 @@ export const localStores: Record<string, CityStores> = {
     ],
   },
   "hirakata-kin-kaitori": {
-    updated: "2026-07-07",
+    updated: "2026-11-29",
     stores: [
       { name: "大黒屋 枚方市駅前店", chain: "大黒屋", address: "大阪府枚方市岡東町17-5 小澤ビル105号室", postalCode: "573-0032", hours: "9:30〜18:00", closed: "年中無休", access: "京阪本線 枚方市駅2番出口より徒歩2分", tel: "072-861-1030", sourceUrl: "https://shop.e-daikoku.com/info/spot/detail?code=0000000358" },
       { name: "大黒屋 質枚方関西外大前買取センター", chain: "大黒屋", address: "大阪府枚方市都丘町2-6 102", postalCode: "573-1165", hours: "10:30〜19:00", closed: "木曜", access: "枚方市駅より車で8分", parking: "店舗前に専用無料駐車場2台", tel: "072-896-9548", sourceUrl: "https://shop.e-daikoku.com/info/spot/detail?code=0000000378" },
       { name: "なんぼや くずはモール店", chain: "なんぼや", address: "大阪府枚方市楠葉花園町15-1 くずはモール3F", postalCode: "573-1121", hours: "平日10:00〜20:00／土日祝10:00〜21:00", access: "京阪本線 樟葉駅より徒歩1分", sourceUrl: "https://nanboya.com/shop/osaka/kuzuha-mall-brandshop/" },
       { name: "おたからや 宮之阪駅前店", chain: "おたからや", address: "大阪府枚方市宮之阪2-2-1", postalCode: "573-0022", hours: "10:00〜19:00", closed: "年中無休", access: "京阪交野線 宮之阪駅より徒歩3分", tel: "0120-120-250", sourceUrl: "https://www.otakaraya-shop.jp/miyanosakaten/" },
       { name: "買取大吉 枚方長尾元町店", chain: "買取大吉", address: "大阪府枚方市長尾元町5-21-10", hours: "10:00〜19:00", closed: "年中無休", access: "JR学研都市線 長尾駅より徒歩1分", tel: "0120-117-207", sourceUrl: "https://www.kaitori-daikichi.jp/store/nagaomotomachi/" },
-      { name: "エコリング 枚方店", chain: "エコリング", address: "大阪府枚方市大垣内町1-1-3 阪本ビル1階102号室", hours: "11:00〜18:30", access: "京阪本線 枚方市駅南出口より徒歩約3分", tel: "072-807-6731", sourceUrl: "https://www.eco-ring.com/shop/osaka/hirakata" },
+      { name: "エコリング 枚方店", chain: "エコリング", address: "大阪府枚方市大垣内町1丁目1番3号", postalCode: "573-0027", hours: "11:00〜18:30", closed: "毎週水曜日・年末年始", access: "枚方市駅から徒歩約4分", tel: "0120-850-041", sourceUrl: "https://www.eco-ring.com/shop/osaka/hirakata/hirakata" },
     ],
   },
   "hachioji-kin-kaitori": {
-    updated: "2026-07-07",
+    updated: "2026-12-03",
     stores: [
       { name: "買取大吉 八王子店", chain: "買取大吉", address: "東京都八王子市横山町5-10", hours: "10:00～19:00", closed: "年中無休", access: "JR八王子駅より徒歩9分", tel: "0120-381-048", telNote: "総合受付", sourceUrl: "https://www.kaitori-daikichi.jp/store/hachioji/" },
-      { name: "大黒屋 質八王子店", chain: "大黒屋", address: "東京都八王子市中町7-9 中町ビル1F", postalCode: "192-0085", hours: "10:00～19:00", closed: "なし", access: "八王子駅より徒歩5分", tel: "042-620-5223", sourceUrl: "https://shop.e-daikoku.com/info/spot/detail?code=0000000049" },
-      { name: "大黒屋 高尾狭間買取センター", chain: "大黒屋", address: "東京都八王子市狭間町1455-2 宮田ビル1階", postalCode: "193-0941", hours: "月～土 10:00～18:30／日祝 10:00～16:00", closed: "なし", access: "京王高尾線 狭間駅より徒歩3分", tel: "042-669-5520", sourceUrl: "https://shop.e-daikoku.com/info/spot/detail?code=0000000259" },
+      { name: "大黒屋 質八王子買取センター", chain: "大黒屋", address: "東京都八王子市中町7-9 中町ビル1F", postalCode: "192-0085", hours: "10:00～19:00", closed: "なし", access: "八王子駅より徒歩5分", tel: "042-620-5223", sourceUrl: "https://shop.e-daikoku.com/info/spot/detail?code=0000000049" },
+      { name: "大黒屋 質高尾狭間買取センター", chain: "大黒屋", address: "東京都八王子市狭間町1455-2 宮田ビル1階", postalCode: "193-0941", hours: "月～土 10:00～18:30／日祝 10:00～16:00", closed: "なし", access: "京王高尾線 徒歩3分", tel: "042-669-5520", sourceUrl: "https://shop.e-daikoku.com/info/spot/detail?code=0000000259" },
       { name: "なんぼや 八王子オクトーレ店", chain: "なんぼや", address: "東京都八王子市旭町9-1 八王子オクトーレ8F", postalCode: "192-0083", hours: "10:00～20:00", access: "JR八王子駅北口より徒歩2分", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/shop/tokyo/hachioji-tokyu-brandshop/" },
-      { name: "おたからや 八王子オーパ店", chain: "おたからや", address: "東京都八王子市旭町1-12 八王子オーパ1F", postalCode: "192-0083", hours: "10:00～21:00", closed: "年中無休", access: "JR八王子駅直結通路よりすぐ", tel: "0120-518-488", sourceUrl: "https://www.otakaraya.jp/shop/hachioji-opa/" },
     ],
   },
   "gifu-kin-kaitori": {
-    updated: "2026-07-07",
+    updated: "2026-12-01",
     stores: [
       { name: "買取大吉 岐阜早田大通店", chain: "買取大吉", address: "岐阜県岐阜市早田大通1-35-1 松栄ビルC号室", hours: "10:00〜18:00", closed: "金曜日", access: "バス停「忠節橋」から徒歩2分", tel: "0120-928-816", sourceUrl: "https://www.kaitori-daikichi.jp/store/sodenodori/" },
       { name: "買取大吉 岐阜柳津店", chain: "買取大吉", address: "岐阜県岐阜市柳津町丸野1-71-1", postalCode: "501-6115", hours: "10:00～19:00", closed: "年中無休", access: "カラフルタウン岐阜より徒歩4分・岐阜県道154号笠松墨俣線沿い", tel: "058-325-9776", sourceUrl: "https://www.kaitori-daikichi.jp/store/ct-gifu/" },
       { name: "おたからや 加納城東店", chain: "おたからや", address: "岐阜県岐阜市東明見町11番地 エレガンシア21 1F", postalCode: "500-8436", hours: "10:00〜17:30", closed: "火曜日・水曜日", access: "名鉄名古屋本線 茶所駅から徒歩10分", tel: "058-227-3975", sourceUrl: "https://www.otakaraya-shop.jp/kanojoto/" },
       { name: "おたからや 長良店", chain: "おたからや", address: "岐阜県岐阜市福光東2-7-25", postalCode: "502-0813", hours: "10:00〜17:00", closed: "年中無休", access: "岐阜バス「長良上天神」より徒歩2分", tel: "058-377-3892", sourceUrl: "https://www.otakaraya-shop.jp/nagara/" },
-      { name: "エコリング 岐阜市橋店", chain: "エコリング", address: "岐阜県岐阜市市橋1-14-11 河合ビル1階", hours: "11:00～18:30", closed: "水曜・年末年始", access: "JR西岐阜駅より徒歩6分", tel: "0120-387-850", sourceUrl: "https://www.eco-ring.com/shop/gifu" },
+      { name: "エコリング 岐阜市橋店", chain: "エコリング", address: "岐阜県岐阜市市橋1-14-11", postalCode: "500-8381", hours: "11:00～18:30", closed: "年末年始・毎週水曜日", access: "西岐阜駅から徒歩8分・バス停「市橋4丁目」から徒歩2分", parking: "専用駐車場5台", tel: "0120-387-850", sourceUrl: "https://www.eco-ring.com/shop/gifu/gifushi/gifuichihashi" },
     ],
   },
   "fukuyama-kin-kaitori": {
