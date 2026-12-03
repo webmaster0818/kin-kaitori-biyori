@@ -1012,3 +1012,9 @@ major都市8のde-thin: 浜松5/姫路5/藤沢5/東大阪5/枚方6/八王子5/�
 - 全4店を照合できたため updated 7/7→2026-12-02、dateModified 06-05→12-02、sitemap lastmod 12-02
 - precheck ✅全項目OK（341頁）・ASP計測リンク 0・__next*.txt 0・表示テキストが変わったのは fukuyama＋TOP（11:05 前の「12月2日の公表値は未反映」自動表示）のみ。source 5c5135c / deploy ca66d7f51e（09:25 push・09:54 本番反映を確認）
 - 次: エコリングが取得できる日に hirakata（枚方店）・gifu（岐阜市橋店）を照合すれば、両地域の確認日を進められる（hirakata は他5店 11/29 照合済み、gifu は他4店 12/1 照合済み）。hachioji はオーパの判断待ち
+
+### 2026-12-03 朝ルーチン（12/2 宣言の既定案・回答なし＝実行）: 八王子オーパを外す／kin-toushin 1540 を鮮度点検から除外／枚方・岐阜のエコリング照合
+- hachioji: おたからや 八王子オーパ店 /shop/hachioji-opa/ は 12/3 も 404。公式の八王子市一覧（otakaraya.jp/shop/tokyo/hachioji_shi/）11店に無く、旭町1-12 の住所も無し → data/local-stores.ts から外した（5→4店。ページ本文に件数・N選・この店へのリンクは無し＝店舗表の件数が自動で4に）。残り4店を 12/3 に公式で再照合: 大吉 八王子店・なんぼや 八王子オクトーレ店 一致、大黒屋2店は公式店名「大黒屋 質八王子買取センター」「大黒屋 質高尾狭間買取センター」に、高尾狭間のアクセスは公式どおり「京王高尾線 徒歩3分」（駅名の記載なし）。updated 7/7→12-03・dateModified 12-03
+- kin-toushin-hiyou-hikaku: ページ本文の値は変えていない。07:00 点検（workspace/daily-site-check.py の鮮度④＝サンプルページ内の「時点/現在」の最新日付が3日超で警告）に、ページ単位で鮮度④だけ外す `FRESH_SKIP = {"gold-biyori.com": ["/articles/kin-toushin-hiyou-hikaku/"]}` を追加（他の点検は継続。バックアップ daily-site-check.py.bak-2026-12-03）
+- hirakata・gifu: 今日は eco-ring.com が 200。①エコリング 枚方店（/shop/osaka/hirakata/hirakata）TEL 072-807-6731→0120-850-041、住所 公式表記「大垣内町1丁目1番3号」（ビル名は公式に記載なし）・〒573-0027、定休「毎週水曜日・年末年始」を追加、アクセス「京阪本線 枚方市駅南出口より徒歩約3分」→「枚方市駅から徒歩約4分」 ②エコリング 岐阜市橋店（/shop/gifu/gifushi/gifuichihashi）アクセス「JR西岐阜駅より徒歩6分」→「西岐阜駅から徒歩8分・バス停『市橋4丁目』から徒歩2分」、〒500-8381・専用駐車場5台を追加、住所のビル名（公式に記載なし）を外す、定休を公式順に。全店照合済みになったので updated 7/7→ hirakata 2026-11-29・gifu 2026-12-01（＝他店を照合した日。古い方に合わせた）。**確認日 7/4〜7/7 の地域は 0 件に**
+- precheck ✅全項目OK（341頁）・ASP計測リンク 0・表示テキストが変わったのは hachioji・hirakata・gifu・TOP・nagoya（nagoya は 12/2 13:54 の 5a715d1 が未デプロイだった分）。source 0b228a3 / deploy 646b43a2cd（09:22 push）
