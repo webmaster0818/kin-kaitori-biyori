@@ -144,7 +144,7 @@ export default function GosokuiKinenKinkaPage() {
         </ul>
         <p className="text-sm text-warm-gray">確認日: 2026年12月7日。価格は毎日変動します。お取引の前に、各社の最新情報をご確認ください。</p>
 
-        <RelatedArticles currentSlug="gosokui-kinen-kinka" relatedSlugs={["gozaii60-kinen-kinka", "kinka-kaitori-guide", "myakumyaku-kinka", "kin-baikyaku-mynumber", "kin-souzoku-baikyaku"]} />
+        <RelatedArticles currentSlug="gosokui-kinen-kinka" relatedSlugs={["goseikon-kinen-kinka", "gozaii60-kinen-kinka", "kinka-kaitori-guide", "myakumyaku-kinka", "kin-baikyaku-mynumber", "kin-souzoku-baikyaku"]} />
       </article>
     </div>
   </>);
