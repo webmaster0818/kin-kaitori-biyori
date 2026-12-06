@@ -1044,3 +1044,11 @@ major都市8のde-thin: 浜松5/姫路5/藤沢5/東大阪5/枚方6/八王子5/�
 - 独自: 額面・販売価格と含まれる金・銀の値の比較（長野5千円銀貨・御在位60年1万円銀貨は銀の値が額面を下回る）、平成/令和の御即位記念金貨の比較、200万円以下の枚数（日次）
 - 内部リンク: metadata +5、kinka-kaitori-guide の記念金貨表3行をリンク化＋relatedSlugs +5、koban-kachi・silver-kaitori の relatedSlugs に ichien-ginka 等。sitemap 158（新規5頁 lastmod 2026-12-07）
 - trust-audit check_page 5頁とも指摘0・precheck ✅全項目OK（346頁）・scaled-content-lint 違反0・heading-lint 新規該当0・ASP計測リンク 0。本番5頁 200・h1 一致。Indexing は未送信（親が実施）。source 1111536 / deploy ca2e4b0575
+
+### 2026-12-07 深夜04時 kwexp（競合ベンチマーク型ページ拡張・politicalstaples/gol-win の queue 2回目）: 新規5ページ ✅本番反映済み
+- 作成: 明治金貨(208)→/articles/meiji-kinka/・東京オリンピック 1964 記念硬貨(208)→/articles/tokyo-olympic-1964-kinen-kouka/・ダカット金貨(168)→/articles/ducat-kinka/・御成婚記念金貨(168)→/articles/goseikon-kinen-kinka/・東京オリンピック 記念金貨(112)→/articles/tokyo2020-kinen-kinka/（型＝02時の回と同じ「規格＋含まれる金属の値（日次 json 連動）」）
+- skip: アメリカ 銀貨（usmint.gov 403）・歯科金属 買取（金パラと同じ・朝に確認）・キャットコイン（Pobjoy 規格なし）・ナゲット金貨（kinka-kaitori-guide のカンガルーと重複）・銀食器 買取（silver-kaitori と重複）・札幌五輪/大阪万博 記念メダル（メダルの公式規格なし・朝に確認）・パチンコ 特殊景品 金（朝に確認）・10万円金貨 どこで買う（朝に確認）・インディアンジュエリー 買取（朝に確認）・御成婚記念 5万円金貨／旧5円金貨（今回のページと重複）。プラチナコイン・金パラ 買取は 02時の回どおり空欄のまま（朝に確認）。⚠️クイーンズビースト〜ネクタイピン 買取（queue 442〜452 行）は未判定の空欄のまま、東京2020 記念金貨（453 行）を先に作成
+- 一次情報（12/7 確認）: 日銀貨幣博物館「明治以降の貨幣」PDF（旧金貨5種・新金貨3種＝金90銅10・直径・重量・通用期限 昭和63.3.31・「明治30年以降額面の２倍に通用」）／e-Gov 通貨法 附則3〜7条（旧金貨幣の引換え 昭和63.4.1〜9.30）・附則8条（東京五輪千円・臨時通貨法の臨時補助貨幣を貨幣とみなす）・7条／造幣局 data_kinen_page01・02（1964 千円銀貨 銀925 20g・百円銀貨 銀600 4.8g）・21〜23（御成婚 5万円金貨 純金18g・5千円銀貨 純銀15g・500円白銅）・174・196・213（東京2020 1万円金貨 純金15.6g×3種）・index／財務省「記念貨幣一覧（2026.12.1現在）」（発行枚数・引換開始日・東京2020 販売価格 120,000/122,223円・千円銀貨 9,500/9,676円・セット分0.1万枚）／Münze Österreich「Dukaten」「Einfach Dukaten Gold」（986/1000・3.49g/3.44g・13.96g/13.77g・19.75/39.5mm・1915年後鋳・1-fach/4-fach は額面でない・法定通貨でない）
+- 独自: 旧/新金貨8種の金の値（日次）と「同額面で重さ半分」の対応、1964 銀貨2種の銀の値と額面比、東京2020 金貨の販売価格との差（日次）、御成婚5万円金貨と他の記念金貨3種の金の値比較・200万円以下の枚数、ダカットとウィーン・フィルの比較表
+- 内部リンク: metadata +5、kinka-kaitori-guide の御成婚行をリンク化＋relatedSlugs +5、koban-kachi・ichien-ginka→meiji-kinka、vienna→ducat、nagano→tokyo2020・1964、silver-kaitori→1964、gosokui→goseikon。sitemap 163（新規5頁 lastmod 2026-12-07）
+- build EXIT0（ロック 04:08〜04:09）・__next*.txt 削除・trust-audit check_page 5頁とも指摘0・precheck ✅全項目OK（351頁）・scaled-content-lint 違反0・heading-lint 新規該当0。本番5頁 200・h1 一致（04:10）。Indexing は未送信（今日の枠使い切り・親が sitemap 再送信）。source 3a65dab / deploy 276d9d0244
