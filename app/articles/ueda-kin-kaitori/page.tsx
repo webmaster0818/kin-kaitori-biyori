@@ -32,7 +32,7 @@ function ArticleSchema() {
     headline: "上田駅・八木沢駅・中塩田駅の金買取はどこ？別所線沿線から行ける店と上田市の実在7店・今日の相場【2026年10月】",
     description: "中塩田駅・八木沢駅・神畑駅・舞田駅の徒歩圏に金買取店はなく、別所線で上田原駅のわかば（徒歩約7分）か上田駅へ。上田駅は温泉口徒歩5分のさすがや、お城口徒歩5分のおたからやなど3店。上田市の7店を住所・営業時間・駐車場で比較（2026年10月公式確認）。",
     datePublished: "2026-06-05",
-    dateModified: "2026-11-07",
+    dateModified: "2026-12-06",
     author: { "@type": "Organization", name: "金買取びより編集部" },
     publisher: { "@type": "Organization", name: "金買取びより" },
   };
@@ -165,7 +165,7 @@ export default function UedaKinKaitoriPage() {
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-warm-gray">出典：<a href="https://sasugaya.jp/shop/ueda/" target="_blank" rel="noopener noreferrer nofollow">さすがや アリオ上田店</a>／<a href="https://www.otakaraya-shop.jp/ueda/" target="_blank" rel="noopener noreferrer nofollow">おたからや 上田海野町店</a>（<a href="https://www.otakaraya.jp/shop/nagano/" target="_blank" rel="noopener noreferrer nofollow">おたからや公式の長野県店舗一覧</a>でも上田市は同店1件）／<a href="https://www.kaitori-daikichi.jp/store/uedatenjin/" target="_blank" rel="noopener noreferrer nofollow">買取大吉 上田天神店</a>／<a href="https://www.the-gold.jp/item/metal/shop/45.html" target="_blank" rel="noopener noreferrer nofollow">ザ・ゴールド 上田店</a>／<a href="https://kingram.jp/shop/uedainter/" target="_blank" rel="noopener noreferrer nofollow">キングラム 上田インター店</a>／<a href="https://wakaba-shop.jp/shop/nagano-uedahara/" target="_blank" rel="noopener noreferrer nofollow">わかば 上田原店</a>／<a href="https://jewel-cafe.jp/shop/chubu/nagano/aeon-ueda/" target="_blank" rel="noopener noreferrer nofollow">ジュエルカフェ イオンスタイル上田店</a>（7店とも2026年11月2日に確認）。わかばの公式には「赤坂下駅から徒歩約5分」の記載もありますが、別所線に赤坂下駅は無い（最寄りは赤坂上駅）ため、上田原駅からの表記のみ掲載しています。</p>
+        <p className="text-xs text-warm-gray">出典：<a href="https://sasugaya.jp/shop/ueda/" target="_blank" rel="noopener noreferrer nofollow">さすがや アリオ上田店</a>／<a href="https://www.otakaraya-shop.jp/ueda/" target="_blank" rel="noopener noreferrer nofollow">おたからや 上田海野町店</a>（<a href="https://www.otakaraya.jp/shop/nagano/" target="_blank" rel="noopener noreferrer nofollow">おたからや公式の長野県店舗一覧</a>でも上田市は同店1件）／<a href="https://www.kaitori-daikichi.jp/store/uedatenjin/" target="_blank" rel="noopener noreferrer nofollow">買取大吉 上田天神店</a>／<a href="https://www.the-gold.jp/item/metal/shop/45.html" target="_blank" rel="noopener noreferrer nofollow">ザ・ゴールド 上田店</a>／<a href="https://kingram.jp/shop/uedainter/" target="_blank" rel="noopener noreferrer nofollow">キングラム 上田インター店</a>／<a href="https://wakaba-shop.jp/shop/nagano-uedahara/" target="_blank" rel="noopener noreferrer nofollow">わかば 上田原店</a>／<a href="https://jewel-cafe.jp/shop/chubu/nagano/aeon-ueda/" target="_blank" rel="noopener noreferrer nofollow">ジュエルカフェ イオンスタイル上田店</a>（7店とも2026年12月6日に確認）。わかばの公式には「赤坂下駅から徒歩約5分」の記載もありますが、別所線に赤坂下駅は無い（最寄りは赤坂上駅）ため、上田原駅からの表記のみ掲載しています。</p>
 
         <h3>上田駅から歩いて行くなら</h3>
         <p>駅から歩ける距離にあるのは、<strong>温泉口側のさすがや アリオ上田店（徒歩5分・20時まで）</strong>と、<strong>お城口側のおたからや 上田海野町店（徒歩5分）・買取大吉 上田天神店（徒歩10分）</strong>です。さすがやと大吉はどちらも天神3丁目で近いので、1日で2〜3店の見積もりを比べられます。おたからやは水曜定休、大吉は日曜定休、おたからや・キングラムは土日祝が17時までなので、週末や夕方に行く場合は営業時間にご注意ください。</p>
@@ -233,7 +233,7 @@ export default function UedaKinKaitoriPage() {
             </tbody>
           </table>
         </div>
-        <p className="text-xs text-warm-gray">さすがやはアリオ上田の休館日・臨時休業日に休み、おたからやは臨時休業あり、大吉は年末年始等を除く（いずれも公式表記・2026年11月2日確認）。3店が同時に開いているのは月・火・木・金・土・祝日です。</p>
+        <p className="text-xs text-warm-gray">さすがやはアリオ上田の休館日・臨時休業日に休み、おたからやは臨時休業あり、大吉は年末年始等を除く（いずれも公式表記・2026年12月6日確認）。3店が同時に開いているのは月・火・木・金・土・祝日です。</p>
 
         <LocalStores citySlug="ueda-kin-kaitori" cityLabel="上田" pref="長野県" />
 
