@@ -176,10 +176,10 @@ export default function KinkaKaitoriGuidePage() {
                 </tr>
               </thead>
               <tbody>
-                <tr><td><strong>天皇陛下御在位60年記念金貨</strong></td><td>10万円</td><td>20g・K24</td></tr>
-                <tr><td><strong>天皇陛下御即位記念金貨</strong></td><td>10万円</td><td>30g・K24</td></tr>
+                <tr><td><strong><Link href="/articles/gozaii60-kinen-kinka/">天皇陛下御在位60年記念金貨</Link></strong></td><td>10万円</td><td>20g・K24</td></tr>
+                <tr><td><strong><Link href="/articles/gosokui-kinen-kinka/">天皇陛下御即位記念金貨</Link></strong></td><td>10万円</td><td>30g・K24</td></tr>
                 <tr><td><strong>皇太子殿下御成婚記念金貨</strong></td><td>5万円</td><td>18g・K24</td></tr>
-                <tr><td><strong>長野オリンピック記念金貨</strong></td><td>1万円</td><td>15.6g・K24</td></tr>
+                <tr><td><strong><Link href="/articles/nagano-olympic-kinen-kouka/">長野オリンピック記念金貨</Link></strong></td><td>1万円</td><td>15.6g・K24</td></tr>
               </tbody>
             </table>
           </div>
@@ -295,7 +295,7 @@ export default function KinkaKaitoriGuidePage() {
           <ServiceCaptureGrid label="当サイトで比較している買取サービス4社の公式サイト" />
           <RelatedArticles
             currentSlug="kinka-kaitori-guide"
-            relatedSlugs={["koban-kachi", "kinka-ingot-kaitori", "vienna-kinka-kaitori", "ingot-100g-kaitori", "k24-kaitori", "k22-kaitori", "kin-nobebo-kaitori", "kin-kaitori-zeikin", "kin-takaku-uru", "kin-kaitori-souba", "kaitori-houhou-hikaku", "ounce-gram", "krugerrand-kaitori", "sovereign-kaitori", "kinka-kounyusaki", "britannia-kinka"]}
+            relatedSlugs={["koban-kachi", "gozaii60-kinen-kinka", "gosokui-kinen-kinka", "myakumyaku-kinka", "nagano-olympic-kinen-kouka", "ichien-ginka", "kinka-ingot-kaitori", "vienna-kinka-kaitori", "ingot-100g-kaitori", "k24-kaitori", "k22-kaitori", "kin-nobebo-kaitori", "kin-kaitori-zeikin", "kin-takaku-uru", "kin-kaitori-souba", "kaitori-houhou-hikaku", "ounce-gram", "krugerrand-kaitori", "sovereign-kaitori", "kinka-kounyusaki", "britannia-kinka"]}
           />
 
           <DealerComparisonTable
