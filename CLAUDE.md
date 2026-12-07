@@ -1052,3 +1052,10 @@ major都市8のde-thin: 浜松5/姫路5/藤沢5/東大阪5/枚方6/八王子5/�
 - 独自: 旧/新金貨8種の金の値（日次）と「同額面で重さ半分」の対応、1964 銀貨2種の銀の値と額面比、東京2020 金貨の販売価格との差（日次）、御成婚5万円金貨と他の記念金貨3種の金の値比較・200万円以下の枚数、ダカットとウィーン・フィルの比較表
 - 内部リンク: metadata +5、kinka-kaitori-guide の御成婚行をリンク化＋relatedSlugs +5、koban-kachi・ichien-ginka→meiji-kinka、vienna→ducat、nagano→tokyo2020・1964、silver-kaitori→1964、gosokui→goseikon。sitemap 163（新規5頁 lastmod 2026-12-07）
 - build EXIT0（ロック 04:08〜04:09）・__next*.txt 削除・trust-audit check_page 5頁とも指摘0・precheck ✅全項目OK（351頁）・scaled-content-lint 違反0・heading-lint 新規該当0。本番5頁 200・h1 一致（04:10）。Indexing は未送信（今日の枠使い切り・親が sitemap 再送信）。source 3a65dab / deploy 276d9d0244
+
+### 2026-12-07 朝ルーチン: hiratsuka（平塚）掲載5店を公式で照合＝食い違い0・確認日 11/5→12/7（src 55de3d6 / deploy 602e64089e）
+- 選定: 最古の matsusaka（10/18）はエコリング eco-ring.com が今日も 403（回避せず）→据え置き。次点 hiratsuka（11/5・エコリングなし）
+- 12/7 curl で照合: 買取大吉 平塚菫平（住所・10:00〜19:00・日曜定休・TEL・ダイレクトパーク花水No.2 料金・「駐車代サービス」）／買取大吉 OSC湘南シティ（住所・年中無休・0120-550-219・駐車 3時間無料以降30分220円・8:00〜24:00）／なんぼや 平塚（代官町2-10・10:00〜18:00 定休日なし〔notice-status〕・南出口徒歩1分程度・相石パーク2か所の料金）／大黒屋 平塚北口（紅谷町2-27 都まんじゅうさん2階・平日10-18/土日祝10-17・不定休・0463-25-1521）／買取大吉 マックスバリュ平塚四之宮（月曜定休・車11分・無料24時間駐車場）＝全項目一致
+- 変更: なんぼやの出典URLを転送先 /gold-kaitori/shop/kanagawa/hiratsuka-brandshop/ に・公式アクセス頁の「買取成立で駐車場代500円プレゼント（駐車証明書・駐車券）」を parking に追記。updated 12-07・dateModified 12-07・sitemap は本頁のみ 12-07
+- precheck（out 351）全項目OK・ASP計測リンク 0=0・__next*.txt 削除。push 09:22（11:05 日次の前）→ 09:27 本番で「2026-12-07時点」・駐車場代500円・sitemap 12-07 を確認
+- 点検 12/7 C3 /author/「監修者」＝「掲載していないもの 執筆者・監修者の個人名…」の否定文・Person schema 0＝誤検知（変更なし）
