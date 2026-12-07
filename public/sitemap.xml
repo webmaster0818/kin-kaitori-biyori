@@ -3,6 +3,7 @@
   <url><loc>https://gold-biyori.com/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://gold-biyori.com/about/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://gold-biyori.com/articles/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://gold-biyori.com/articles/aichi-expo-kinen-kinka/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gold-biyori.com/articles/amagasaki-kin-kaitori/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gold-biyori.com/articles/archimedes-kin/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gold-biyori.com/articles/atsugi-kin-kaitori/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -14,6 +15,7 @@
   <url><loc>https://gold-biyori.com/articles/diamond-kaitori/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gold-biyori.com/articles/ducat-kinka/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gold-biyori.com/articles/enyasu-kin/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gold-biyori.com/articles/fifa2002-kinen-kinka/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gold-biyori.com/articles/fuchu-tokyo-kin-kaitori/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gold-biyori.com/articles/fujisawa-kin-kaitori/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gold-biyori.com/articles/fukuoka-kin-kaitori/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -126,9 +128,11 @@
   <url><loc>https://gold-biyori.com/articles/nagoya-kin-kaitori/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gold-biyori.com/articles/niiza-kin-kaitori/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gold-biyori.com/articles/odawara-kin-kaitori/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gold-biyori.com/articles/okinawa-fukki50-kinen-kouka/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gold-biyori.com/articles/ounce-gram/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gold-biyori.com/articles/ousui-toha/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gold-biyori.com/articles/palladium-toha/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gold-biyori.com/articles/peter-rabbit-kinka/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gold-biyori.com/articles/platinum-allergy/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gold-biyori.com/articles/platinum-ingot/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gold-biyori.com/articles/platinum-kachi-suii/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -137,6 +141,7 @@
   <url><loc>https://gold-biyori.com/articles/platinum-silver-chigai/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gold-biyori.com/articles/platinum-toha/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gold-biyori.com/articles/platinum-toushi/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://gold-biyori.com/articles/queens-beasts-kinka/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gold-biyori.com/articles/sakin-toha/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gold-biyori.com/articles/sako-eki-kin-kaitori/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://gold-biyori.com/articles/shinju-kaitori/</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>

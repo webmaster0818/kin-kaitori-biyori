@@ -158,7 +158,7 @@ export default function BritanniaKinkaPage() {
         </ul>
         <p className="text-sm text-warm-gray">確認日: 2026年11月28日。取扱・価格は変更される場合があります。お取引の前に、各社の最新情報をご確認ください。</p>
 
-        <RelatedArticles currentSlug="britannia-kinka" relatedSlugs={["sovereign-kaitori", "vienna-kinka-kaitori", "kinka-kaitori-guide", "kinka-kounyusaki", "krugerrand-kaitori"]} />
+        <RelatedArticles currentSlug="britannia-kinka" relatedSlugs={["sovereign-kaitori", "vienna-kinka-kaitori", "kinka-kaitori-guide", "kinka-kounyusaki", "krugerrand-kaitori", "queens-beasts-kinka", "peter-rabbit-kinka"]} />
       </article>
     </div>
   </>);

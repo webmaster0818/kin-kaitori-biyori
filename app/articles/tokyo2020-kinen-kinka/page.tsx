@@ -137,7 +137,7 @@ export default function Tokyo2020KinenKinkaPage() {
         </ul>
         <p className="text-sm text-warm-gray">確認日: 2026年12月7日。価格は毎日変動します。お取引の前に、各社の最新情報をご確認ください。</p>
 
-        <RelatedArticles currentSlug="tokyo2020-kinen-kinka" relatedSlugs={["tokyo-olympic-1964-kinen-kouka", "nagano-olympic-kinen-kouka", "myakumyaku-kinka", "kinka-kaitori-guide", "kin-kaitori-zeikin"]} />
+        <RelatedArticles currentSlug="tokyo2020-kinen-kinka" relatedSlugs={["tokyo-olympic-1964-kinen-kouka", "nagano-olympic-kinen-kouka", "myakumyaku-kinka", "kinka-kaitori-guide", "kin-kaitori-zeikin", "fifa2002-kinen-kinka", "okinawa-fukki50-kinen-kouka"]} />
       </article>
     </div>
   </>);

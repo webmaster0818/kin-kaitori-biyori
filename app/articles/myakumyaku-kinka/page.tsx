@@ -143,7 +143,7 @@ export default function MyakumyakuKinkaPage() {
         </ul>
         <p className="text-sm text-warm-gray">確認日: 2026年12月7日。価格は毎日変動します。お取引の前に、各社の最新情報をご確認ください。</p>
 
-        <RelatedArticles currentSlug="myakumyaku-kinka" relatedSlugs={["kinka-kaitori-guide", "gosokui-kinen-kinka", "nagano-olympic-kinen-kouka", "kinka-kounyusaki", "kin-kaitori-zeikin"]} />
+        <RelatedArticles currentSlug="myakumyaku-kinka" relatedSlugs={["kinka-kaitori-guide", "gosokui-kinen-kinka", "nagano-olympic-kinen-kouka", "kinka-kounyusaki", "kin-kaitori-zeikin", "aichi-expo-kinen-kinka", "fifa2002-kinen-kinka"]} />
       </article>
     </div>
   </>);
