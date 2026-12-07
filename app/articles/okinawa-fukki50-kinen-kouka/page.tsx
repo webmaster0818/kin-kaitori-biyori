@@ -145,7 +145,7 @@ export default function OkinawaFukki50KinenKoukaPage() {
         </ul>
         <p className="text-sm text-warm-gray">確認日: 2026年12月7日。価格は毎日変動します。お取引の前に、各社の最新情報をご確認ください。</p>
 
-        <RelatedArticles currentSlug="okinawa-fukki50-kinen-kouka" relatedSlugs={["fifa2002-kinen-kinka", "aichi-expo-kinen-kinka", "myakumyaku-kinka", "kinka-kaitori-guide", "silver-kaitori", "kin-kaitori-zeikin"]} />
+        <RelatedArticles currentSlug="okinawa-fukki50-kinen-kouka" relatedSlugs={["fifa2002-kinen-kinka", "yubin150-kinen-kouka", "kindai-tsuka150-kinen-kouka", "aichi-expo-kinen-kinka", "myakumyaku-kinka", "kinka-kaitori-guide", "silver-kaitori", "kin-kaitori-zeikin"]} />
       </article>
     </div>
   </>);

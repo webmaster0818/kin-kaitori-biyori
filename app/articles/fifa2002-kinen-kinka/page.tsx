@@ -32,11 +32,11 @@ const COINS15 = [
   { y: "平成16年", name: "2005年日本国際博覧会", count: "7万枚", price: 40000, sy: 2004, avg: 1472 },
   { y: "平成27年", name: "東日本大震災復興事業（4種）", count: "各1万〜1.4万枚", price: 95000, sy: 2015, avg: 4564 },
   { y: "平成30年", name: "東京2020オリンピック・パラリンピック（第一次）", count: "4万枚", price: 120000, sy: 2018, avg: 4543 },
-  { y: "平成31年", name: "ラグビーワールドカップ2019", count: "1万枚", price: 120000, sy: 2019, avg: 4918 },
+  { y: "平成31年", name: "ラグビーワールドカップ2019", slug: "rugby2019-kinen-kinka", count: "1万枚", price: 120000, sy: 2019, avg: 4918 },
   { y: "令和元年", name: "東京2020オリンピック・パラリンピック（第三次）", count: "4万枚", price: 122223, sy: 2019, avg: 4918 },
   { y: "令和2年", name: "東京2020オリンピック・パラリンピック（第四次）", count: "4万枚", price: 122223, sy: 2020, avg: 6122 },
-  { y: "令和3年", name: "郵便制度150周年", count: "2万枚", price: 145000, sy: 2021, avg: 6402 },
-  { y: "令和3年", name: "近代通貨制度150周年", count: "2万枚", price: 145000, sy: 2021, avg: 6402 },
+  { y: "令和3年", name: "郵便制度150周年", slug: "yubin150-kinen-kouka", count: "2万枚", price: 145000, sy: 2021, avg: 6402 },
+  { y: "令和3年", name: "近代通貨制度150周年", slug: "kindai-tsuka150-kinen-kouka", count: "2万枚", price: 145000, sy: 2021, avg: 6402 },
   { y: "令和4年", name: "沖縄復帰50周年", count: "2万枚", price: 153500, sy: 2022, avg: 7649 },
   { y: "令和7年", name: "2025年日本国際博覧会（第三次）", count: "3万枚", price: 268000, sy: 2025, avg: 17302 },
 ];
@@ -114,7 +114,7 @@ export default function Fifa2002KinenKinkaPage() {
               {COINS15.map((c) => {
                 const then = 15.6 * c.avg;
                 return (
-                  <tr key={c.name}><td>{c.y}</td><td>{c.name}</td><td>{c.count}</td><td>{c.price.toLocaleString()}円</td><td>約{yen(then)}円（{c.sy}年）</td><td>{(c.price / then).toFixed(2)}倍</td></tr>
+                  <tr key={c.name}><td>{c.y}</td><td>{"slug" in c && c.slug ? <Link href={`/articles/${c.slug}/`}>{c.name}</Link> : c.name}</td><td>{c.count}</td><td>{c.price.toLocaleString()}円</td><td>約{yen(then)}円（{c.sy}年）</td><td>{(c.price / then).toFixed(2)}倍</td></tr>
                 );
               })}
             </tbody>
@@ -152,7 +152,7 @@ export default function Fifa2002KinenKinkaPage() {
         </ul>
         <p className="text-sm text-warm-gray">確認日: 2026年12月7日。価格は毎日変動します。お取引の前に、各社の最新情報をご確認ください。</p>
 
-        <RelatedArticles currentSlug="fifa2002-kinen-kinka" relatedSlugs={["aichi-expo-kinen-kinka", "nagano-olympic-kinen-kouka", "tokyo2020-kinen-kinka", "okinawa-fukki50-kinen-kouka", "myakumyaku-kinka", "kinka-kaitori-guide"]} />
+        <RelatedArticles currentSlug="fifa2002-kinen-kinka" relatedSlugs={["aichi-expo-kinen-kinka", "rugby2019-kinen-kinka", "yubin150-kinen-kouka", "kindai-tsuka150-kinen-kouka", "seoul-olympic-kinen-coin", "nagano-olympic-kinen-kouka", "tokyo2020-kinen-kinka", "okinawa-fukki50-kinen-kouka", "myakumyaku-kinka", "kinka-kaitori-guide"]} />
       </article>
     </div>
   </>);

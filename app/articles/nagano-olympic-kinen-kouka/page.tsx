@@ -142,7 +142,7 @@ export default function NaganoOlympicKinenKoukaPage() {
         </ul>
         <p className="text-sm text-warm-gray">確認日: 2026年12月7日。価格は毎日変動します。お取引の前に、各社の最新情報をご確認ください。</p>
 
-        <RelatedArticles currentSlug="nagano-olympic-kinen-kouka" relatedSlugs={["kinka-kaitori-guide", "myakumyaku-kinka", "gosokui-kinen-kinka", "tokyo2020-kinen-kinka", "tokyo-olympic-1964-kinen-kouka", "silver-kaitori", "kin-kaitori-zeikin", "fifa2002-kinen-kinka", "aichi-expo-kinen-kinka"]} />
+        <RelatedArticles currentSlug="nagano-olympic-kinen-kouka" relatedSlugs={["kinka-kaitori-guide", "myakumyaku-kinka", "gosokui-kinen-kinka", "tokyo2020-kinen-kinka", "tokyo-olympic-1964-kinen-kouka", "silver-kaitori", "kin-kaitori-zeikin", "fifa2002-kinen-kinka", "aichi-expo-kinen-kinka", "hana-banpaku-kinen-kouka", "seoul-olympic-kinen-coin"]} />
       </article>
     </div>
   </>);

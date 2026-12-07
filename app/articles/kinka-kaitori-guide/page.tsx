@@ -295,7 +295,7 @@ export default function KinkaKaitoriGuidePage() {
           <ServiceCaptureGrid label="当サイトで比較している買取サービス4社の公式サイト" />
           <RelatedArticles
             currentSlug="kinka-kaitori-guide"
-            relatedSlugs={["koban-kachi", "gozaii60-kinen-kinka", "gosokui-kinen-kinka", "myakumyaku-kinka", "nagano-olympic-kinen-kouka", "ichien-ginka", "kinka-ingot-kaitori", "vienna-kinka-kaitori", "ingot-100g-kaitori", "k24-kaitori", "k22-kaitori", "kin-nobebo-kaitori", "kin-kaitori-zeikin", "kin-takaku-uru", "kin-kaitori-souba", "kaitori-houhou-hikaku", "ounce-gram", "krugerrand-kaitori", "sovereign-kaitori", "kinka-kounyusaki", "britannia-kinka", "goseikon-kinen-kinka", "tokyo2020-kinen-kinka", "tokyo-olympic-1964-kinen-kouka", "meiji-kinka", "ducat-kinka", "queens-beasts-kinka", "peter-rabbit-kinka", "aichi-expo-kinen-kinka", "okinawa-fukki50-kinen-kouka", "fifa2002-kinen-kinka"]}
+            relatedSlugs={["koban-kachi", "rugby2019-kinen-kinka", "yubin150-kinen-kouka", "kindai-tsuka150-kinen-kouka", "hana-banpaku-kinen-kouka", "seoul-olympic-kinen-coin", "gozaii60-kinen-kinka", "gosokui-kinen-kinka", "myakumyaku-kinka", "nagano-olympic-kinen-kouka", "ichien-ginka", "kinka-ingot-kaitori", "vienna-kinka-kaitori", "ingot-100g-kaitori", "k24-kaitori", "k22-kaitori", "kin-nobebo-kaitori", "kin-kaitori-zeikin", "kin-takaku-uru", "kin-kaitori-souba", "kaitori-houhou-hikaku", "ounce-gram", "krugerrand-kaitori", "sovereign-kaitori", "kinka-kounyusaki", "britannia-kinka", "goseikon-kinen-kinka", "tokyo2020-kinen-kinka", "tokyo-olympic-1964-kinen-kouka", "meiji-kinka", "ducat-kinka", "queens-beasts-kinka", "peter-rabbit-kinka", "aichi-expo-kinen-kinka", "okinawa-fukki50-kinen-kouka", "fifa2002-kinen-kinka"]}
           />
 
           <DealerComparisonTable

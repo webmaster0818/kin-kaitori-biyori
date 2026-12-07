@@ -125,7 +125,7 @@ export default function AichiExpoKinenKinkaPage() {
         </ul>
         <p className="text-sm text-warm-gray">確認日: 2026年12月7日。価格は毎日変動します。お取引の前に、各社の最新情報をご確認ください。</p>
 
-        <RelatedArticles currentSlug="aichi-expo-kinen-kinka" relatedSlugs={["myakumyaku-kinka", "fifa2002-kinen-kinka", "nagano-olympic-kinen-kouka", "kinka-kaitori-guide", "silver-kaitori", "kin-kaitori-zeikin"]} />
+        <RelatedArticles currentSlug="aichi-expo-kinen-kinka" relatedSlugs={["myakumyaku-kinka", "hana-banpaku-kinen-kouka", "fifa2002-kinen-kinka", "nagano-olympic-kinen-kouka", "kinka-kaitori-guide", "silver-kaitori", "kin-kaitori-zeikin"]} />
       </article>
     </div>
   </>);

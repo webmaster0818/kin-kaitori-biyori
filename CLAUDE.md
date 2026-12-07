@@ -1067,3 +1067,12 @@ major都市8のde-thin: 浜松5/姫路5/藤沢5/東大阪5/枚方6/八王子5/�
 - 独自: 販売価格÷販売年の金の値（15.6g 1万円金貨17種で 0.99〜1.98倍）、沖縄にちなむ記念貨幣6種の一覧、ピーターラビット 金貨/銀貨/白銅貨の重さでの見分け、愛知万博と大阪・関西万博の販売価格比較
 - 内部リンク: metadata +5（compare）、relatedSlugs 追加 britannia・sovereign→queens/peter、myakumyaku・nagano→aichi/fifa、tokyo2020→fifa/okinawa、kinka-kaitori-guide +5。sitemap 168（gen-sitemap.py）
 - build EXIT0（ロック 20:17）・__next*.txt 削除・trust-audit check_page 5頁とも指摘0・precheck ✅全項目OK（356頁）・scaled-content-lint 違反0・heading-lint 新規該当0・ASP計測リンク 0。source ea5f86e / deploy c3516dd88f。Indexing は未送信（親が実施）
+
+### 2026-12-08 深夜02時 kwexp（競合ベンチマーク型ページ拡張・politicalstaples/gol-win の queue 4回目）: 新規5ページ
+- 作成: 郵便制度150周年 記念貨幣(24)→/articles/yubin150-kinen-kouka/・ソウルオリンピック 記念コイン(24)→/articles/seoul-olympic-kinen-coin/・近代通貨制度150周年 記念貨幣(16)→/articles/kindai-tsuka150-kinen-kouka/・ラグビーワールドカップ 1万円金貨(16)→/articles/rugby2019-kinen-kinka/・花の万博 記念硬貨(16)→/articles/hana-banpaku-kinen-kouka/（型＝12/7 各回と同じ「規格＋含まれる金属の値（日次 json 連動）」）
+- skip 17語（ノンブランド アクセサリー・工業用 貴金属・熱電対・アクセサリー 処分・スターリングシルバー 925・令和 記念金貨・アンティークコイン・壊れた貴金属・宝石 査定・10万円金貨 使える・金 採掘 コスト・金価格 決まり方・ジョージ5世/6世 金貨・金屏風・パラリンピック 1万円金貨・5万円金貨 価値。理由は kw-expansion/gold/queue.csv）。プラチナコイン・金パラ 買取・手塚治虫 金貨は空欄のまま
+- 一次情報（12/8 確認）: 造幣局 popup/data_kinen_page15・182・183・2021_01〜05／財務省「記念貨幣一覧（2026.12.1現在）」（販売価格・発行枚数・申込期間、額面5,000円の15g銀貨5件・5千円金貨は近代通貨の1種のみ）／韓国銀行「기념주화」の第24回ソウル五輪（1〜5次・32種の品位・重さ・直径・発行量）／田中貴金属 年次金・銀価格推移（金 2019 4,918・2021 6,402、銀 1990 24.82・2019 59.52・2021 92.01）／RE:TANAKA「お買取りできないもの」（円表記の法定通貨・通貨の記載がある外国製コイン）
+- 独自: 販売時の金・銀の値との比較、近代通貨 5千円/1万円金貨の金1gあたり販売価格、花の万博銀貨の銀の値と額面の比較（額面に並ぶ銀価格）、ソウル五輪5万ウォン金貨＝金31.104g（ほぼ1oz）
+- 内部リンク: metadata +5、fifa2002 の17種表に3行リンク＋relatedSlugs、tokyo2020・nagano・aichi・okinawa・meiji・kinka-kaitori-guide の relatedSlugs。sitemap 173（新規5頁 lastmod 2026-12-08）
+- build EXIT0（ロック 02:10〜02:11）・__next*.txt 0・trust-audit check_page 5頁とも指摘0（out/ には書かない読み込み方）・precheck ✅全項目OK（361頁）・scaled-content-lint 違反0・heading-lint 新規該当0・ASP計測リンク 0。Indexing は未送信（親が実施）
+- ⚠️ yubin150 の「銀の値は販売価格を下回る」文は固定文（銀 1g 約376円超で逆転）＝銀が急騰したら条件分岐に直す
