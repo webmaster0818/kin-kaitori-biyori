@@ -1059,3 +1059,11 @@ major都市8のde-thin: 浜松5/姫路5/藤沢5/東大阪5/枚方6/八王子5/�
 - 変更: なんぼやの出典URLを転送先 /gold-kaitori/shop/kanagawa/hiratsuka-brandshop/ に・公式アクセス頁の「買取成立で駐車場代500円プレゼント（駐車証明書・駐車券）」を parking に追記。updated 12-07・dateModified 12-07・sitemap は本頁のみ 12-07
 - precheck（out 351）全項目OK・ASP計測リンク 0=0・__next*.txt 削除。push 09:22（11:05 日次の前）→ 09:27 本番で「2026-12-07時点」・駐車場代500円・sitemap 12-07 を確認
 - 点検 12/7 C3 /author/「監修者」＝「掲載していないもの 執筆者・監修者の個人名…」の否定文・Person schema 0＝誤検知（変更なし）
+
+### 2026-12-07 20:00 kwexp（競合ベンチマーク型ページ拡張・politicalstaples/gol-win の queue 3回目）: 新規5ページ
+- 作成: クイーンズビースト(168)→/articles/queens-beasts-kinka/・ピーターラビット 金貨(168)→/articles/peter-rabbit-kinka/・愛知万博 1万円金貨(56)→/articles/aichi-expo-kinen-kinka/・沖縄復帰50周年 記念貨幣(32)→/articles/okinawa-fukki50-kinen-kouka/・日韓ワールドカップ 記念金貨(32)→/articles/fifa2002-kinen-kinka/（型＝02時/04時の回と同じ「規格＋含まれる金属の値（日次 json 連動）」）
+- 04時の回で飛ばした queue 442〜452 行から上から順に判定。skip 46語（金杯 24KGP＝k24gp-toha 重複／メキシコ ペソ金貨＝banxico 403／10万円金貨 偽物・エリザベス2世 金貨・ネクタイピン/カフス・海外インゴット・民間メダル等は朝に確認／既存・新設ページと重複の語 ほか。詳細は kw-expansion/gold/queue.csv）
+- 一次情報（12/7 確認）: The Royal Mint アーカイブ・製品ページ（Queen's Beasts 2016〜2021 1oz £100/32.69mm・1/4oz £25/22.00mm・999.9・「10種の1枚目」「11枚目で最終」／Peter Rabbit 50p 金貨 2017〜2020 22ct・15.5g・27.30mm・最大450/500枚、2019 銀貨 .925・8.0g・35,000枚、BU 白銅 8.0g、2022 1oz プルーフ 31.21g・130枚）／造幣局 data_kinen_page39〜43・46〜48・2022_01・2022_02／財務省「記念貨幣一覧（2026.12.1現在）」（販売価格・発行枚数・申込期間、純金15.6g 1万円金貨17種）／田中貴金属 年次金価格推移（1996〜2025 税抜年平均）
+- 独自: 販売価格÷販売年の金の値（15.6g 1万円金貨17種で 0.99〜1.98倍）、沖縄にちなむ記念貨幣6種の一覧、ピーターラビット 金貨/銀貨/白銅貨の重さでの見分け、愛知万博と大阪・関西万博の販売価格比較
+- 内部リンク: metadata +5（compare）、relatedSlugs 追加 britannia・sovereign→queens/peter、myakumyaku・nagano→aichi/fifa、tokyo2020→fifa/okinawa、kinka-kaitori-guide +5。sitemap 168（gen-sitemap.py）
+- build EXIT0（ロック 20:17）・__next*.txt 削除・trust-audit check_page 5頁とも指摘0・precheck ✅全項目OK（356頁）・scaled-content-lint 違反0・heading-lint 新規該当0・ASP計測リンク 0。source ea5f86e / deploy c3516dd88f。Indexing は未送信（親が実施）
