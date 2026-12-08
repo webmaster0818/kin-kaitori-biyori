@@ -398,7 +398,7 @@ export default function KowaretaKinKaitoriPage() {
               </thead>
               <tbody>
                 <tr><td>金歯・金冠</td><td>セメント付着、変色</td><td>買取可</td></tr>
-                <tr><td>金のメガネフレーム</td><td>レンズなし、テンプル折れ</td><td>買取可</td></tr>
+                <tr><td><Link href="/articles/kin-megane-kaitori/">金のメガネフレーム</Link></td><td>レンズなし、テンプル折れ</td><td>買取可</td></tr>
                 <tr><td>金杯・トロフィー</td><td>変色、刻印あり</td><td>買取可</td></tr>
                 <tr><td>金の仏具</td><td>古い、汚れ</td><td>買取可</td></tr>
                 <tr><td>金のライター</td><td>着火不良</td><td>買取可（金部分のみ）</td></tr>
@@ -540,7 +540,7 @@ export default function KowaretaKinKaitoriPage() {
         </div>
           <RelatedArticles
             currentSlug="kowareta-kin-kaitori"
-            relatedSlugs={["kin-lighter-kaitori", "k24-kaitori", "kinseido-kaitori-guide", "k22-kaitori", "kinba-kaitori", "ihin-seiri-kin", "kin-takaku-uru", "kin-kaitori-souba", "kaitori-houhou-hikaku", "tokyo-kin-kaitori", "osaka-kin-kaitori", "cartier-kaitori", "kin-necklace-kaitori"]}
+            relatedSlugs={["kin-megane-kaitori", "kin-lighter-kaitori", "k24-kaitori", "kinseido-kaitori-guide", "k22-kaitori", "kinba-kaitori", "ihin-seiri-kin", "kin-takaku-uru", "kin-kaitori-souba", "kaitori-houhou-hikaku", "tokyo-kin-kaitori", "osaka-kin-kaitori", "cartier-kaitori", "kin-necklace-kaitori"]}
           />
 
           <h2>まとめ</h2>

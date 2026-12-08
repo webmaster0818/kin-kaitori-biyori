@@ -210,7 +210,7 @@ export default function AdachiKinKaitoriPage() {
         <GoldPriceTrend />
         <ExpertQA category="region" />
         <NearbyAreas pref="東京都" areas={[{ slug: "tokyo-kin-kaitori", label: "東京" }, { slug: "arakawa-kin-kaitori", label: "荒川区" }, { slug: "bunkyo-kin-kaitori", label: "文京区" }, { slug: "chiyoda-kin-kaitori", label: "千代田区" }, { slug: "chofu-kin-kaitori", label: "調布" }, { slug: "chuo-tokyo-kin-kaitori", label: "中央区" }, { slug: "edogawa-kin-kaitori", label: "江戸川区" }, { slug: "fuchu-tokyo-kin-kaitori", label: "府中" }]} />
-        <RelatedArticles currentSlug="adachi-kin-kaitori" relatedSlugs={["kita-senju-kin-kaitori", "tokyo-kin-kaitori", "kaitori-houhou-hikaku", "kin-kaitori-souba", "kin-takaku-uru", "daikichi-vs-nanboya", "kin-kaitori-sagi"]} />
+        <RelatedArticles currentSlug="adachi-kin-kaitori" relatedSlugs={["takenotsuka-kin-kaitori", "kita-senju-kin-kaitori", "tokyo-kin-kaitori", "kaitori-houhou-hikaku", "kin-kaitori-souba", "kin-takaku-uru", "daikichi-vs-nanboya", "kin-kaitori-sagi"]} />
 
         <DealerComparisonTable
           heading="足立区の金買取で利用できる主要サービス比較"

@@ -1092,3 +1092,11 @@ major都市8のde-thin: 浜松5/姫路5/藤沢5/東大阪5/枚方6/八王子5/�
 - 独自: Rh÷Au（2021年 8〜16倍→2023/7 以降 2倍前後）・月内値幅率の比較・ピークからの下落率／めっき層の銀の量×日次銀価格の表／各駅の最も遅く閉まる店・定休日の内訳
 - 内部リンク: relatedSlugs（sumida・koto→kinshicho、ota・kawasaki→kamata、yokohama・kanagawa-ken→kamiooka、kikinzoku・white-gold・palladium→rhodium、silver・kin-mekki・k24gp→gin-mekki）。sitemap 178（新規5頁 lastmod 2026-12-09）
 - build EXIT0（ロック 02:15〜02:17・3回）・__next*.txt 削除・trust-audit check_page 5頁とも指摘0（out/ には書かない読み込み方）・precheck ✅全項目OK（366頁）・scaled-content-lint 違反0・heading-lint 新規該当0・ASP計測リンク 0。Indexing は未送信（親が実施）
+
+### 2026-12-09 深夜04時 kwexp（競合ベンチマーク型ページ拡張・uridoki.net の queue 2回目）: 新規3ページ
+- 作成: 18金 メガネフレーム 買取(32)→/articles/kin-megane-kaitori/（kin-lighter-kaitori と同じ品目ページ型）・戸塚 金買取(16)→/articles/totsuka-kin-kaitori/・竹ノ塚 金買取(24)→/articles/takenotsuka-kin-kaitori/（kinshicho 等と同じ駅ページ型＝data/local-stores.ts に2地域）
+- skip: 秋葉原・日本橋・六本木・綾瀬・たまプラーザ・大倉山・港南台（なんぼや/おたからや公式で確認できた店舗が0〜1店。買取大吉 店舗一覧 503・大黒屋の一覧取得不可＝回避せず）／山梨県・富山県・滋賀・栃木・香川・北海道・茨城・三重・愛媛（県単位の indexable な地域ページ型がない＝既存の県ページは noindex テンプレ・県内の市ページも noindex テンプレ。朝に確認）
+- 一次情報（12/9 確認）: RE:TANAKA「お買取りできないもの」（品位が特定しづらいもの＝メガネ枠／※3 時計・メガネは付属品を除いた貴金属部分のみで品種・品位が特定できれば買取できる場合あり）／なんぼや「金眼鏡(メガネ)買取」参考価格（更新日 12/8・K18 30.1g 475,740円ほか9品）・「金縁メガネは売れる？」（12/7・刻印位置・GP/GF・分解査定/概算査定）／JJA 表示規定（GP・GF 1/20）／なんぼや 東急プラザ戸塚店（notice-status 10:00〜20:00 最終19:30・定休日なし/施設に準ずる）／おたからや ラピス戸塚店・戸塚店・4号線竹の塚店・マルエツ伊興店の店舗サイト／おたからや公式店舗一覧（竹ノ塚店＝店舗サイト 403 のため一覧の記載のみ）
+- 独自: K18 30.1g の1gあたり（約15,805円）と同日の田中K24×0.75の比較、カルティエ GP×ウッド/GP の価格差、重さ別 K18/K14 の金の値（日次）、各駅の営業時間・定休日の集計
+- 内部リンク: kowareta-kin-kaitori の「金のメガネフレーム」行をリンク化＋relatedSlugs、kin-lighter→megane、adachi・kita-senju→takenotsuka、yokohama・kamiooka→totsuka。metadata +3。sitemap 181（新規3頁 lastmod 2026-12-09）
+- build EXIT0（ロック 04:08・04:09 の2回＝竹ノ塚の集計文の言い回し修正）・__next*.txt 削除・trust-audit check_page 3頁とも指摘0（out/ には書かない読み込み方）・precheck ✅全項目OK（369頁）・scaled-content-lint 違反0・heading-lint 新規該当0・ASP計測リンク 0。Indexing は未送信（親が実施）

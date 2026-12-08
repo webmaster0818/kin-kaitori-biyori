@@ -788,6 +788,22 @@ export const localStores: Record<string, CityStores> = {
       { name: "おたからや 上大岡中央商店街店", chain: "おたからや", address: "神奈川県横浜市港南区上大岡西1丁目16-15", postalCode: "233-0002", hours: "10:00〜19:00", closed: "年中無休（年末年始は除く）", access: "上大岡駅より徒歩1分", tel: "0120-555-600", sourceUrl: "https://www.otakaraya.jp/shop/kamiooka-chuo/" },
     ],
   },
+  "totsuka-kin-kaitori": {
+    updated: "2026-12-09",
+    stores: [
+      { name: "なんぼや 東急プラザ戸塚店", chain: "なんぼや", address: "神奈川県横浜市戸塚区戸塚町16-1 東急プラザ戸塚1F", postalCode: "244-0003", hours: "10:00〜20:00（最終受付19:30）", closed: "定休日なし（施設に準ずる）", access: "JR東海道本線・横須賀線・横浜市営地下鉄 戸塚駅 西口直結", tel: "0120-66-1333", telNote: "総合案内", sourceUrl: "https://nanboya.com/gold-kaitori/shop/kanagawa/totsuka-brandshop/" },
+      { name: "おたからや ラピス戸塚店", chain: "おたからや", address: "神奈川県横浜市戸塚区戸塚町8 ラピス戸塚2 1F", postalCode: "244-0003", hours: "10:00〜19:00", closed: "年中無休（年末年始を除く）", access: "JR戸塚駅 東口より徒歩1分／地下鉄戸塚駅 出口1直結", tel: "0120-450-888", sourceUrl: "https://lapis-totsuka.originality-otakaraya.net/" },
+      { name: "おたからや 戸塚店", chain: "おたからや", address: "神奈川県横浜市戸塚区戸塚町4088 神保ビル4階", postalCode: "244-0003", hours: "10:00〜18:00", closed: "土曜日", access: "JR戸塚駅から徒歩5分", parking: "5,000円以上の買取成立（金券類除く）で駐車場代500円キャッシュバック（駐車券か駐車証明書を提示）", tel: "0120-168-087", sourceUrl: "https://www.totsuka.original-otakaraya.net/" },
+    ],
+  },
+  "takenotsuka-kin-kaitori": {
+    updated: "2026-12-09",
+    stores: [
+      { name: "おたからや 竹ノ塚店", chain: "おたからや", address: "東京都足立区東伊興1-2-7", hours: "10:00〜19:00", closed: "不定休", tel: "03-3856-0580", sourceUrl: "https://www.otakaraya.jp/shop/tokyo/" },
+      { name: "おたからや 4号線竹の塚店", chain: "おたからや", address: "東京都足立区竹の塚3丁目10-15 ライフピア竹の塚", postalCode: "121-0813", hours: "10:30〜18:00", closed: "水曜日", parking: "近くにコインパーキングあり（成約の場合は駐車料金1時間分を店舗が負担）", tel: "03-5851-9796", sourceUrl: "https://4-takenotsuka.originality-otakaraya.net/" },
+      { name: "おたからや マルエツ伊興店", chain: "おたからや", address: "東京都足立区伊興2-21-20", postalCode: "121-0823", hours: "10:00〜18:00", closed: "月曜日", access: "東武伊勢崎線 竹ノ塚駅 西口より徒歩約20分／日暮里・舎人ライナー 舎人公園駅 東口より徒歩約15分", parking: "マルエツ伊興店の駐車場 36台（無料）", tel: "03-5691-6151", sourceUrl: "https://www.otakaraya-shop.jp/maruetsu-iko/" },
+    ],
+  },
 };
 
 export function getLocalStores(citySlug: string): CityStores | undefined {

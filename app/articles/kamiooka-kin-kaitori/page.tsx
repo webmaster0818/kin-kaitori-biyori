@@ -163,7 +163,7 @@ export default function KamiookaKinKaitoriPage() {
 
         <GoldPriceTrend />
         <NearbyAreas pref="神奈川県" areas={[{ slug: "yokohama-kin-kaitori", label: "横浜" }, { slug: "yokosuka-kin-kaitori", label: "横須賀" }, { slug: "kamakura-kin-kaitori", label: "鎌倉" }, { slug: "fujisawa-kin-kaitori", label: "藤沢" }, { slug: "kawasaki-kin-kaitori", label: "川崎" }, { slug: "kanagawa-ken-kin-kaitori", label: "神奈川県" }]} />
-        <RelatedArticles currentSlug="kamiooka-kin-kaitori" relatedSlugs={["yokohama-kin-kaitori", "kanagawa-ken-kin-kaitori", "fujisawa-kin-kaitori", "kin-kaitori-souba", "daikichi-vs-nanboya", "kaitori-houhou-hikaku", "kin-kaitori-sagi"]} />
+        <RelatedArticles currentSlug="kamiooka-kin-kaitori" relatedSlugs={["totsuka-kin-kaitori", "yokohama-kin-kaitori", "kanagawa-ken-kin-kaitori", "fujisawa-kin-kaitori", "kin-kaitori-souba", "daikichi-vs-nanboya", "kaitori-houhou-hikaku", "kin-kaitori-sagi"]} />
 
         <DealerComparisonTable
           heading="上大岡の金買取で利用できる主要サービス比較"

@@ -2822,5 +2822,29 @@
     "badge": "銀",
     "description": "表示規定の刻印（AGP・SV925）、めっき層の銀の量と今日の値、RE:TANAKAでの買取の扱い。",
     "category": "howto"
+  },
+  {
+    "slug": "kin-megane-kaitori",
+    "title": "18金のメガネフレームは買取できる？刻印の位置・GPとGFの違い・重さ別の金の値",
+    "shortTitle": "18金メガネの買取",
+    "badge": "金製品",
+    "description": "刻印の位置、GP・GFとの違い、田中貴金属となんぼやの公式の買取条件・参考価格、重さ別の金の値（毎朝更新）。",
+    "category": "product"
+  },
+  {
+    "slug": "totsuka-kin-kaitori",
+    "title": "戸塚の金買取 — 戸塚駅周辺の3店を公式情報で比較",
+    "shortTitle": "戸塚の金買取",
+    "badge": "戸塚",
+    "category": "region",
+    "description": "戸塚駅周辺の3店の営業時間・定休日・アクセスを公式の店舗情報で比較。"
+  },
+  {
+    "slug": "takenotsuka-kin-kaitori",
+    "title": "竹ノ塚の金買取 — 駅周辺の3店を公式情報で比較",
+    "shortTitle": "竹ノ塚の金買取",
+    "badge": "竹ノ塚",
+    "category": "region",
+    "description": "竹ノ塚駅周辺の3店の営業時間・定休日・駐車場を公式の店舗情報で比較。"
   }
 ]

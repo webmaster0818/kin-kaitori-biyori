@@ -158,7 +158,7 @@ export default function KinLighterKaitoriPage() {
         </ul>
         <p className="text-sm text-warm-gray">確認日: 2026年12月1日。製品の仕様・買取条件は変更される場合があります。お取引の前に、各社の最新情報をご確認ください。</p>
 
-        <RelatedArticles currentSlug="kin-lighter-kaitori" relatedSlugs={["k24gp-toha", "kin-mekki-mikata", "kowareta-kin-kaitori", "kin-jundo-mikata", "kin-nisemono-mikata"]} />
+        <RelatedArticles currentSlug="kin-lighter-kaitori" relatedSlugs={["kin-megane-kaitori", "k24gp-toha", "kin-mekki-mikata", "kowareta-kin-kaitori", "kin-jundo-mikata", "kin-nisemono-mikata"]} />
       </article>
     </div>
   </>);
