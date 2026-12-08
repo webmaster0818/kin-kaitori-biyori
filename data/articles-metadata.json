@@ -2782,5 +2782,45 @@
     "badge": "銀貨",
     "description": "5千円銀貨（銀92.5%・15g・1,000万枚）の銀の値と額面の比較、同じ規格の5千円銀貨の一覧（毎朝更新）。",
     "category": "compare"
+  },
+  {
+    "slug": "rhodium-kakaku",
+    "title": "ロジウムの価格 — 1gの相場（田中貴金属の月間平均）と推移、金との比較",
+    "shortTitle": "ロジウムの価格",
+    "badge": "ロジウム",
+    "description": "産業用貴金属相場の月間平均（2021年〜）、金との価格比、月内の値幅、USGSのドル建て年平均。",
+    "category": "purity"
+  },
+  {
+    "slug": "kinshicho-kin-kaitori",
+    "title": "錦糸町の金買取 — 駅周辺の4店を公式情報で比較",
+    "shortTitle": "錦糸町の金買取",
+    "badge": "錦糸町",
+    "category": "region",
+    "description": "錦糸町駅周辺の4店の営業時間・定休日・アクセスを公式の店舗情報で比較。"
+  },
+  {
+    "slug": "kamata-kin-kaitori",
+    "title": "蒲田の金買取 — JR蒲田駅・京急蒲田駅周辺の4店を公式情報で比較",
+    "shortTitle": "蒲田の金買取",
+    "badge": "蒲田",
+    "category": "region",
+    "description": "JR蒲田駅・京急蒲田駅周辺の4店の営業時間・定休日・アクセスを公式の店舗情報で比較。"
+  },
+  {
+    "slug": "kamiooka-kin-kaitori",
+    "title": "上大岡の金買取 — 駅周辺の3店を公式情報で比較",
+    "shortTitle": "上大岡の金買取",
+    "badge": "上大岡",
+    "category": "region",
+    "description": "上大岡駅周辺の3店の営業時間・定休日・アクセスを公式の店舗情報で比較。"
+  },
+  {
+    "slug": "gin-mekki-mikata",
+    "title": "銀メッキの見分け方 — 刻印（SV925・AGP）の読み方と、めっきに含まれる銀の量",
+    "shortTitle": "銀メッキの見分け方",
+    "badge": "銀",
+    "description": "表示規定の刻印（AGP・SV925）、めっき層の銀の量と今日の値、RE:TANAKAでの買取の扱い。",
+    "category": "howto"
   }
 ]

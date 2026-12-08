@@ -169,7 +169,7 @@ export default function KikinzokuTohaPage() {
         </ul>
         <p className="text-sm text-warm-gray">確認日: 2026年11月25日。価格は変動します。産業用相場は業者間取引の参考価格で、店頭での売買価格とは異なります。</p>
 
-        <RelatedArticles currentSlug="kikinzoku-toha" relatedSlugs={["kin-toha", "platinum-toha", "palladium-toha", "kin-mitsudo", "platinum-silver-chigai", "kin-kaitori-hajimete"]} />
+        <RelatedArticles currentSlug="kikinzoku-toha" relatedSlugs={["rhodium-kakaku", "kin-toha", "platinum-toha", "palladium-toha", "kin-mitsudo", "platinum-silver-chigai", "kin-kaitori-hajimete"]} />
       </article>
     </div>
   </>);

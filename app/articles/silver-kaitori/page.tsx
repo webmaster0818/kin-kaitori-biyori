@@ -332,7 +332,7 @@ export default function SilverKaitoriPage() {
         <ExpertQA category="compare" />
         <RelatedArticles
           currentSlug="silver-kaitori"
-          relatedSlugs={["gin-toushi", "ichien-ginka", "nagano-olympic-kinen-kouka", "tokyo-olympic-1964-kinen-kouka", "platinum-silver-chigai", "platinum-pt900-kaitori", "platinum-kaitori", "k24-kaitori", "k18-kaitori", "kin-jundo-mikata", "kin-takaku-uru", "kin-kaitori-souba", "kaitori-houhou-hikaku"]}
+          relatedSlugs={["gin-mekki-mikata", "gin-toushi", "ichien-ginka", "nagano-olympic-kinen-kouka", "tokyo-olympic-1964-kinen-kouka", "platinum-silver-chigai", "platinum-pt900-kaitori", "platinum-kaitori", "k24-kaitori", "k18-kaitori", "kin-jundo-mikata", "kin-takaku-uru", "kin-kaitori-souba", "kaitori-houhou-hikaku"]}
         />
 
         <h2>まとめ</h2>

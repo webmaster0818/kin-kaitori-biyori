@@ -1083,3 +1083,12 @@ major都市8のde-thin: 浜松5/姫路5/藤沢5/東大阪5/枚方6/八王子5/�
 - 訂正: ①大吉 浜松駅前のアクセス「遠鉄新浜松駅から徒歩3分」は公式に無い → 「JR浜松駅から徒歩5分（遠鉄電車は新浜松駅の西出口から北へ）」②ザ・ゴールド 定休「年中無休（一部除く）」→公式「年中無休（一部夏季・年末年始は除く）」。追加: parking（大吉駅前＝提携2か所・成約で駐車代補助〔両替・金券除く〕／中沢柳通り＝専用2台無料・助信駅徒歩10分もアクセスに／ザ・ゴールド＝7台〔店舗情報欄。紹介文は「8台は停められる広さ」〕／大黒屋＝店舗前専用3台）。なんぼや出典URLを転送先 /gold-kaitori/shop/shizuoka/hamamatsu-brandshop/ に
 - updated 12-08・dateModified 12-08・sitemap は本頁のみ 12-08。precheck（out 361）全項目OK・ASP計測リンク 0=0・__next*.txt 削除。push 09:26（11:05 日次の前）→ 09:40 本番 ?cb= で反映確認（旧表記 0件）。Indexing は tomomi-2 枠切れ（55/55）→ sitemap 再送信
 - 点検 12/8 C3 /author/「監修者」＝否定文の誤検知（変更なし）
+
+### 2026-12-09 深夜02時 kwexp（競合ベンチマーク型ページ拡張・uridoki.net の queue 初日）: 新規5ページ
+- 作成: ロジウム 価格(1040)→/articles/rhodium-kakaku/・錦糸町 金買取(168)→/articles/kinshicho-kin-kaitori/・蒲田 金買取(112)→/articles/kamata-kin-kaitori/・上大岡 金買取(88)→/articles/kamiooka-kin-kaitori/・銀メッキ 見分け方(56)→/articles/gin-mekki-mikata/
+- 型: ロジウム＝palladium-toha と同じ元素・価格の解説型（投資判断なし）。駅3本＝kichijoji 等の indexable 地域ページ（LocalStores＝data/local-stores.ts に3地域を追加・各社公式で確認した店舗のみ）を簡素化し、営業時間・定休日の集計表（当サイトの集計）を足した型。銀メッキ＝k24gp-toha と同じ表示記号＋めっき層の量の計算型
+- skip: 津市（既存 /articles/tsu-kin-kaitori/ と重複＝noindex テンプレ）・新橋／十三／大森（公式で確認できた店舗が2店のみ。買取大吉の店舗一覧 503）・青山（なんぼや・おたからやの公式一覧に該当店なし）
+- 一次情報（12/9 確認）: 田中貴金属「産業用貴金属相場」2021-01〜2026-11 の各月ページ（/jp/guide/rate/rYYMM.html・Rh/Au 高値・安値・平均）／田中 貴金属元素データ Rh・Ag／USGS MCS2026 PGM（Rh 年平均・SA 生産 -9%・Rh +24%）／JJA 表示規定 2026年度改訂版（銀の表示法・めっき記号 AGP/AGIP/RHP・K18 RHP）／RE:TANAKA「お買取りできないもの」（メッキ品・メガネ枠）・銀製品の対象見直し（2021/4/1）／なんぼや 店舗一覧（東京・神奈川）と店舗ページ／おたからや公式店舗一覧（直営/FC 表示）と各店舗ページ
+- 独自: Rh÷Au（2021年 8〜16倍→2023/7 以降 2倍前後）・月内値幅率の比較・ピークからの下落率／めっき層の銀の量×日次銀価格の表／各駅の最も遅く閉まる店・定休日の内訳
+- 内部リンク: relatedSlugs（sumida・koto→kinshicho、ota・kawasaki→kamata、yokohama・kanagawa-ken→kamiooka、kikinzoku・white-gold・palladium→rhodium、silver・kin-mekki・k24gp→gin-mekki）。sitemap 178（新規5頁 lastmod 2026-12-09）
+- build EXIT0（ロック 02:15〜02:17・3回）・__next*.txt 削除・trust-audit check_page 5頁とも指摘0（out/ には書かない読み込み方）・precheck ✅全項目OK（366頁）・scaled-content-lint 違反0・heading-lint 新規該当0・ASP計測リンク 0。Indexing は未送信（親が実施）

@@ -158,7 +158,7 @@ export default function K24gpTohaPage() {
         <p className="text-sm text-warm-gray">確認日: 2026年11月14日。めっきの金の量は上記の式による計算値で、製品ごとの実測値ではありません。</p>
 
         <ServiceCaptureGrid label="当サイトで比較している買取サービス4社の公式サイト" />
-        <RelatedArticles currentSlug="k24gp-toha" relatedSlugs={["kin-lighter-kaitori", "kin-mekki-mikata", "kin-nisemono-mikata", "kin-jundo-mikata", "k24-kaitori", "white-gold-toha"]} />
+        <RelatedArticles currentSlug="k24gp-toha" relatedSlugs={["gin-mekki-mikata", "kin-lighter-kaitori", "kin-mekki-mikata", "kin-nisemono-mikata", "kin-jundo-mikata", "k24-kaitori", "white-gold-toha"]} />
       </article>
     </div>
   </>);

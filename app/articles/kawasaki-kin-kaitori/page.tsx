@@ -210,7 +210,7 @@ export default function KawasakiKinKaitoriPage() {
         <GoldPriceTrend />
         <ExpertQA category="region" />
         <NearbyAreas pref="神奈川県" areas={[{ slug: "atsugi-kin-kaitori", label: "厚木" }, { slug: "chigasaki-kin-kaitori", label: "茅ヶ崎" }, { slug: "ebina-kin-kaitori", label: "海老名" }, { slug: "fujisawa-kin-kaitori", label: "藤沢" }, { slug: "hadano-kin-kaitori", label: "秦野" }, { slug: "hiratsuka-kin-kaitori", label: "平塚" }, { slug: "isehara-kin-kaitori", label: "伊勢原" }, { slug: "kamakura-kin-kaitori", label: "鎌倉" }]} />
-        <RelatedArticles currentSlug="kawasaki-kin-kaitori" relatedSlugs={["yokohama-kin-kaitori", "tokyo-kin-kaitori", "kaitori-houhou-hikaku", "kin-kaitori-souba", "kin-takaku-uru", "daikichi-vs-nanboya", "kin-kaitori-sagi"]} />
+        <RelatedArticles currentSlug="kawasaki-kin-kaitori" relatedSlugs={["kamata-kin-kaitori", "yokohama-kin-kaitori", "tokyo-kin-kaitori", "kaitori-houhou-hikaku", "kin-kaitori-souba", "kin-takaku-uru", "daikichi-vs-nanboya", "kin-kaitori-sagi"]} />
 
         <DealerComparisonTable
           heading="川崎の金買取で利用できる主要サービス比較"

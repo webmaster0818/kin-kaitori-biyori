@@ -762,6 +762,32 @@ export const localStores: Record<string, CityStores> = {
       { name: "エコリング 福山南蔵王店", chain: "エコリング", address: "広島県福山市南蔵王町3丁目8-30", postalCode: "721-0973", hours: "11:00～18:30", closed: "水曜日・年末年始", access: "東福山駅より徒歩20分", parking: "敷地内無料駐車場4台", tel: "0120-594-850", sourceUrl: "https://www.eco-ring.com/shop/hiroshima/fukuyama/fukuyamaminamizaou" },
     ],
   },
+  "kinshicho-kin-kaitori": {
+    updated: "2026-12-09",
+    stores: [
+      { name: "なんぼや 錦糸町店", chain: "なんぼや", address: "東京都墨田区錦糸3-3-1 太田ビル2F", postalCode: "130-0013", hours: "11:00〜19:00", closed: "定休日なし", access: "JR線 錦糸町駅 北口改札より徒歩1分程度／東京メトロ半蔵門線 錦糸町駅 3番出口より徒歩1分程度", tel: "0120-66-1333", telNote: "総合案内", sourceUrl: "https://nanboya.com/gold-kaitori/shop/tokyo/kinshicho-brandshop/" },
+      { name: "おたからや 錦糸町北口店", chain: "おたからや", address: "東京都墨田区錦糸2丁目3-10", postalCode: "130-0013", hours: "10:00〜19:00", closed: "年中無休", access: "JR錦糸町駅 北口徒歩1分", tel: "0120-551-797", sourceUrl: "https://www.otakaraya-shop.jp/kinshichokitaguchi/" },
+      { name: "おたからや 錦糸町マルイ店", chain: "おたからや", address: "東京都墨田区江東橋3丁目9-10 錦糸町マルイ", postalCode: "130-0022", hours: "10:00〜20:00", closed: "年中無休（12月31日〜1月3日は年末年始休業）", tel: "0120-803-650", sourceUrl: "https://www.otakaraya-shop.jp/kinshicho-0101/" },
+      { name: "おたからや 錦糸町店", chain: "おたからや", address: "東京都墨田区江東橋4-19-2 キャッスルマンション錦糸町 303号室", postalCode: "130-0022", hours: "10:30〜18:00", closed: "月曜日", access: "JR総武線・東京メトロ半蔵門線 錦糸町駅より徒歩3分", tel: "03-5625-7411", sourceUrl: "https://kinshicho.original-otakaraya.net/" },
+    ],
+  },
+  "kamata-kin-kaitori": {
+    updated: "2026-12-09",
+    stores: [
+      { name: "なんぼや 東急プラザ蒲田店", chain: "なんぼや", address: "東京都大田区西蒲田7-69-1 東急プラザ蒲田 4F", postalCode: "144-0051", hours: "10:00〜20:00（最終受付19:30）", access: "JR線 蒲田駅 中央改札より徒歩1分程度／東急池上線・東急多摩川線 蒲田駅 改札口より徒歩1分程度", tel: "0120-66-1333", telNote: "総合案内", sourceUrl: "https://nanboya.com/gold-kaitori/shop/tokyo/kamata-brandshop/" },
+      { name: "おたからや 蒲田西口本店", chain: "おたからや", address: "東京都大田区西蒲田7丁目65-1 サンライズモール", postalCode: "144-0051", hours: "10:00〜19:00", closed: "年中無休（年末年始は除く）", access: "JR蒲田駅 西口より徒歩3分", tel: "0120-555-600", sourceUrl: "https://www.otakaraya.jp/shop/kamata-nishiguchi/" },
+      { name: "おたからや 蒲田東口店", chain: "おたからや", address: "東京都大田区蒲田5-2-6", postalCode: "144-0052", hours: "10:30〜18:00", closed: "不定休", access: "JR京浜東北線 蒲田駅東口 徒歩2分", tel: "03-6424-8909", sourceUrl: "https://www.otakaraya-shop.jp/kamata/" },
+      { name: "おたからや 京急蒲田店", chain: "おたからや", address: "東京都大田区蒲田4-18-12 クオーレイナバ1階", postalCode: "144-0052", hours: "10:00〜19:00", closed: "不定休（12月31日〜1月3日は年末年始休業）", access: "京浜急行 京急蒲田駅西口 徒歩0分", tel: "0120-365-749", sourceUrl: "https://www.otakaraya-shop.jp/kq-kamata/" },
+    ],
+  },
+  "kamiooka-kin-kaitori": {
+    updated: "2026-12-09",
+    stores: [
+      { name: "なんぼや ウィング上大岡店", chain: "なんぼや", address: "神奈川県横浜市港南区上大岡西1-6-1 ウィング上大岡3F", postalCode: "233-0002", hours: "10:00〜20:00（最終受付19:30）", access: "京急本線 上大岡駅 出口（3階）から駅直結／横浜市営ブルーライン 上大岡駅より徒歩3分", tel: "0120-66-1333", telNote: "総合案内", sourceUrl: "https://nanboya.com/gold-kaitori/shop/kanagawa/wing-kamiooka-brandshop/" },
+      { name: "おたからや 上大岡本店", chain: "おたからや", address: "神奈川県横浜市港南区上大岡西1丁目18-5 ミオカ 1階", postalCode: "233-0002", hours: "10:00〜19:00", closed: "年中無休（年末年始は除く）", access: "京急線 上大岡駅 西口より徒歩2分／市営地下鉄 上大岡駅 7番出口より徒歩1分", tel: "0120-555-600", sourceUrl: "https://www.otakaraya.jp/shop/kamiooka/" },
+      { name: "おたからや 上大岡中央商店街店", chain: "おたからや", address: "神奈川県横浜市港南区上大岡西1丁目16-15", postalCode: "233-0002", hours: "10:00〜19:00", closed: "年中無休（年末年始は除く）", access: "上大岡駅より徒歩1分", tel: "0120-555-600", sourceUrl: "https://www.otakaraya.jp/shop/kamiooka-chuo/" },
+    ],
+  },
 };
 
 export function getLocalStores(citySlug: string): CityStores | undefined {
