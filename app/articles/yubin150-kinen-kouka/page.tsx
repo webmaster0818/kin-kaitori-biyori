@@ -136,7 +136,7 @@ export default function Yubin150KinenKoukaPage() {
         </ul>
         <p className="text-sm text-warm-gray">確認日: 2026年12月8日。価格は毎日変動します。お取引の前に、各社の最新情報をご確認ください。</p>
 
-        <RelatedArticles currentSlug="yubin150-kinen-kouka" relatedSlugs={["kindai-tsuka150-kinen-kouka", "fifa2002-kinen-kinka", "okinawa-fukki50-kinen-kouka", "kinka-kaitori-guide", "silver-kaitori", "kin-kaitori-zeikin"]} />
+        <RelatedArticles currentSlug="yubin150-kinen-kouka" relatedSlugs={["shinkansen-kinen-kouka", "chihou-jichi60-kinen-kouka", "kindai-tsuka150-kinen-kouka", "fifa2002-kinen-kinka", "okinawa-fukki50-kinen-kouka", "kinka-kaitori-guide", "silver-kaitori", "kin-kaitori-zeikin"]} />
       </article>
     </div>
   </>);

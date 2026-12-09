@@ -100,6 +100,7 @@ export default function KobanKachiPage() {
         </div>
         <p className="text-sm text-warm-gray">地金としての値＝金の量（重さ×品位）×田中貴金属の金の店頭買取価格（{pubLabel}・1g {yen(AU_BUY)}円）。品位は貨幣博物館が示す概数で、実物の重さ・品位は1枚ごとに異なります。業者の買取価格ではありません。</p>
         <p>同じ「1両」の小判でも、慶長小判と万延小判では金の量に約{(keicho / (KOBAN[3].w * KOBAN[3].r)).toFixed(0)}倍の差があります（当サイトの計算）。貨幣博物館は、江戸時代の改鋳の目的として、物価や貨幣量の調整、改鋳で得られる利益による幕府の財政赤字の補てんなどを挙げ、正徳・享保の改鋳を除いて、金の含有量や重量を落とす改鋳が行われたと説明しています。</p>
+        <p>表にない小判のうち、<Link href="/articles/genbun-koban/">元文小判</Link>（1736年）・<Link href="/articles/bunsei-koban/">文政小判</Link>（1819年）・<Link href="/articles/ansei-koban/">安政小判</Link>（1859年）は、同館の常設展示図録の重さ・品位から金の量を計算しています。</p>
 
         <h2>大判に含まれる金の量</h2>
         <p>貨幣博物館によると、大判は軍用・賞賜・贈答などのためのもので、江戸時代には5種類（慶長・元禄・享保・天保・万延）が発行されました。重さは165gで、金の含有率は68%前後とほぼ一定でした（元禄大判は52%、万延大判は37%）。</p>
@@ -159,7 +160,7 @@ export default function KobanKachiPage() {
         </ul>
         <p className="text-sm text-warm-gray">確認日: 2026年11月16日。金価格は変動します。ご売却の際は、各業者の最新の買取価格をご確認ください。</p>
 
-        <RelatedArticles currentSlug="koban-kachi" relatedSlugs={["kinka-kaitori-guide", "ichien-ginka", "meiji-kinka", "kin-gram-keisan", "k22-kaitori", "kin-jundo-mikata", "sakin-toha", "kin-honisei"]} />
+        <RelatedArticles currentSlug="koban-kachi" relatedSlugs={["kinka-kaitori-guide", "genbun-koban", "bunsei-koban", "ansei-koban", "ichien-ginka", "meiji-kinka", "kin-gram-keisan", "k22-kaitori", "kin-jundo-mikata", "sakin-toha", "kin-honisei"]} />
       </article>
     </div>
   </>);

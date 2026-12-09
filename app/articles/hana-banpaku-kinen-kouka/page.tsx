@@ -149,7 +149,7 @@ export default function HanaBanpakuKinenKoukaPage() {
         </ul>
         <p className="text-sm text-warm-gray">確認日: 2026年12月8日。価格は毎日変動します。お取引の前に、各社の最新情報をご確認ください。</p>
 
-        <RelatedArticles currentSlug="hana-banpaku-kinen-kouka" relatedSlugs={["nagano-olympic-kinen-kouka", "aichi-expo-kinen-kinka", "myakumyaku-kinka", "silver-kaitori", "goseikon-kinen-kinka", "kinka-kaitori-guide"]} />
+        <RelatedArticles currentSlug="hana-banpaku-kinen-kouka" relatedSlugs={["chihou-jichi60-kinen-kouka", "nagano-olympic-kinen-kouka", "aichi-expo-kinen-kinka", "myakumyaku-kinka", "silver-kaitori", "goseikon-kinen-kinka", "kinka-kaitori-guide"]} />
       </article>
     </div>
   </>);
