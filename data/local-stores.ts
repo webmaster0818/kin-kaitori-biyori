@@ -368,7 +368,7 @@ export const localStores: Record<string, CityStores> = {
     ],
   },
   "toyokawa-kin-kaitori": {
-    updated: "2026-11-06",
+    updated: "2026-12-09",
     stores: [
       {
         name: "買取大吉 諏訪町駅前店",
@@ -378,6 +378,7 @@ export const localStores: Record<string, CityStores> = {
         closed: "月曜日",
         access: "名鉄豊川線 諏訪町駅より徒歩1分",
         tel: "0533-95-2234",
+        parking: "敷地内に駐車場（無料）",
         sourceUrl: "https://www.kaitori-daikichi.jp/store/suwachoekimae/",
       },
       {
@@ -387,8 +388,9 @@ export const localStores: Record<string, CityStores> = {
         postalCode: "441-1231",
         hours: "10:00〜18:00",
         closed: "日曜日・祝日",
-        access: "県道151号、三河一宮郵便局すぐそば",
+        access: "県道151号、三河一宮郵便局すぐ側",
         tel: "0533-56-3481",
+        parking: "店舗併設駐車場あり（詳細は店舗に確認）",
         sourceUrl: "https://www.otakaraya-shop.jp/mikawaichinomiya/",
       },
       {
@@ -399,6 +401,7 @@ export const localStores: Record<string, CityStores> = {
         hours: "10:00〜19:00（施設に準ずる）",
         access: "イオン豊川開運通店内（無料駐車場あり）",
         tel: "0120-425-821",
+        parking: "イオン豊川開運通店の無料駐車場",
         sourceUrl: "https://buysell-kaitori.com/store/aeon-toyokawa/",
       },
       {
@@ -409,6 +412,7 @@ export const localStores: Record<string, CityStores> = {
         hours: "10:00〜21:00（買取最終受付19:00）",
         access: "名鉄豊川線 八幡駅より徒歩約10分",
         tel: "0533-95-2003",
+        parking: "提携駐車場：イオンモール豊川の施設内駐車場（3,840台）",
         sourceUrl: "https://komehyo.jp/kaitori/shop/kc-aeonmall_toyokawa",
       },
     ],
