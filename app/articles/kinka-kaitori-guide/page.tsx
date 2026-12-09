@@ -145,6 +145,7 @@ export default function KinkaKaitoriGuidePage() {
           <h2>メイプルリーフ金貨（カナダ）</h2>
 
           <p>メイプルリーフ金貨はカナダ王室造幣局が発行する地金型金貨で、<strong>純度99.99%（K24）の純金</strong>として高く評価されます。世界で最も流通量が多い金貨の一つであり、どの買取業者でもスムーズに売却できます。</p>
+          <p>同じカナダ王室造幣局の金貨でも、記念金貨の<Link href="/articles/canada-100dollar-kinka/">カナダ100ドル金貨</Link>は14金・22金で、純金のメイプルリーフ金貨とは含まれる金の量が異なります。</p>
 
           <ul>
             <li>純度99.99%・1オンス＝約31.1gが評価の基準</li>
@@ -295,7 +296,7 @@ export default function KinkaKaitoriGuidePage() {
           <ServiceCaptureGrid label="当サイトで比較している買取サービス4社の公式サイト" />
           <RelatedArticles
             currentSlug="kinka-kaitori-guide"
-            relatedSlugs={["koban-kachi", "rugby2019-kinen-kinka", "yubin150-kinen-kouka", "kindai-tsuka150-kinen-kouka", "hana-banpaku-kinen-kouka", "seoul-olympic-kinen-coin", "gozaii60-kinen-kinka", "gosokui-kinen-kinka", "myakumyaku-kinka", "nagano-olympic-kinen-kouka", "ichien-ginka", "kinka-ingot-kaitori", "vienna-kinka-kaitori", "ingot-100g-kaitori", "k24-kaitori", "k22-kaitori", "kin-nobebo-kaitori", "kin-kaitori-zeikin", "kin-takaku-uru", "kin-kaitori-souba", "kaitori-houhou-hikaku", "ounce-gram", "krugerrand-kaitori", "sovereign-kaitori", "kinka-kounyusaki", "britannia-kinka", "goseikon-kinen-kinka", "tokyo2020-kinen-kinka", "tokyo-olympic-1964-kinen-kouka", "meiji-kinka", "ducat-kinka", "queens-beasts-kinka", "peter-rabbit-kinka", "aichi-expo-kinen-kinka", "okinawa-fukki50-kinen-kouka", "fifa2002-kinen-kinka"]}
+            relatedSlugs={["koban-kachi", "canada-100dollar-kinka", "rugby2019-kinen-kinka", "yubin150-kinen-kouka", "kindai-tsuka150-kinen-kouka", "hana-banpaku-kinen-kouka", "seoul-olympic-kinen-coin", "gozaii60-kinen-kinka", "gosokui-kinen-kinka", "myakumyaku-kinka", "nagano-olympic-kinen-kouka", "ichien-ginka", "kinka-ingot-kaitori", "vienna-kinka-kaitori", "ingot-100g-kaitori", "k24-kaitori", "k22-kaitori", "kin-nobebo-kaitori", "kin-kaitori-zeikin", "kin-takaku-uru", "kin-kaitori-souba", "kaitori-houhou-hikaku", "ounce-gram", "krugerrand-kaitori", "sovereign-kaitori", "kinka-kounyusaki", "britannia-kinka", "goseikon-kinen-kinka", "tokyo2020-kinen-kinka", "tokyo-olympic-1964-kinen-kouka", "meiji-kinka", "ducat-kinka", "queens-beasts-kinka", "peter-rabbit-kinka", "aichi-expo-kinen-kinka", "okinawa-fukki50-kinen-kouka", "fifa2002-kinen-kinka"]}
           />
 
           <DealerComparisonTable

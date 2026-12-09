@@ -112,7 +112,7 @@ export default function HanaBanpakuKinenKoukaPage() {
             <thead><tr><th>年銘</th><th>記念行事</th><th>品位</th><th>発行枚数</th><th>引換開始日</th></tr></thead>
             <tbody>
               {SAME_SPEC.map((c) => (
-                <tr key={c.name}><td>{c.y}</td><td>{c.name}</td><td>{c.metal}</td><td>{c.count}</td><td>{c.start}</td></tr>
+                <tr key={c.name}><td>{c.y}</td><td>{c.name === "裁判所制度100周年" ? <Link href="/articles/saibansho100-kinen-kouka/">{c.name}</Link> : c.name}</td><td>{c.metal}</td><td>{c.count}</td><td>{c.start}</td></tr>
               ))}
             </tbody>
           </table>
@@ -149,7 +149,7 @@ export default function HanaBanpakuKinenKoukaPage() {
         </ul>
         <p className="text-sm text-warm-gray">確認日: 2026年12月8日。価格は毎日変動します。お取引の前に、各社の最新情報をご確認ください。</p>
 
-        <RelatedArticles currentSlug="hana-banpaku-kinen-kouka" relatedSlugs={["chihou-jichi60-kinen-kouka", "nagano-olympic-kinen-kouka", "aichi-expo-kinen-kinka", "myakumyaku-kinka", "silver-kaitori", "goseikon-kinen-kinka", "kinka-kaitori-guide"]} />
+        <RelatedArticles currentSlug="hana-banpaku-kinen-kouka" relatedSlugs={["saibansho100-kinen-kouka", "chihou-jichi60-kinen-kouka", "nagano-olympic-kinen-kouka", "aichi-expo-kinen-kinka", "myakumyaku-kinka", "silver-kaitori", "goseikon-kinen-kinka", "kinka-kaitori-guide"]} />
       </article>
     </div>
   </>);

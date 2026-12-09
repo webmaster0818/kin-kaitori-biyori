@@ -1114,3 +1114,12 @@ major都市8のde-thin: 浜松5/姫路5/藤沢5/東大阪5/枚方6/八王子5/�
 - 独自: 新幹線千円銀貨の販売年（2014）と今日の銀の値÷販売価格・損益分岐の銀価格、100円9種の合計枚数／47都道府県の販売年の銀の値と販売価格比の一覧／小判は前後の小判との金の量の比（元文÷享保・文政÷元文・安政÷天保・万延÷安政）
 - 内部リンク: koban-kachi に元文・文政・安政への1文＋relatedSlugs、yubin150・hana-banpaku の relatedSlugs、metadata +5。sitemap 186（新規5頁 lastmod 2026-12-10）
 - build EXIT0（ロック 02:09〜02:10）・__next*.txt 削除・trust-audit check_page 6頁（新規5＋koban-kachi）とも指摘0（out/ には書かない読み込み方）・precheck ✅全項目OK（374頁）・scaled-content-lint 違反0・heading-lint 新規該当0・ASP計測リンク 0。Indexing は未送信（親が実施）
+
+### 2026-12-10 深夜04時 kwexp（競合ベンチマーク型ページ拡張・古銭価値情報 xn--1sq5l29g5ufyzmdp9e.com の queue 2回目）: 新規5ページ
+- 作成: 宝永小判(136)→/articles/houei-koban/・小型50銭銀貨(136)→/articles/kogata-50sen-ginka/・カナダ 100ドル金貨(88)→/articles/canada-100dollar-kinka/・二十銭銀貨(40)→/articles/nijissen-ginka/・裁判所制度100周年 記念硬貨(16)→/articles/saibansho100-kinen-kouka/（型＝小判は koban-kachi/ansei-koban と同じ「重さ×品位＝金の量と地金としての値」、銀貨は ichien-ginka と同じ型、記念貨幣は hana-banpaku と同じ「規格＋含まれる金属の値（日次 json 連動）」）
+- 作らず空欄のまま: 天正長大判（重さ＝朝に確認）・秋田銀判・メキシコ 貿易銀（5本に達したため未着手）
+- 一次情報（12/10 確認）: 貨幣博物館『常設展示図録』webP40_51（宝永小判 1710 84%/9g・元禄 1695 57%/18g・正徳 1714 84%/18g・享保 1715 87%/18g・元禄の改鋳/正徳・享保の改鋳の説明・小判と一分金4:1）・同館 historyfaq（正徳・享保の改鋳は元禄・宝永の改鋳がもたらした物価高騰の是正）／同館「明治以降の貨幣（2022年8月現在）」（五十銭銀貨5型・二十銭銀貨3型の直径・重さ・品位・通用期限 昭和28.12.31、大正11年 五十銭 鳳凰 銀72 23.50mm 4.95g）／造幣局 data_kinen_page18・19（裁判所制度100周年・議会開設100周年 5千円銀貨 銀925 15g 30mm・図柄）／財務省「記念貨幣一覧（2026.12.1現在）」（各500万枚・引換開始 H2/10/23・H2/11/21・式典 H2/11/1・11/29）／田中「年次銀価格推移」1990 24.82円／Royal Canadian Mint 製品アーカイブ7種（1976 14kt 13.34g 650,000・22kt 16.97g 350,000・1977/1978/1979 22kt 16.97g・1995 14kt 13.34g・2005 14kt 12g）／RE:TANAKA（円表記の法定通貨・通貨の記載がある外国製コインは買取不可、小判・大判は工芸品として対象）
+- 独自: 宝永小判は品位↑・重さ半分で金の量は元禄の約74%・正徳の50%／五十銭銀貨5型の銀の量（大正11年型は明治6年型の約33%）／二十銭÷五十銭の重さの比が3型とも約0.40＝額面比どおり／平成2年の同規格5千円銀貨3種の比較と銀の値が額面に並ぶ銀価格／カナダ100ドル金貨 14金と22金で金の量 約2倍
+- 「小型50銭銀貨」は当サイトの呼び分け（一覧で最も小さい大正11年型）と本文に明記。RCM の1976 22kt・1978 のページは額面欄 $1 表示（製品名 $100 で掲載）。houei の元禄小判は図録 18g（koban-kachi は 17.9g）と注記
+- 内部リンク: koban-kachi 本文1文＋relatedSlugs→houei、ichien-ginka relatedSlugs→50銭/20銭、hana-banpaku の同規格表の行リンク＋relatedSlugs→saibansho、kinka-kaitori-guide メイプル節に1文＋relatedSlugs→canada。metadata +5。sitemap 191（新規5頁 lastmod 2026-12-10）
+- build EXIT0（ロック 04:09）・__next*.txt 削除・trust-audit check_page 9頁（新規5＋リンク元4）とも指摘0（out/ には書かない読み込み方）・precheck ✅全項目OK（379頁）・scaled-content-lint 違反0・heading-lint 新規該当0・ASP計測リンク 0。Indexing は未送信（親が実施）

@@ -141,7 +141,7 @@ export default function IchienGinkaPage() {
         </ul>
         <p className="text-sm text-warm-gray">確認日: 2026年12月7日。価格は毎日変動します。お取引の前に、各社の最新情報をご確認ください。</p>
 
-        <RelatedArticles currentSlug="ichien-ginka" relatedSlugs={["koban-kachi", "meiji-kinka", "silver-kaitori", "gin-kaitori", "kinka-kaitori-guide", "kin-honisei"]} />
+        <RelatedArticles currentSlug="ichien-ginka" relatedSlugs={["koban-kachi", "meiji-kinka", "kogata-50sen-ginka", "nijissen-ginka", "silver-kaitori", "gin-kaitori", "kinka-kaitori-guide", "kin-honisei"]} />
       </article>
     </div>
   </>);
