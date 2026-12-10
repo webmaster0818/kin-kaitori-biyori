@@ -525,14 +525,14 @@ export const localStores: Record<string, CityStores> = {
     ],
   },
   "nagoya-kin-kaitori": {
-    updated: "2026-11-07",
+    updated: "2026-12-10",
     stores: [
-      { name: "買取大吉 名古屋錦店", chain: "買取大吉", address: "愛知県名古屋市中区錦2-6-25", hours: "10:00〜19:00", closed: "年中無休", access: "名古屋市営地下鉄桜通線 丸の内駅より徒歩4分", tel: "0120-02-8268", sourceUrl: "https://www.kaitori-daikichi.jp/store/nagoya-nishiki/" },
-      { name: "なんぼや メルサ栄店", chain: "なんぼや", address: "愛知県名古屋市中区栄3-4-5 メルサ栄本店 4F", postalCode: "460-0008", hours: "10:00〜20:00（最終受付19:30）", closed: "施設に準ずる", access: "地下鉄東山線・名城線 栄駅より徒歩1分", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/shop/melsa-sakae-brandshop/" },
+      { name: "買取大吉 名古屋錦店", chain: "買取大吉", address: "愛知県名古屋市中区錦2-6-25", hours: "10:00〜19:00", closed: "年中無休", access: "名古屋市営地下鉄桜通線 丸の内駅より徒歩4分", parking: "店舗前の通りにパーキングメーター（60分300円・8:00〜20:00）", tel: "0120-02-8268", sourceUrl: "https://www.kaitori-daikichi.jp/store/nagoya-nishiki/" },
+      { name: "なんぼや メルサ栄店", chain: "なんぼや", address: "愛知県名古屋市中区栄3-4-5 メルサ栄本店 4F", postalCode: "460-0008", hours: "10:00〜20:00（最終受付19:30）", closed: "施設に準ずる", access: "地下鉄東山線・名城線 栄駅より徒歩1分", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/shop/aichi/melsa-sakae-brandshop/" },
       { name: "バイセル 名古屋栄セントラルパーク店", chain: "BUYSELL（バイセル）", address: "愛知県名古屋市中区錦3-15-13 セントラルパーク地下街 B1F 22番", postalCode: "460-0003", hours: "月〜土 10:00〜21:00／日祝 10:00〜20:00", access: "地下鉄桜通線・名城線 久屋大通駅より徒歩1分", tel: "0120-638-164", sourceUrl: "https://buysell-kaitori.com/store/nagoya/" },
-      { name: "大黒屋ブランド館 名古屋大須店", chain: "大黒屋", address: "愛知県名古屋市中区大須3-26-40 高田ビル", hours: "10:30〜19:30", closed: "年中無休（年末年始を除く）", access: "地下鉄鶴舞線・名城線 上前津駅より徒歩4分", tel: "052-269-0733", sourceUrl: "https://shichi.e-daikoku.com/shop/nagoya/" },
-      { name: "なんぼや 名古屋エスカ店", chain: "なんぼや", address: "愛知県名古屋市中村区椿町6-9 エスカ地下街", postalCode: "453-0015", hours: "10:00〜20:00", closed: "エスカ定休日に準ずる", access: "JR名古屋駅 中央口より徒歩1分", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/shop/nagoya-esca-brandshop/" },
-      { name: "なんぼや 名古屋サンロード店", chain: "なんぼや", address: "愛知県名古屋市中村区名駅4-7-25先 名駅地下街サンロード", postalCode: "450-0002", hours: "10:00〜20:00", closed: "施設に準ずる", access: "JR名古屋駅 桜通口より徒歩4分", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/shop/nagoya-brandshop/" },
+      { name: "大黒屋ブランド館 名古屋大須店", chain: "大黒屋", address: "愛知県名古屋市中区大須3-26-40 高田ビル", hours: "10:30〜19:30", closed: "年中無休（年末年始を除く）", access: "地下鉄鶴舞線・名城線 上前津駅より徒歩4分", parking: "提携駐車場（名鉄協商パーキング各駐車場・名古屋市営大須駐車場・Dパーキング大須ういろビル）。質・買取の成約時に駐車サービス券500円分", tel: "052-269-0733", sourceUrl: "https://shichi.e-daikoku.com/shop/nagoya/" },
+      { name: "なんぼや 名古屋エスカ店", chain: "なんぼや", address: "愛知県名古屋市中村区椿町6-9 エスカ地下街", postalCode: "453-0015", hours: "10:00〜20:00", closed: "エスカ定休日に準ずる", access: "JR名古屋駅 中央口より徒歩1分", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/shop/aichi/nagoya-esca-brandshop/" },
+      { name: "なんぼや 名古屋サンロード店", chain: "なんぼや", address: "愛知県名古屋市中村区名駅4-7-25先 名駅地下街サンロード", postalCode: "450-0002", hours: "10:00〜20:00", closed: "施設に準ずる", access: "JR名古屋駅 桜通口より徒歩4分", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/shop/aichi/nagoya-brandshop/" },
     ],
   },
   "ueda-kin-kaitori": {

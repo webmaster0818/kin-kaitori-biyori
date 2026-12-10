@@ -63,7 +63,7 @@ function ArticleSchema() {
     "@type": "Article",
     headline: "名古屋の金・ブランド買取｜栄生・近鉄名古屋・本陣・ささしまライブ 駅別の店舗と徒歩分【2026年12月】",
     datePublished: "2026-04-24",
-    dateModified: "2026-11-20",
+    dateModified: "2026-12-10",
     author: { "@type": "Organization", name: "金買取びより" },
     publisher: { "@type": "Organization", name: "金買取びより", url: "https://gold-biyori.com" },
     description: "栄生駅は徒歩5分に買取大吉（金・宝石・ブランド品）、近鉄名古屋駅は正面出口徒歩1分になんぼや、ささしまライブ駅は直線約470mにおたからや。本陣駅は徒歩6分にエコリング（金・宝石・ブランド）。駅別に金・宝石・ブランドの買取店を公式で確認（2026年12月2日）。",
