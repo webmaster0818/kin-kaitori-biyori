@@ -131,7 +131,7 @@ export default function AnseiKobanPage() {
         </ul>
         <p className="text-sm text-warm-gray">確認日: 2026年12月10日。金価格は変動します。ご売却の際は、各業者の最新の買取価格をご確認ください。</p>
 
-        <RelatedArticles currentSlug="ansei-koban" relatedSlugs={["koban-kachi", "genbun-koban", "bunsei-koban", "meiji-kinka", "ichien-ginka", "kinka-kaitori-guide", "kin-gram-keisan"]} />
+        <RelatedArticles currentSlug="ansei-koban" relatedSlugs={["tempo-goryoban", "koban-kachi", "genbun-koban", "bunsei-koban", "meiji-kinka", "ichien-ginka", "kinka-kaitori-guide", "kin-gram-keisan"]} />
       </article>
     </div>
   </>);

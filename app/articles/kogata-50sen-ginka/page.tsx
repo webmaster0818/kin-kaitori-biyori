@@ -106,7 +106,7 @@ export default function Kogata50senGinkaPage() {
           <li><strong>地金の買取店では扱いが分かれる</strong>: 田中貴金属のRE:TANAKAは「円表記のある法定通貨」を買取できないものに挙げ、歴史的価値など貴金属以外の価値は評価しないとしています（2026年12月10日確認）。銭表記の旧貨幣の扱いは同ページに記載がないため、持ち込む前に店舗へご確認ください。</li>
           <li><strong>磨かない・まとめて量る</strong>: 表面を磨くと状態が変わります。枚数が多い場合は、年号ごとに分けて重さを量っておくと、上の表の重さと比べられます。</li>
         </ul>
-        <p>同じ時代の銀貨は<Link href="/articles/ichien-ginka/">一円銀貨</Link>・<Link href="/articles/nijissen-ginka/">二十銭銀貨</Link>、銀製品全般の売り方は<Link href="/articles/silver-kaitori/">銀の買取</Link>でご説明しています。</p>
+        <p>竜・旭日の五十銭銀貨を含む型ごとの見分け方は<Link href="/articles/gojissen-ginka/">50銭銀貨の価値</Link>、同じ時代の銀貨は<Link href="/articles/ichien-ginka/">一円銀貨</Link>・<Link href="/articles/nijissen-ginka/">二十銭銀貨</Link>、銀製品全般の売り方は<Link href="/articles/silver-kaitori/">銀の買取</Link>でご説明しています。</p>
 
         <h2>よくある質問</h2>
         <div className="space-y-3 not-prose">
@@ -129,7 +129,7 @@ export default function Kogata50senGinkaPage() {
         </ul>
         <p className="text-sm text-warm-gray">確認日: 2026年12月10日。銀価格は変動します。ご売却の際は、各業者の最新の買取価格をご確認ください。</p>
 
-        <RelatedArticles currentSlug="kogata-50sen-ginka" relatedSlugs={["nijissen-ginka", "ichien-ginka", "meiji-kinka", "silver-kaitori", "koban-kachi", "kinka-kaitori-guide"]} />
+        <RelatedArticles currentSlug="kogata-50sen-ginka" relatedSlugs={["gojissen-ginka", "jussen-ginka", "nijissen-ginka", "ichien-ginka", "meiji-kinka", "silver-kaitori", "koban-kachi", "kinka-kaitori-guide"]} />
       </article>
     </div>
   </>);

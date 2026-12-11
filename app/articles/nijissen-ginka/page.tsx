@@ -134,7 +134,7 @@ export default function NijissenGinkaPage() {
         </ul>
         <p className="text-sm text-warm-gray">確認日: 2026年12月10日。銀価格は変動します。ご売却の際は、各業者の最新の買取価格をご確認ください。</p>
 
-        <RelatedArticles currentSlug="nijissen-ginka" relatedSlugs={["kogata-50sen-ginka", "ichien-ginka", "meiji-kinka", "silver-kaitori", "kinka-kaitori-guide"]} />
+        <RelatedArticles currentSlug="nijissen-ginka" relatedSlugs={["gojissen-ginka", "jussen-ginka", "kogata-50sen-ginka", "ichien-ginka", "meiji-kinka", "silver-kaitori", "kinka-kaitori-guide"]} />
       </article>
     </div>
   </>);

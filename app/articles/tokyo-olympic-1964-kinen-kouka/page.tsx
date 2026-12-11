@@ -120,7 +120,7 @@ export default function TokyoOlympic1964KinenKoukaPage() {
         </ul>
         <p className="text-sm text-warm-gray">確認日: 2026年12月7日。価格は毎日変動します。お取引の前に、各社の最新情報をご確認ください。</p>
 
-        <RelatedArticles currentSlug="tokyo-olympic-1964-kinen-kouka" relatedSlugs={["nagano-olympic-kinen-kouka", "tokyo2020-kinen-kinka", "silver-kaitori", "ichien-ginka", "kinka-kaitori-guide"]} />
+        <RelatedArticles currentSlug="tokyo-olympic-1964-kinen-kouka" relatedSlugs={["hyakuen-ginka", "nagano-olympic-kinen-kouka", "tokyo2020-kinen-kinka", "silver-kaitori", "ichien-ginka", "kinka-kaitori-guide"]} />
       </article>
     </div>
   </>);
