@@ -1144,3 +1144,8 @@ major都市8のde-thin: 浜松5/姫路5/藤沢5/東大阪5/枚方6/八王子5/�
 - 独自: 五両判の金は天保小判5枚分の約91%・1両あたりの金の比較／100円銀貨の銀の値が額面と並ぶ銀価格／十銭銀貨の明治40年型は明治6年型の約75%・五銭/十銭/二十銭の1銭あたりの銀／竜50銭2枚は一円銀貨1枚の約89%
 - 内部リンク: kogata 本文1文＋relatedSlugs→gojissen・jussen、nijissen・ichien→jussen・gojissen（ichien は hyakuen も）、tokyo-olympic→hyakuen、koban-kachi・bunsei・ansei→tempo-goryoban。metadata +4。sitemap 195（新規4頁 lastmod 2026-12-11）
 - build EXIT0（ロック 20:08・20:09 の2回＝文言修正）・__next*.txt 削除・trust-audit check_page 4頁とも指摘0（out/ には書かない読み込み方）・precheck ✅全項目OK（383頁）・scaled-content-lint 違反0・heading-lint 新規該当0・ASP計測リンク 0。Indexing は未送信（親が実施）
+
+### 2026-12-12 朝ルーチン: nagoya 駅別早見表 18店のうち16店を公式で再照合＝一致・確認日 11/7→12/12（src 2917eec / deploy a93af4f94c）
+- 12/12 curl（UA 指定なし）: 大吉 中村栄生・名古屋錦／かんてい局 錦三丁目（店舗頁＋徒歩分のお知らせ）／堀田商事 栄地下／おたからや 名古屋本店・本山店（加盟店サイト）・太閤店／バイセル KITTE名古屋・栄セントラルパーク・同2号店／KOMEHYO 栄森の地下街・八事／なんぼや サンロード・エスカ・メルサ栄（時間は /shop/aichi/<slug>/notice-status）／大黒屋 栄＝住所・アクセス・営業時間・定休すべて一致（変更なし）
+- エコリング 名古屋本山・名古屋中村は 403（回避せず）→ 本文に「公式ページが取得できず 本山 11/7・中村 12/2 の確認」と明記。おたからや店舗一覧（本山の「日曜日・祝日」表記）は一覧が JS 描画で取れず 11/7 のまま
+- build EXIT0（ロック 09:25）・__next*.txt 削除・gen-sitemap・precheck 全項目OK・ASP計測リンク 0=0・sponsored 1598=1598。push 09:26（11:05 日次の前）。点検 12/12 C3 /author/「監修者」＝「掲載していないもの」の否定文・Person 0＝誤検知（変更なし）
