@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "source": "https://gold.tanaka.co.jp/commodity/souba/",
   "source_label": "田中貴金属",
-  "fetched_at": "2026-12-11T11:05:00.626629",
+  "fetched_at": "2026-12-12T11:05:04.146566",
   "tanaka_published_at": null,
   "retanaka_ag_recycle_per_g": 140,
-  "retanaka_published_at": "2026-12-11 09:30",
+  "retanaka_published_at": "2026-12-12 09:30",
   "tanaka_official": {
-    "au_buyback_per_g": 20722,
-    "au_retail_per_g": 21079,
-    "pt_buyback_per_g": 7200,
-    "pt_retail_per_g": 7623,
-    "ag_buyback_per_g": 239.91,
-    "ag_retail_per_g": 256.96
+    "au_buyback_per_g": 21025,
+    "au_retail_per_g": 21574,
+    "pt_buyback_per_g": 7227,
+    "pt_retail_per_g": 7777,
+    "ag_buyback_per_g": 235.51,
+    "ag_retail_per_g": 268.51
   },
   "purity_buyback_estimate_per_g": {
-    "k24": 19893,
-    "k22": 18235,
-    "k18": 14920,
-    "k14": 11604,
-    "k10": 8289,
-    "k18wg": 14920,
-    "k18pg": 14920
+    "k24": 20184,
+    "k22": 18502,
+    "k18": 15138,
+    "k14": 11774,
+    "k10": 8410,
+    "k18wg": 15138,
+    "k18pg": 15138
   },
   "note": "純度別価格は田中貴金属公開のK24店頭買取価格から純度比×業者買取平均係数0.96で算出した参考値です。実際の業者査定額は各社・状態・付属品により異なります。"
 }
