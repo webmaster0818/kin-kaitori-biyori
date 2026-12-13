@@ -619,13 +619,13 @@ export const localStores: Record<string, CityStores> = {
     ],
   },
   "tokorozawa-kin-kaitori": {
-    updated: "2026-11-10",
+    updated: "2026-12-13",
     stores: [
-      { name: "買取大吉 所沢上安松店", chain: "買取大吉", address: "埼玉県所沢市上安松1116-4", postalCode: "359-0025", hours: "10:00〜18:30", closed: "年中無休（年末年始を除く）", access: "県道179号・6号沿い（山田うどん食堂 本店すぐ近く）", tel: "04-2935-3036", sourceUrl: "https://www.kaitori-daikichi.jp/store/tokorozawa-kamiyasumatsu/" },
-      { name: "買取大吉 所沢中富店", chain: "買取大吉", address: "埼玉県所沢市中富1565-1", hours: "10:00〜19:00", closed: "月曜日（祝日の場合は火曜日）", access: "The Market Place 所沢北原より徒歩6分", tel: "04-2997-8957", sourceUrl: "https://www.kaitori-daikichi.jp/store/tokorozawa-nakatomi/" },
-      { name: "買取大吉 西所沢駅前店", chain: "買取大吉", address: "埼玉県所沢市西所沢1丁目12番7号", hours: "10:00〜19:00", closed: "水曜日", access: "西武線 西所沢駅 東口より徒歩1分", tel: "0120-675-178", sourceUrl: "https://www.kaitori-daikichi.jp/list/gold/store/nishi-tokorozawa/" },
-      { name: "買取大吉 所沢和ケ原店", chain: "買取大吉", address: "埼玉県所沢市和ケ原1丁目121番地1", hours: "10:00〜19:00", closed: "日曜日", access: "西武池袋線 狭山ヶ丘駅より徒歩8分", tel: "04-2968-9111", sourceUrl: "https://www.kaitori-daikichi.jp/list/gold/store/tokorozawa-wagahara/" },
-      { name: "なんぼや 所沢駅西口店", chain: "なんぼや", address: "埼玉県所沢市日吉町2-2 キノシタビルⅡ 1F", postalCode: "359-1123", hours: "10:00〜18:00", access: "西武池袋線・西武新宿線 所沢駅 西口より徒歩1分", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/shop/tokorozawa-nishiguchi-brandshop/" },
+      { name: "買取大吉 所沢上安松店", chain: "買取大吉", address: "埼玉県所沢市上安松1116-4", postalCode: "359-0025", hours: "10:00〜18:30", closed: "年中無休（年末年始を除く）", access: "県道179号・6号沿い（山田うどん食堂 本店すぐ近く）", parking: "店舗前の駐車場（無料）", tel: "04-2935-3036", sourceUrl: "https://www.kaitori-daikichi.jp/store/tokorozawa-kamiyasumatsu/" },
+      { name: "買取大吉 所沢中富店", chain: "買取大吉", address: "埼玉県所沢市中富1565-1", hours: "10:00〜19:00", closed: "月曜日（祝日の場合は火曜日）", access: "The Market Place 所沢北原より徒歩6分", parking: "店舗入口から手前3台分の駐車場（無料）", tel: "04-2997-8957", sourceUrl: "https://www.kaitori-daikichi.jp/store/tokorozawa-nakatomi/" },
+      { name: "買取大吉 西所沢駅前店", chain: "買取大吉", address: "埼玉県所沢市西所沢1丁目12番7号", hours: "10:00〜19:00", closed: "水曜日", access: "西武線 西所沢駅 東口より徒歩1分", parking: "公式の駐車場情報は近隣のコインパーキング「大栄パーク 西所沢」（60分200円）", tel: "0120-675-178", sourceUrl: "https://www.kaitori-daikichi.jp/list/gold/store/nishi-tokorozawa/" },
+      { name: "買取大吉 所沢和ケ原店", chain: "買取大吉", address: "埼玉県所沢市和ケ原1丁目121番地1", hours: "10:00〜19:00", closed: "日曜日", access: "西武池袋線 狭山ヶ丘駅より徒歩8分", parking: "公式の駐車場情報は「タイムズＴＡＩＲＡＹＡ狭山ヶ丘店」（60分220円）", tel: "04-2968-9111", sourceUrl: "https://www.kaitori-daikichi.jp/list/gold/store/tokorozawa-wagahara/" },
+      { name: "なんぼや 所沢駅西口店", chain: "なんぼや", address: "埼玉県所沢市日吉町2-2 キノシタビルⅡ 1F", postalCode: "359-1123", hours: "10:00〜18:00", access: "西武池袋線・西武新宿線 所沢駅 西口より徒歩1分", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/shop/saitama/tokorozawa-nishiguchi-brandshop/" },
     ],
   },
   "koshigaya-kin-kaitori": {
