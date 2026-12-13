@@ -149,7 +149,7 @@ export default function SeoulOlympicKinenCoinPage() {
         </ul>
         <p className="text-sm text-warm-gray">確認日: 2026年12月8日。価格は毎日変動します。お取引の前に、各社の最新情報をご確認ください。</p>
 
-        <RelatedArticles currentSlug="seoul-olympic-kinen-coin" relatedSlugs={["fifa2002-kinen-kinka", "tokyo-olympic-1964-kinen-kouka", "nagano-olympic-kinen-kouka", "ounce-gram", "kinka-kaitori-guide", "kin-kaitori-zeikin"]} />
+        <RelatedArticles currentSlug="seoul-olympic-kinen-coin" relatedSlugs={["fifa2002-kinen-kinka", "tokyo-olympic-1964-kinen-kouka", "nagano-olympic-kinen-kouka", "doitsu-5mark-ginka", "ounce-gram", "kinka-kaitori-guide", "kin-kaitori-zeikin"]} />
       </article>
     </div>
   </>);

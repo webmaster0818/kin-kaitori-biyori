@@ -134,7 +134,7 @@ export default function DucatKinkaPage() {
         </ul>
         <p className="text-sm text-warm-gray">確認日: 2026年12月7日。価格は毎日変動します。お取引の前に、各社の最新情報をご確認ください。</p>
 
-        <RelatedArticles currentSlug="ducat-kinka" relatedSlugs={["vienna-kinka-kaitori", "kinka-kaitori-guide", "britannia-kinka", "kin-jundo-mikata", "ounce-gram"]} />
+        <RelatedArticles currentSlug="ducat-kinka" relatedSlugs={["vienna-kinka-kaitori", "maria-theresia-taler", "kinka-kaitori-guide", "britannia-kinka", "kin-jundo-mikata", "ounce-gram"]} />
       </article>
     </div>
   </>);
