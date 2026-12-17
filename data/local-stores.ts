@@ -682,13 +682,13 @@ export const localStores: Record<string, CityStores> = {
     ],
   },
   "soka-kin-kaitori": {
-    updated: "2026-11-14",
+    updated: "2026-12-17",
     stores: [
-      { name: "買取大吉 草加店", chain: "買取大吉", address: "埼玉県草加市高砂2-18-4 リコメンド草加ビル1階", hours: "10:00〜19:00", closed: "年中無休", access: "東武スカイツリーライン 草加駅隣接のイトーヨーカドー・マルイの交差点を抜けてから徒歩2分", tel: "048-951-2660", sourceUrl: "https://www.kaitori-daikichi.jp/store/soka/" },
-      { name: "買取大吉 西友草加店", chain: "買取大吉", address: "埼玉県草加市高砂1-6-21", hours: "10:00〜19:00", closed: "年中無休", access: "東武スカイツリーライン 草加駅より徒歩4分", tel: "048-606-3660", sourceUrl: "https://www.kaitori-daikichi.jp/store/seiyu-soka/" },
-      { name: "買取大吉 草加金明店", chain: "買取大吉", address: "埼玉県草加市金明町417-5", hours: "10:00〜17:00", closed: "年中無休（臨時休業を除く）", access: "東武スカイツリーライン 新田駅から徒歩3分", tel: "0120-00-7152", sourceUrl: "https://www.kaitori-daikichi.jp/list/gold/store/soka-kinmei/" },
-      { name: "なんぼや 草加ヴァリエ店", chain: "なんぼや", address: "埼玉県草加市高砂2-5-25 東武草加ヴァリエ「VARIE-1」2F", postalCode: "340-0015", hours: "10:00〜20:00（最終受付19:30）", closed: "定休日なし（施設に準じる）", access: "東武スカイツリーライン 草加駅 中央改札口より徒歩圏内", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/shop/soka-varie-brandshop/" },
-      { name: "大黒屋 草加買取センター", chain: "大黒屋", address: "埼玉県草加市高砂2丁目6-20-1F 並木ビル", postalCode: "340-0015", hours: "10:00〜18:00", closed: "水曜日", access: "東武スカイツリーライン 草加駅 東口より徒歩2分", tel: "048-920-3051", sourceUrl: "https://shop.e-daikoku.com/info/spot/detail?code=0000000118" },
+      { name: "買取大吉 草加店", chain: "買取大吉", address: "埼玉県草加市高砂2-18-4 リコメンド草加ビル1階", hours: "10:00〜19:00", closed: "年中無休", access: "東武スカイツリーライン 草加駅隣接のイトーヨーカドー・マルイの交差点を抜けてから徒歩2分", tel: "048-951-2660", parking: "公式の駐車場情報は近隣のコインパーキング「高砂２丁目パーキング」（8:00〜22:00は60分200円）", sourceUrl: "https://www.kaitori-daikichi.jp/store/soka/" },
+      { name: "買取大吉 西友草加店", chain: "買取大吉", address: "埼玉県草加市高砂1-6-21", hours: "10:00〜19:00", closed: "年中無休", access: "東武スカイツリーライン 草加駅より徒歩4分", tel: "048-606-3660", parking: "公式の案内は西友草加店の駐車場（平日8:00〜20:00は30分100円・土日8:00〜20:00は20分100円。1円以上のお買上げで1時間、2,000円以上で2時間無料）", sourceUrl: "https://www.kaitori-daikichi.jp/store/seiyu-soka/" },
+      { name: "買取大吉 草加金明店", chain: "買取大吉", address: "埼玉県草加市金明町417-5", hours: "10:00〜17:00", closed: "年中無休（臨時休業を除く）", access: "東武スカイツリーライン 新田駅から徒歩3分", tel: "0120-00-7152", parking: "公式の駐車場情報は「第一興商のザ・パーク 新田第１」（60分200円・店舗まで徒歩1分）", sourceUrl: "https://www.kaitori-daikichi.jp/list/gold/store/soka-kinmei/" },
+      { name: "なんぼや 草加ヴァリエ店", chain: "なんぼや", address: "埼玉県草加市高砂2-5-25 東武草加ヴァリエ「VARIE-1」2F", postalCode: "340-0015", hours: "10:00〜20:00（最終受付19:30）", closed: "定休日なし（施設に準じる）", access: "東武スカイツリーライン 草加駅 中央改札口より徒歩圏内", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/shop/saitama/soka-varie-brandshop/" },
+      { name: "大黒屋 草加買取センター", chain: "大黒屋", address: "埼玉県草加市高砂2丁目6-20-1F 並木ビル", postalCode: "340-0015", hours: "10:00〜18:00", closed: "水曜日", access: "東武スカイツリーライン 草加駅 東口より徒歩2分", tel: "048-920-3051", parking: "公式の案内は徒歩1分の三井のリパーク。ブランド品の買取時に限り駐車場代を店舗が負担", sourceUrl: "https://shop.e-daikoku.com/info/spot/detail?code=0000000118" },
     ],
   },
   "hamamatsu-kin-kaitori": {
