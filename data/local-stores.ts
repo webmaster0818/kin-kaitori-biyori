@@ -195,7 +195,7 @@ export const localStores: Record<string, CityStores> = {
     ],
   },
   "matsudo-kin-kaitori": {
-    updated: "2026-11-15",
+    updated: "2026-12-18",
     stores: [
       {
         name: "買取大吉 松戸店",
@@ -206,6 +206,7 @@ export const localStores: Record<string, CityStores> = {
         access: "JR・新京成 松戸駅 西口から徒歩3分",
         tel: "0120-381-048",
         telNote: "総合受付",
+        parking: "公式の駐車場情報は近隣のコインパーキング「三井のリパーク松戸駅西口第5」（12分300円・入庫後6時間以内の最大1,500円）と「タイムズ松戸第13」（8:00〜24:00は20分220円・駐車後24時間の最大2,090円）",
         sourceUrl: "https://www.kaitori-daikichi.jp/store/matsudo/",
       },
       {
@@ -216,6 +217,7 @@ export const localStores: Record<string, CityStores> = {
         closed: "毎週日曜日",
         access: "新松戸駅から徒歩すぐ",
         tel: "0120-122-917",
+        parking: "公式の案内は近くのコインパーキングの利用。駐車料金は成約・不成約にかかわらず全額補助（駐車券の提示が必要）",
         sourceUrl: "https://shinmatsudo-daikichi.jp/",
       },
       {
@@ -227,6 +229,7 @@ export const localStores: Record<string, CityStores> = {
         closed: "年中無休",
         access: "JR松戸駅 東口から徒歩1分（ダブルデッキ右手のビル2階）",
         tel: "0120-549-347",
+        parking: "公式の駐車場情報は「NPC24Hクイックパーキング松戸駅前」（139台・24時間営業・8:00〜24:00は初回60分300円、以降20分100円）",
         sourceUrl: "https://www.otakaraya-shop.jp/matsudoekihigashiguchi/",
       },
       {
@@ -238,7 +241,7 @@ export const localStores: Record<string, CityStores> = {
         closed: "定休日なし",
         access: "JR松戸駅 アトレ松戸直結・徒歩1分",
         tel: "0120-66-1333",
-        sourceUrl: "https://nanboya.com/shop/matsudo-brandshop/",
+        sourceUrl: "https://nanboya.com/shop/chiba/matsudo-brandshop/",
       },
       {
         name: "大黒屋 松戸駅東口店",
