@@ -48,7 +48,8 @@ def parse_price(html: str) -> dict:
         return float(s.replace(",", ""))
 
     # 地金価格の公表日時（例: 「2026年11月02日 17:00公表（日本時間）」）。取れなければ None
-    pub = re.search(r'地金価格\s*<span>\s*(\d{4})年(\d{1,2})月(\d{1,2})日\s*(\d{1,2}:\d{2})公表', html)
+    # ⚠️ 2026-12 上旬から田中の表記が「2026年12月18日 17:00（日本時間）」（「公表」なし）に変わり、12/05 以降 None だった → 「公表」を任意に（12/19）
+    pub = re.search(r'地金価格\s*<span>\s*(\d{4})年(\d{1,2})月(\d{1,2})日\s*(\d{1,2}:\d{2})\s*(?:公表)?\s*（日本時間）', html)
     published_at = f"{pub.group(1)}-{int(pub.group(2)):02d}-{int(pub.group(3)):02d} {pub.group(4)}" if pub else None
 
     # 最初の3組: 金(Au), プラチナ(Pt), 銀(Ag)
