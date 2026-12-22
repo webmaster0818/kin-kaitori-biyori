@@ -256,7 +256,7 @@ export const localStores: Record<string, CityStores> = {
     ],
   },
   "moriguchi-kin-kaitori": {
-    updated: "2026-11-16",
+    updated: "2026-12-22",
     stores: [
       {
         name: "買取大吉 守口駅前店",
@@ -267,6 +267,7 @@ export const localStores: Record<string, CityStores> = {
         closed: "日曜日",
         access: "大阪メトロ谷町線 守口駅より徒歩1分",
         tel: "072-200-3310",
+        parking: "公式の駐車場情報は「タイムズ イオンタウン守口」（60分300円・駐車後24時間の最大1,000円）。3万円以上の成約で最大3時間分の駐車料金を店舗が負担（領収書が必要）",
         sourceUrl: "https://www.kaitori-daikichi.jp/store/moriguchi-ekimae/",
       },
       {
@@ -277,6 +278,7 @@ export const localStores: Record<string, CityStores> = {
         closed: "不定休",
         access: "京阪本線 守口市駅 東口より徒歩3分",
         tel: "06-6780-9777",
+        parking: "公式の駐車場情報は「京阪百貨店パーキング守口」（6:00〜21:00は30分220円）",
         sourceUrl: "https://www.kaitori-daikichi.jp/store/tl-moriguchi/",
       },
       {
@@ -287,6 +289,7 @@ export const localStores: Record<string, CityStores> = {
         closed: "年中無休",
         access: "国道163号沿い（万代 新森店より徒歩9分）",
         tel: "0120-809-798",
+        parking: "店舗前に専用駐車場2台",
         sourceUrl: "https://www.kaitori-daikichi.jp/store/moriguchi-minamiterakata/",
       },
       {
@@ -309,6 +312,7 @@ export const localStores: Record<string, CityStores> = {
         closed: "年中無休（年末年始を除く）",
         access: "大阪メトロ谷町線・大阪モノレール 大日駅より徒歩15分",
         tel: "0120-535-222",
+        parking: "店舗併設駐車場あり（無料）",
         sourceUrl: "https://www.otakaraya-shop.jp/dainichi-kindacho/",
       },
     ],
