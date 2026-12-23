@@ -285,10 +285,10 @@ export default function K10KaitoriPage() {
 
         <ServiceCapture id="tifana" />
 
-        <p><a href="https://tifana.net" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">ティファナ</a>は店頭・出張に対応する買取サービスです。宅配買取は公式サイトで「システムリニューアルのため一時停止」と案内されています（2026年10月29日確認）。</p>
+        <p><a href="https://tifana.net" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">ティファナ</a>は店頭・出張に対応する買取サービスです。宅配買取は公式サイトで「システムリニューアルのため一時停止」と案内されています（2026年12月23日確認）。</p>
 
         <ul>
-          <li>店頭・出張に対応（宅配買取は一時停止中・公式 2026年10月29日確認）</li>
+          <li>店頭・出張に対応（宅配買取は一時停止中・公式 2026年12月23日確認）</li>
           <li>すべての方法で査定料無料</li>
           <li>金・プラチナ・宝石をまとめて査定可能</li>
         </ul>

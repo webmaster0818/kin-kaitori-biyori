@@ -271,7 +271,7 @@ export default function KinNecklaceKaitoriPage() {
         <h3>ティファナ — 店頭・出張に対応（宅配は一時停止中）</h3>
 
         <ServiceCapture id="tifana" />
-        <p><a href="https://tifana.net" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">ティファナ</a>は店頭・出張に対応しています。宅配買取は公式サイトで「システムリニューアルのため一時停止」と案内されています（2026年10月29日確認）。</p>
+        <p><a href="https://tifana.net" target="_blank" rel="noopener noreferrer nofollow" className="text-accent hover:underline">ティファナ</a>は店頭・出張に対応しています。宅配買取は公式サイトで「システムリニューアルのため一時停止」と案内されています（2026年12月23日確認）。</p>
 
         <h2>よくある質問（FAQ）</h2>
 
