@@ -146,6 +146,7 @@ export default function MatsusakaKinKaitoriPage() {
           <li><strong>車で行ける・相見積もりを取りたい：</strong>おたからや アドバンスモール松阪店（車で5分・月曜定休）と買取大吉 トライアル松阪店（車で6分・年中無休）を回ると、2社の査定額を比べられます</li>
           <li><strong>店に行かずに売りたい：</strong>ウリエルは公式の出張エリアに三重県を含みます（一部市町村を除く）。ティファナは三重県が出張エリア外で、宅配買取も公式サイトで「システムリニューアルのため一時停止」と案内されています（2026年12月23日確認）</li>
         </ul>
+        <p className="text-sm"><span className="text-xs text-warm-gray mr-1">PR</span><a href="https://www.tcs-asp.net/alink?AC=C139536&LC=ECO1&SQ=23&isq=100" target="_blank" rel="noopener nofollow sponsored" className="text-accent-dark underline font-bold">エコリング</a>の公式サイト（三重松阪店を運営する買取会社）</p>
 
         <h2>松阪の金買取相場（毎日自動更新）</h2>
         <p>金の地金価格は世界共通の国際相場で決まり、純度と重量で買取額が算出されます。最新の松阪での買取目安は以下のとおりです（毎日自動更新）。</p>
