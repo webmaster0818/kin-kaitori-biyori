@@ -318,7 +318,7 @@ export const localStores: Record<string, CityStores> = {
     ],
   },
   "niiza-kin-kaitori": {
-    updated: "2026-11-17",
+    updated: "2026-12-24",
     stores: [
       {
         name: "買取大吉 西友新座店",
@@ -330,6 +330,7 @@ export const localStores: Record<string, CityStores> = {
         access: "JR武蔵野線 新座駅より西武バス約5分、野火止大門バス停下車 徒歩約6分",
         tel: "0120-381-048",
         telNote: "総合受付",
+        parking: "公式の駐車場情報は「タイムズ西友新座店」（60分220円・最大660円・24時間営業）",
         sourceUrl: "https://www.kaitori-daikichi.jp/store/seiyu-niiza/",
       },
       {
@@ -341,6 +342,7 @@ export const localStores: Record<string, CityStores> = {
         closed: "水曜日",
         access: "東武東上線 志木駅南口より徒歩約3分",
         tel: "0120-555-097",
+        parking: "公式の駐車場情報は「タイムパーキング志木幸町」（8:00〜21:00は20分100円・最大1,000円、21:00〜8:00は20分100円・最大500円）。駐車場の出入口から店舗まで約100m",
         sourceUrl: "https://www.kaitori-daikichi.jp/store/shikieki-minami/",
       },
       {
@@ -352,6 +354,7 @@ export const localStores: Record<string, CityStores> = {
         closed: "年中無休",
         access: "JR武蔵野線 新座駅より路線バス「中野」下車 徒歩8分／東武東上線 志木駅より路線バス「団地南」下車 徒歩10分",
         tel: "0120-520-221",
+        parking: "「OSCデオシティ新座」の駐車場（約1,000台・無料）",
         sourceUrl: "https://www.otakaraya-shop.jp/oscdeocity/",
       },
       {
@@ -374,6 +377,7 @@ export const localStores: Record<string, CityStores> = {
         closed: "日曜日・祝日",
         access: "東武東上線 志木駅南口より徒歩約1分（1階に日高屋が入る太田ビルの2階）",
         tel: "048-485-2051",
+        parking: "店舗から徒歩約30秒の場所にタイムズの駐車場。ブランド品の買取成約で最大1時間分の駐車料金を店舗が負担（チケット・金券は対象外、査定前の申し出が必要）",
         sourceUrl: "https://shop.e-daikoku.com/info/spot/detail?code=0000000104",
       },
     ],
