@@ -94,6 +94,7 @@ export function LocalStores({
                 </div>
               )}
             </dl>
+            {s.checkedAt && <p className="text-xs text-warm-gray mt-2 mb-0">この店舗の情報は{s.checkedAt}時点の確認内容です。</p>}
             {s.sourceUrl && (
               <p className="mt-3 mb-0">
                 <a

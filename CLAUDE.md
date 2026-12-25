@@ -1219,3 +1219,9 @@ major都市8のde-thin: 浜松5/姫路5/藤沢5/東大阪5/枚方6/八王子5/�
 - 追加 parking（公式どおり）：タイムズ西友新座店／タイムパーキング志木幸町／OSCデオシティ新座 約1,000台無料／大黒屋 近隣タイムズ・ブランド品成約で最大1時間分負担。おたからやの年末年始休業 12/31〜1/4 は一時的なため不掲載
 - 既定案：houmon-kaitori-ihou を daily-site-check.py の FRESH_SKIP に追加（鮮度④だけ対象外・他の点検は継続）
 - build（ロック）・precheck 全項目OK・sponsored 3,200=3,200。次の最古は amagasaki・odawara（11/18）
+
+### 2026-12-25 朝ルーチン: amagasaki（尼崎）掲載5店のうち4店を公式で照合 → 一致・駐車場4店追加・確認日 11/18→12/25（deploy dc8902ea21）
+- 12/25 curl（UA 指定なし・4本とも 200）: 買取大吉 尼崎中央商店街店・尼崎店・武庫之荘駅南口店／おたからや 阪神昭和通店＝住所・時間・定休・電話・アクセス一致。parking を公式の記載どおり追加。おたからやは公式が hanshinshowadori-otakaraya.net へ転送 → リンク先を更新
+- ⚠️ なんぼや あまがさきキューズモール店は未照合：nanboya.com の robots.txt が `User-agent: ClaudeBot / Disallow: /`。値は 11/18 のまま、local-stores.ts に `checkedAt` を新設してカードに「この店舗の情報は2026-11-18時点の確認内容です。」と表示
+- 既定案：hikakaku-kin-kaitori-kuchikomi を daily-site-check.py の FRESH_SKIP に追加（鮮度④だけ対象外）
+- build（ロック）・precheck 全項目OK・sponsored（rel）1,600=1,600。次の最古は odawara（11/18）・matsusaka（403 据え置き）

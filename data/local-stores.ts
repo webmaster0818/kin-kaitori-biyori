@@ -12,6 +12,7 @@ export type LocalStore = {
   tel?: string;
   telNote?: string; // 電話番号の公式表記上の区分（例: 総合受付）。表示のみ・構造化データには入れない
   parking?: string;
+  checkedAt?: string; // この店舗だけ確認日が updated より古い場合に指定（公式ページを開けなかった等）。カードに確認日を表示する
   sourceUrl: string;
 };
 
@@ -433,7 +434,7 @@ export const localStores: Record<string, CityStores> = {
     ],
   },
   "amagasaki-kin-kaitori": {
-    updated: "2026-11-18",
+    updated: "2026-12-25",
     stores: [
       {
         name: "買取大吉 尼崎中央商店街店",
@@ -442,6 +443,7 @@ export const localStores: Record<string, CityStores> = {
         hours: "11:00〜19:00",
         closed: "年中無休",
         access: "阪神尼崎駅 北方面出口より徒歩2分（商店街入り口付近すぐ）",
+        parking: "Hi-park阪神尼崎駅前第二（8:00〜22:00 20分100円・時間内最大900円、22:00〜8:00 60分100円・時間内最大300円）",
         tel: "06-6480-9526",
         sourceUrl: "https://www.kaitori-daikichi.jp/store/amagasaki-chuoshoutengai/",
       },
@@ -452,6 +454,7 @@ export const localStores: Record<string, CityStores> = {
         hours: "10:00〜19:00",
         closed: "年中無休",
         access: "JR尼崎駅より徒歩4分",
+        parking: "アミング潮江ウエスト2番館 駐車場（B1・B2、8:00〜23:30、30分150円）",
         tel: "0120-68-0014",
         sourceUrl: "https://www.kaitori-daikichi.jp/store/amagasaki-r/",
       },
@@ -462,6 +465,7 @@ export const localStores: Record<string, CityStores> = {
         hours: "10:00〜19:00",
         closed: "年中無休",
         access: "阪急武庫之荘駅 南口より徒歩約1分",
+        parking: "タイムパーキング 武庫之荘駅前（8:00〜21:00 30分300円、入庫より24時間まで1,500円）",
         tel: "06-6480-7212",
         sourceUrl: "https://www.kaitori-daikichi.jp/store/mukonosoeki-minami/",
       },
@@ -474,6 +478,7 @@ export const localStores: Record<string, CityStores> = {
         closed: "定休日なし（施設に準じる）",
         access: "JR尼崎駅 北口より徒歩約6分",
         tel: "0120-66-1333",
+        checkedAt: "2026-11-18",
         sourceUrl: "https://nanboya.com/gold-kaitori/shop/amagasaki-qs-mall-brandshop/",
       },
       {
@@ -484,8 +489,9 @@ export const localStores: Record<string, CityStores> = {
         hours: "10:00〜19:00",
         closed: "月曜日",
         access: "阪神尼崎駅より徒歩7分",
+        parking: "無料駐車場1台（店舗横・付近にコインパークあり）",
         tel: "0120-123-043",
-        sourceUrl: "https://www.otakaraya-shop.jp/hanshinshowadori/",
+        sourceUrl: "https://hanshinshowadori-otakaraya.net/",
       },
     ],
   },
