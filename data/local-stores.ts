@@ -496,7 +496,7 @@ export const localStores: Record<string, CityStores> = {
     ],
   },
   "odawara-kin-kaitori": {
-    updated: "2026-11-18",
+    updated: "2026-12-26",
     stores: [
       {
         name: "買取大吉 ダイナシティ小田原店",
@@ -506,6 +506,7 @@ export const localStores: Record<string, CityStores> = {
         hours: "10:00〜20:00",
         closed: "年中無休",
         access: "JR鴨宮駅南口からバスで約10分（箱根登山バス「ダイナシティ小田原行き」）",
+        parking: "ダイナシティ ウエストモールの平面駐車場・立体駐車場（無料）",
         tel: "0120-381-048",
         telNote: "総合受付",
         sourceUrl: "https://www.kaitori-daikichi.jp/store/dynacity-odawara/",
@@ -529,6 +530,7 @@ export const localStores: Record<string, CityStores> = {
         hours: "10:00〜19:00",
         closed: "不定休",
         access: "鴨宮駅南口から徒歩1分",
+        parking: "近隣の有料駐車場（成約した場合は駐車場料金を店舗が全額負担）",
         tel: "0465-55-8932",
         sourceUrl: "https://kamonomiyaekimae.original-otakaraya.net/",
       },
