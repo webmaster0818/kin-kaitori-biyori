@@ -60,7 +60,7 @@ function Schemas() {
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gold-biyori.com/articles/" },
     { "@type": "ListItem", position: 3, name: "金のインゴットはどこで買う？", item: URL },
   ] };
-  const art = { "@context": "https://schema.org", "@type": "Article", headline: TITLE, description: DESC, datePublished: "2026-11-17", dateModified: "2026-11-17",
+  const art = { "@context": "https://schema.org", "@type": "Article", headline: TITLE, description: DESC, datePublished: "2026-11-17", dateModified: "2026-12-27",
     author: { "@type": "Organization", name: "金買取びより編集部" }, publisher: { "@type": "Organization", name: "金買取びより", url: "https://gold-biyori.com" } };
   const faq = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
   return (<>
@@ -110,6 +110,8 @@ export default function KinIngotKounyusakiPage() {
           </table>
         </div>
         <p className="text-sm text-warm-gray">金地金1本あたり・税込。「—」は各社の公式の一覧に記載がないサイズです。徳力本店は1gカード（手数料1,430円）も扱っています。三菱マテリアルの手数料は2026年5月11日契約分からの改定後の額（5g・10g・20gは6,600円→8,800円、100gは8,250円→16,500円）です。徳力本店は「弊社地金の取扱店では、手数料が弊社価格と異なる場合もございます」と案内しています。</p>
+
+        <p>三菱マテリアルは、注文の集中により5g・10gの金地金の販売を停止しており、20gも2026年12月8日から当面の間、販売を休止しています（<a href="https://gold.mmc.co.jp/info/20261208.html" target="_blank" rel="noopener noreferrer">三菱マテリアルのお知らせ・2026年12月8日</a>、12月27日確認）。上の表の三菱マテリアルの5g・10g・20gは、公式に掲載されている手数料です。</p>
 
         <h2>同じ日の小売価格と購入額（2026年11月17日）</h2>
         <p>小売価格（1gあたり）は各社がそれぞれ公表しており、同じ日でも差があります。11月17日の公表値で、10g・100g・1kgを1本買う場合の購入額を計算しました。</p>
@@ -167,7 +169,7 @@ export default function KinIngotKounyusakiPage() {
         <h2>出典</h2>
         <ul className="text-sm">
           <li>田中貴金属工業「売買価格と別途手数料」<a href="https://gold.tanaka.co.jp/inquire/buying/charge02.html" target="_blank" rel="noopener noreferrer">gold.tanaka.co.jp</a>・「本日の貴金属価格」<a href="https://gold.tanaka.co.jp/commodity/souba/" target="_blank" rel="noopener noreferrer">gold.tanaka.co.jp</a></li>
-          <li>三菱マテリアル「金地金（インゴット）」<a href="https://gold.mmc.co.jp/howto/products/bullion.html" target="_blank" rel="noopener noreferrer">gold.mmc.co.jp</a>・「金地金・プラチナ地金・銀地金引出手数料および金地金販売手数料の改定について」（2026年4月1日）<a href="https://gold.mmc.co.jp/info/20260401_5.html" target="_blank" rel="noopener noreferrer">gold.mmc.co.jp</a>・「金価格推移」<a href="https://gold.mmc.co.jp/market/gold-price/" target="_blank" rel="noopener noreferrer">gold.mmc.co.jp</a></li>
+          <li>三菱マテリアル「金地金（インゴット）」<a href="https://gold.mmc.co.jp/howto/products/bullion.html" target="_blank" rel="noopener noreferrer">gold.mmc.co.jp</a>・「金地金・プラチナ地金・銀地金引出手数料および金地金販売手数料の改定について」（2026年4月1日）<a href="https://gold.mmc.co.jp/info/20260401_7.html" target="_blank" rel="noopener noreferrer">gold.mmc.co.jp</a>・「金価格推移」<a href="https://gold.mmc.co.jp/market/gold-price/" target="_blank" rel="noopener noreferrer">gold.mmc.co.jp</a></li>
           <li>石福金属興業「金地金」<a href="https://retail.ishifuku-kinzoku.co.jp/product/gold.html" target="_blank" rel="noopener noreferrer">retail.ishifuku-kinzoku.co.jp</a></li>
           <li>徳力本店「取扱品目・手数料」<a href="https://www.tokuriki-kanda.co.jp/goldetc/item/" target="_blank" rel="noopener noreferrer">tokuriki-kanda.co.jp</a></li>
         </ul>
