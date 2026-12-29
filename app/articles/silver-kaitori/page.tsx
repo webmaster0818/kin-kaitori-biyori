@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import TanakaMemberNote from "@/components/TanakaMemberNote";
 import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 import { GoldPriceTrend } from "@/components/GoldPriceTrend";
@@ -154,6 +155,7 @@ function AgTodayAnswer() {
           <p className="!my-1">
             ただし買取対象は<strong>メダル・コイン、大判・小判、盃</strong>のうち銀の含有または品位の刻印があるもの（Ag800以上・1件あたり買取総重量10g以上）に限られ、<strong>一般的なSV925のアクセサリーは対象外</strong>です（2021年4月1日から。田中貴金属の製品・マークがある製品は別扱い）。
           </p>
+          <TanakaMemberNote className="!my-1" />
           <p className="text-xs text-warm-gray !mb-0 !mt-2">
             出典：
             <a href={RETANAKA_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">RE:TANAKA 最新のリサイクル価格</a>

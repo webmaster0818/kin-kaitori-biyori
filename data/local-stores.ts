@@ -242,6 +242,7 @@ export const localStores: Record<string, CityStores> = {
         closed: "定休日なし",
         access: "JR松戸駅 アトレ松戸直結・徒歩1分",
         tel: "0120-66-1333",
+        checkedAt: "2026-12-18",
         sourceUrl: "https://nanboya.com/shop/chiba/matsudo-brandshop/",
       },
       {
@@ -367,6 +368,7 @@ export const localStores: Record<string, CityStores> = {
         closed: "年中無休",
         access: "東武東上線 志木駅東口より徒歩約2分",
         tel: "0120-66-1333",
+        checkedAt: "2026-12-24",
         sourceUrl: "https://nanboya.com/shop/shiki-brandshop/",
       },
       {
@@ -551,11 +553,11 @@ export const localStores: Record<string, CityStores> = {
     updated: "2026-12-10",
     stores: [
       { name: "買取大吉 名古屋錦店", chain: "買取大吉", address: "愛知県名古屋市中区錦2-6-25", hours: "10:00〜19:00", closed: "年中無休", access: "名古屋市営地下鉄桜通線 丸の内駅より徒歩4分", parking: "店舗前の通りにパーキングメーター（60分300円・8:00〜20:00）", tel: "0120-02-8268", sourceUrl: "https://www.kaitori-daikichi.jp/store/nagoya-nishiki/" },
-      { name: "なんぼや メルサ栄店", chain: "なんぼや", address: "愛知県名古屋市中区栄3-4-5 メルサ栄本店 4F", postalCode: "460-0008", hours: "10:00〜20:00（最終受付19:30）", closed: "施設に準ずる", access: "地下鉄東山線・名城線 栄駅より徒歩1分", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/shop/aichi/melsa-sakae-brandshop/" },
+      { name: "なんぼや メルサ栄店", chain: "なんぼや", address: "愛知県名古屋市中区栄3-4-5 メルサ栄本店 4F", postalCode: "460-0008", hours: "10:00〜20:00（最終受付19:30）", closed: "施設に準ずる", access: "地下鉄東山線・名城線 栄駅より徒歩1分", tel: "0120-66-1333", checkedAt: "2026-12-10", sourceUrl: "https://nanboya.com/shop/aichi/melsa-sakae-brandshop/" },
       { name: "バイセル 名古屋栄セントラルパーク店", chain: "BUYSELL（バイセル）", address: "愛知県名古屋市中区錦3-15-13 セントラルパーク地下街 B1F 22番", postalCode: "460-0003", hours: "月〜土 10:00〜21:00／日祝 10:00〜20:00", access: "地下鉄桜通線・名城線 久屋大通駅より徒歩1分", tel: "0120-638-164", sourceUrl: "https://buysell-kaitori.com/store/nagoya/" },
       { name: "大黒屋ブランド館 名古屋大須店", chain: "大黒屋", address: "愛知県名古屋市中区大須3-26-40 高田ビル", hours: "10:30〜19:30", closed: "年中無休（年末年始を除く）", access: "地下鉄鶴舞線・名城線 上前津駅より徒歩4分", parking: "提携駐車場（名鉄協商パーキング各駐車場・名古屋市営大須駐車場・Dパーキング大須ういろビル）。質・買取の成約時に駐車サービス券500円分", tel: "052-269-0733", sourceUrl: "https://shichi.e-daikoku.com/shop/nagoya/" },
-      { name: "なんぼや 名古屋エスカ店", chain: "なんぼや", address: "愛知県名古屋市中村区椿町6-9 エスカ地下街", postalCode: "453-0015", hours: "10:00〜20:00", closed: "エスカ定休日に準ずる", access: "JR名古屋駅 中央口より徒歩1分", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/shop/aichi/nagoya-esca-brandshop/" },
-      { name: "なんぼや 名古屋サンロード店", chain: "なんぼや", address: "愛知県名古屋市中村区名駅4-7-25先 名駅地下街サンロード", postalCode: "450-0002", hours: "10:00〜20:00", closed: "施設に準ずる", access: "JR名古屋駅 桜通口より徒歩4分", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/shop/aichi/nagoya-brandshop/" },
+      { name: "なんぼや 名古屋エスカ店", chain: "なんぼや", address: "愛知県名古屋市中村区椿町6-9 エスカ地下街", postalCode: "453-0015", hours: "10:00〜20:00", closed: "エスカ定休日に準ずる", access: "JR名古屋駅 中央口より徒歩1分", tel: "0120-66-1333", checkedAt: "2026-12-10", sourceUrl: "https://nanboya.com/shop/aichi/nagoya-esca-brandshop/" },
+      { name: "なんぼや 名古屋サンロード店", chain: "なんぼや", address: "愛知県名古屋市中村区名駅4-7-25先 名駅地下街サンロード", postalCode: "450-0002", hours: "10:00〜20:00", closed: "施設に準ずる", access: "JR名古屋駅 桜通口より徒歩4分", tel: "0120-66-1333", checkedAt: "2026-12-10", sourceUrl: "https://nanboya.com/shop/aichi/nagoya-brandshop/" },
     ],
   },
   "ueda-kin-kaitori": {
@@ -597,7 +599,7 @@ export const localStores: Record<string, CityStores> = {
       { name: "買取大吉 本八幡店", chain: "買取大吉", address: "千葉県市川市八幡2-3-15", hours: "10:00〜18:00", closed: "年中無休（年末年始・臨時休業除く）", access: "京成八幡駅より徒歩1分／JR本八幡駅より徒歩4分／都営新宿線 本八幡駅より徒歩3分", tel: "0120-144-114", sourceUrl: "https://www.kaitori-daikichi.jp/store/motoyawata/" },
       { name: "買取大吉 イオンフードスタイル市川店", chain: "買取大吉", address: "千葉県市川市市川1丁目4-10 ダイエー市川 イオンフードスタイル市川 7階", hours: "10:00〜19:00", closed: "年中無休", access: "JR総武本線 市川駅より徒歩約1分", tel: "0120-381-048", telNote: "総合受付", sourceUrl: "https://www.kaitori-daikichi.jp/store/ae-ichikawa/" },
       { name: "おたからや アイアイロード市川店", chain: "おたからや", address: "千葉県市川市市川1丁目2-14 ベレール・サツキ1F", postalCode: "272-0034", hours: "10:00〜19:00", closed: "年中無休", access: "JR市川駅 北口より徒歩1分", tel: "0120-551-797", sourceUrl: "https://www.otakaraya-shop.jp/iiroad/" },
-      { name: "なんぼや 市川店", chain: "なんぼや", address: "千葉県市川市市川1-12-5", postalCode: "272-0034", hours: "11:00〜19:00", closed: "定休日なし", access: "JR総武線 市川駅 北口より徒歩5分程度", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/shop/chiba/ichikawa-brandshop/" },
+      { name: "なんぼや 市川店", chain: "なんぼや", address: "千葉県市川市市川1-12-5", postalCode: "272-0034", hours: "11:00〜19:00", closed: "定休日なし", access: "JR総武線 市川駅 北口より徒歩5分程度", tel: "0120-66-1333", checkedAt: "2026-11-21", sourceUrl: "https://nanboya.com/shop/chiba/ichikawa-brandshop/" },
       { name: "大黒屋 市川駅北口店", chain: "大黒屋", address: "千葉県市川市市川1丁目6-9", postalCode: "272-0034", hours: "10:00〜18:00", closed: "木曜日", access: "JR総武線 市川駅 北口より徒歩1分", tel: "047-324-5061", sourceUrl: "https://shop.e-daikoku.com/info/spot/detail?code=0000000208" },
       { name: "質屋かんてい局 市川インター店", chain: "質屋かんてい局", address: "千葉県市川市東大和田1丁目26-19 石井ビル", hours: "10:00〜19:00", tel: "047-711-2663", sourceUrl: "https://kanteikyoku.jp/store/ichikawa/gold/" },
     ],
@@ -617,7 +619,7 @@ export const localStores: Record<string, CityStores> = {
     stores: [
       { name: "買取大吉 平塚菫平店", chain: "買取大吉", address: "神奈川県平塚市菫平9-11", hours: "10:00〜19:00", closed: "日曜日", access: "JR東海道本線・湘南新宿ライン 平塚駅よりバスと徒歩で6分／しまむらストアー すみれ平店より徒歩3分", tel: "0463-74-5327", parking: "店舗の案内先はダイレクトパーク花水No.2（平塚市菫平9-13・24時間・店まで約50m）。料金は平日8:00〜15:00 30分300円／15:00〜8:00 30分100円、土日祝40分200円。公式の設備欄に「駐車代サービス」あり（条件は店舗に確認）", sourceUrl: "https://www.kaitori-daikichi.jp/store/hiratsuka-sumiredaira/" },
       { name: "買取大吉 OSC湘南シティ店", chain: "買取大吉", address: "神奈川県平塚市代官町33番1号 OSC湘南シティ", postalCode: "254-0807", hours: "10:00〜19:00", closed: "年中無休", access: "平塚駅北口より徒歩（公式に分数の記載なし）。OSC湘南シティ内", tel: "0120-550-219", parking: "OSC湘南シティの駐車場（8:00〜24:00）。お買い上げ金額にかかわらず3時間無料、以降30分ごとに220円。駐車場と店舗の営業時間は異なる", sourceUrl: "https://www.kaitori-daikichi.jp/store/oscshonan-city/" },
-      { name: "ブランド買取「なんぼや」平塚店", chain: "なんぼや", address: "神奈川県平塚市代官町2-10", postalCode: "254-0807", hours: "10:00〜18:00", closed: "定休日なし", access: "JR平塚駅 南出口より徒歩1分程度", tel: "0120-66-1333", parking: "公式の近隣駐車場案内：相石パーク代官町（代官町10）20分220円・駐車後12時間最大1,210円／相石パーク代官町NO2（代官町3-2）30分330円・駐車後24時間最大990円。買取成立時は駐車場代500円の負担あり（駐車証明書・駐車券が必要）", sourceUrl: "https://nanboya.com/gold-kaitori/shop/kanagawa/hiratsuka-brandshop/" },
+      { name: "ブランド買取「なんぼや」平塚店", chain: "なんぼや", address: "神奈川県平塚市代官町2-10", postalCode: "254-0807", hours: "10:00〜18:00", closed: "定休日なし", access: "JR平塚駅 南出口より徒歩1分程度", tel: "0120-66-1333", parking: "公式の近隣駐車場案内：相石パーク代官町（代官町10）20分220円・駐車後12時間最大1,210円／相石パーク代官町NO2（代官町3-2）30分330円・駐車後24時間最大990円。買取成立時は駐車場代500円の負担あり（駐車証明書・駐車券が必要）", checkedAt: "2026-12-07", sourceUrl: "https://nanboya.com/gold-kaitori/shop/kanagawa/hiratsuka-brandshop/" },
       { name: "大黒屋 平塚北口店", chain: "大黒屋", address: "神奈川県平塚市紅谷町2-27 都まんじゅうさん 2階", postalCode: "254-0043", hours: "平日10:00〜18:00／土日祝10:00〜17:00", closed: "不定休", access: "JR東海道線 平塚駅 北口ロータリー内", tel: "0463-25-1521", parking: "公式の案内は平塚ラスカ駐車場。駐車場代の負担あり（詳細は店舗に確認）", sourceUrl: "https://shop.e-daikoku.com/info/spot/detail?code=0000000217" },
       { name: "買取大吉 マックスバリュ平塚四之宮店", chain: "買取大吉", address: "神奈川県平塚市四之宮2-18-26 マックスバリュ平塚四之宮店", hours: "10:00〜19:00", closed: "月曜日", access: "平塚駅より車で11分。マックスバリュ平塚四之宮店 2階", tel: "0463-38-4808", parking: "マックスバリュ平塚四之宮店の駐車場（無料・24時間）", sourceUrl: "https://www.kaitori-daikichi.jp/store/hiratsuka-shinomiya/" },
     ],
@@ -627,7 +629,7 @@ export const localStores: Record<string, CityStores> = {
     stores: [
       { name: "買取大吉 吉祥寺店", chain: "買取大吉", address: "東京都武蔵野市吉祥寺南町1丁目1-10", hours: "10:00〜19:00", closed: "年中無休", access: "JR中央線・京王井の頭線 吉祥寺駅南口より徒歩2分", tel: "0120-381-048", telNote: "総合受付", sourceUrl: "https://www.kaitori-daikichi.jp/store/kichijoji/" },
       { name: "大黒屋 質吉祥寺買取センター", chain: "大黒屋", address: "東京都武蔵野市吉祥寺本町1-2-5 山利屋ビル2F", postalCode: "180-0004", hours: "10:30〜19:30", closed: "年中無休（年末年始を除く）", access: "JR・京王井の頭線 吉祥寺駅 北口より徒歩2分", tel: "0422-28-4030", sourceUrl: "https://shichi.e-daikoku.com/shop/kichijoji/" },
-      { name: "なんぼや キラリナ京王吉祥寺店", chain: "なんぼや", address: "東京都武蔵野市吉祥寺南町2-1-25 キラリナ京王吉祥寺7F", postalCode: "180-0003", hours: "10:00〜19:00", closed: "定休日なし", access: "JR吉祥寺駅 南改札直結、エレベーターで7F", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/gold-kaitori/shop/tokyo/kirarina-keio-kichijoji-brandshop/" },
+      { name: "なんぼや キラリナ京王吉祥寺店", chain: "なんぼや", address: "東京都武蔵野市吉祥寺南町2-1-25 キラリナ京王吉祥寺7F", postalCode: "180-0003", hours: "10:00〜19:00", closed: "定休日なし", access: "JR吉祥寺駅 南改札直結、エレベーターで7F", tel: "0120-66-1333", checkedAt: "2026-11-21", sourceUrl: "https://nanboya.com/gold-kaitori/shop/tokyo/kirarina-keio-kichijoji-brandshop/" },
       { name: "ゴールドプラザ吉祥寺店", chain: "ゴールドプラザ", address: "東京都武蔵野市吉祥寺本町1-17-12", hours: "10:00〜19:00", closed: "水曜日", access: "JR吉祥寺駅 北口・中央口より徒歩すぐ", tel: "0422-23-3720", sourceUrl: "https://goldplaza.jp/shop/kichijoji" },
       { name: "リユースセレクト ティファナ 吉祥寺店", chain: "ティファナ", address: "東京都武蔵野市吉祥寺本町2-12-5", hours: "11:00〜20:00（買取受付は18:00まで）", closed: "定休日なし", access: "JR吉祥寺駅 北口からパルコ方面へ進み中道通りへ（公式に分数の記載なし）", tel: "0422-20-3751", sourceUrl: "https://www.tifana.net/kichijoji/" },
     ],
@@ -638,7 +640,7 @@ export const localStores: Record<string, CityStores> = {
       { name: "買取大吉 川越店", chain: "買取大吉", address: "埼玉県川越市脇田町17-6 あすなろビル1階", hours: "10:00〜19:00", closed: "年中無休", access: "JR川越線・東武東上線 川越駅東口より徒歩4分", tel: "0120-381-048", telNote: "総合受付", sourceUrl: "https://www.kaitori-daikichi.jp/store/kawagoe/" },
       { name: "買取大吉 川越霞ケ関店", chain: "買取大吉", address: "埼玉県川越市霞ケ関北2-1-8", hours: "10:00〜18:00", closed: "水曜日", access: "東武東上線 霞ヶ関駅南口より徒歩9分", tel: "049-292-1533", sourceUrl: "https://www.kaitori-daikichi.jp/store/kawagoe-kasumigaseki/" },
       { name: "買取大吉 いなげや川越新河岸店", chain: "買取大吉", address: "埼玉県川越市砂新田89-1", postalCode: "350-1137", hours: "10:00〜18:30", closed: "年中無休（年末年始を除く）", access: "東武東上線 新河岸駅より徒歩6分", tel: "049-293-1083", sourceUrl: "https://kaitori-kawagoe.com/access/" },
-      { name: "なんぼや アトレ川越店", chain: "なんぼや", address: "埼玉県川越市脇田町105 アトレ6F", postalCode: "350-1122", hours: "10:00〜21:00（最終受付20:30）", closed: "定休日なし（施設に準ずる）", access: "JR川越線・東武東上線 川越駅東口より徒歩6分程度", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/gold-kaitori/shop/atre-kawagoe-brandshop/" },
+      { name: "なんぼや アトレ川越店", chain: "なんぼや", address: "埼玉県川越市脇田町105 アトレ6F", postalCode: "350-1122", hours: "10:00〜21:00（最終受付20:30）", closed: "定休日なし（施設に準ずる）", access: "JR川越線・東武東上線 川越駅東口より徒歩6分程度", tel: "0120-66-1333", checkedAt: "2026-11-23", sourceUrl: "https://nanboya.com/gold-kaitori/shop/atre-kawagoe-brandshop/" },
     ],
   },
   "tokorozawa-kin-kaitori": {
@@ -648,7 +650,7 @@ export const localStores: Record<string, CityStores> = {
       { name: "買取大吉 所沢中富店", chain: "買取大吉", address: "埼玉県所沢市中富1565-1", hours: "10:00〜19:00", closed: "月曜日（祝日の場合は火曜日）", access: "The Market Place 所沢北原より徒歩6分", parking: "店舗入口から手前3台分の駐車場（無料）", tel: "04-2997-8957", sourceUrl: "https://www.kaitori-daikichi.jp/store/tokorozawa-nakatomi/" },
       { name: "買取大吉 西所沢駅前店", chain: "買取大吉", address: "埼玉県所沢市西所沢1丁目12番7号", hours: "10:00〜19:00", closed: "水曜日", access: "西武線 西所沢駅 東口より徒歩1分", parking: "公式の駐車場情報は近隣のコインパーキング「大栄パーク 西所沢」（60分200円）", tel: "0120-675-178", sourceUrl: "https://www.kaitori-daikichi.jp/list/gold/store/nishi-tokorozawa/" },
       { name: "買取大吉 所沢和ケ原店", chain: "買取大吉", address: "埼玉県所沢市和ケ原1丁目121番地1", hours: "10:00〜19:00", closed: "日曜日", access: "西武池袋線 狭山ヶ丘駅より徒歩8分", parking: "公式の駐車場情報は「タイムズＴＡＩＲＡＹＡ狭山ヶ丘店」（60分220円）", tel: "04-2968-9111", sourceUrl: "https://www.kaitori-daikichi.jp/list/gold/store/tokorozawa-wagahara/" },
-      { name: "なんぼや 所沢駅西口店", chain: "なんぼや", address: "埼玉県所沢市日吉町2-2 キノシタビルⅡ 1F", postalCode: "359-1123", hours: "10:00〜18:00", access: "西武池袋線・西武新宿線 所沢駅 西口より徒歩1分", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/shop/saitama/tokorozawa-nishiguchi-brandshop/" },
+      { name: "なんぼや 所沢駅西口店", chain: "なんぼや", address: "埼玉県所沢市日吉町2-2 キノシタビルⅡ 1F", postalCode: "359-1123", hours: "10:00〜18:00", access: "西武池袋線・西武新宿線 所沢駅 西口より徒歩1分", tel: "0120-66-1333", checkedAt: "2026-12-13", sourceUrl: "https://nanboya.com/shop/saitama/tokorozawa-nishiguchi-brandshop/" },
     ],
   },
   "koshigaya-kin-kaitori": {
@@ -665,8 +667,8 @@ export const localStores: Record<string, CityStores> = {
     stores: [
       { name: "買取大吉 スカイプラザ柏店", chain: "買取大吉", address: "千葉県柏市柏1丁目1-20 スカイプラザ柏 1階", hours: "10:00〜20:00（最終受付19:30。12/31・1/2・1/3は10:00〜19:00）", closed: "年中無休", access: "JR柏駅 東口より徒歩3分", tel: "0120-381-048", telNote: "総合受付", sourceUrl: "https://www.kaitori-daikichi.jp/store/skyplaza-kashiwa/" },
       { name: "買取大吉 モラージュ柏店", chain: "買取大吉", address: "千葉県柏市大山台2-3 モラージュ柏 2階", postalCode: "277-0837", hours: "10:00〜19:00", closed: "年中無休", access: "JR柏駅 西口より無料送迎バス", tel: "0120-381-048", telNote: "総合受付", sourceUrl: "https://www.kaitori-daikichi.jp/store/m-kashiwa/" },
-      { name: "なんぼや 柏西口店", chain: "なんぼや", address: "千葉県柏市末広町4-1", postalCode: "277-0842", hours: "11:00〜19:00", closed: "年中無休", access: "JR柏駅 西口より徒歩1分", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/shop/kashiwa-nishiguchi-brandshop/" },
-      { name: "なんぼや 柏東口店", chain: "なんぼや", address: "千葉県柏市柏1-1-11 ファミリかしわ 1F", postalCode: "277-0005", hours: "10:00〜18:00", closed: "定休日なし（施設に準ずる）", access: "JR柏駅 東口より徒歩3分", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/shop/chiba-kashiwa-brandshop/" },
+      { name: "なんぼや 柏西口店", chain: "なんぼや", address: "千葉県柏市末広町4-1", postalCode: "277-0842", hours: "11:00〜19:00", closed: "年中無休", access: "JR柏駅 西口より徒歩1分", tel: "0120-66-1333", checkedAt: "2026-11-24", sourceUrl: "https://nanboya.com/shop/kashiwa-nishiguchi-brandshop/" },
+      { name: "なんぼや 柏東口店", chain: "なんぼや", address: "千葉県柏市柏1-1-11 ファミリかしわ 1F", postalCode: "277-0005", hours: "10:00〜18:00", closed: "定休日なし（施設に準ずる）", access: "JR柏駅 東口より徒歩3分", tel: "0120-66-1333", checkedAt: "2026-11-24", sourceUrl: "https://nanboya.com/shop/chiba-kashiwa-brandshop/" },
       { name: "バイセル セブンパークアリオ柏店", chain: "BUYSELL（バイセル）", address: "千葉県柏市大島田1-6-1 セブンパークアリオ柏 3階", postalCode: "277-0922", hours: "10:00〜19:00（施設に準ずる）", access: "「セブンパークアリオ柏前」バス停より徒歩1分", tel: "0120-425-814", sourceUrl: "https://buysell-kaitori.com/store/sevenpark-kashiwa/" },
     ],
   },
@@ -676,7 +678,7 @@ export const localStores: Record<string, CityStores> = {
       { name: "買取大吉 ネクスト船橋店", chain: "買取大吉", address: "千葉県船橋市本町1丁目5-1 ネクスト船橋 1階", postalCode: "273-0005", hours: "10:00〜21:00", closed: "年中無休（年末年始・臨時休業を除く）", access: "京成船橋駅 徒歩2分、JR船橋駅南口 徒歩5分", tel: "0120-381-048", telNote: "総合受付", sourceUrl: "https://www.kaitori-daikichi.jp/store/n-funabashi/" },
       { name: "買取大吉 イオンタウン新船橋店", chain: "買取大吉", address: "千葉県船橋市北本町1丁目19-50 イオンタウン新船橋 1階", postalCode: "273-0864", hours: "10:00〜19:00", closed: "年中無休", access: "東武野田線 新船橋駅 徒歩3分", tel: "0120-381-048", telNote: "総合受付", sourceUrl: "https://www.kaitori-daikichi.jp/store/at-shinfunabashi/" },
       { name: "大黒屋 質船橋店", chain: "大黒屋", address: "千葉県船橋市本町1-8-1 ケーアイ・フナバシ1F", postalCode: "273-0005", hours: "10:30〜19:30", closed: "定休日なし", access: "京成船橋駅 西口より徒歩10秒、JR船橋駅 シャポー口より徒歩3分", tel: "047-495-5831", sourceUrl: "https://kaitori.e-daikoku.com/metal/gold-funabashi/" },
-      { name: "なんぼや 船橋フェイス店", chain: "なんぼや", address: "千葉県船橋市本町1-3-1 船橋フェイスビル 2F", postalCode: "273-0005", hours: "10:00〜21:00（最終受付20:30）", closed: "定休日なし（施設に準ずる）", access: "京成船橋駅 東口改札より徒歩1分程度、JR船橋駅南口より徒歩3分程度", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/gold-kaitori/shop/funabashi-face-brandshop/" },
+      { name: "なんぼや 船橋フェイス店", chain: "なんぼや", address: "千葉県船橋市本町1-3-1 船橋フェイスビル 2F", postalCode: "273-0005", hours: "10:00〜21:00（最終受付20:30）", closed: "定休日なし（施設に準ずる）", access: "京成船橋駅 東口改札より徒歩1分程度、JR船橋駅南口より徒歩3分程度", tel: "0120-66-1333", checkedAt: "2026-11-25", sourceUrl: "https://nanboya.com/gold-kaitori/shop/funabashi-face-brandshop/" },
       { name: "おたからや 大神宮下駅本店", chain: "おたからや", address: "千葉県船橋市宮本2-13-11 丸商船橋ビル1階", postalCode: "273-0003", hours: "10:00〜18:00", closed: "木曜日", access: "京成本線 大神宮下駅改札右 徒歩1分", tel: "047-778-2014", sourceUrl: "https://www.otakaraya-shop.jp/funabashidaijingu/" },
     ],
   },
@@ -685,7 +687,7 @@ export const localStores: Record<string, CityStores> = {
     stores: [
       { name: "買取大吉 厚木ガーデンシティ店", chain: "買取大吉", address: "神奈川県厚木市中町1-5-10 厚木ガーデンシティビル4階", postalCode: "243-0018", hours: "10:00〜19:00", closed: "年中無休", access: "小田急線 本厚木駅から徒歩4分", tel: "046-259-8931", sourceUrl: "https://www.kaitori-daikichi.jp/store/atsugi-gc/" },
       { name: "買取大吉 厚木妻田店", chain: "買取大吉", address: "神奈川県厚木市妻田北1-13-14", postalCode: "243-0812", hours: "10:00〜19:00", closed: "水曜日", access: "本厚木駅よりバス「中村入口」下車 徒歩1分", tel: "0120-755-206", sourceUrl: "https://www.kaitori-daikichi.jp/store/atsugi-tsumada/" },
-      { name: "なんぼや 本厚木店", chain: "なんぼや", address: "神奈川県厚木市中町3-11-15", postalCode: "243-0018", hours: "11:00〜19:00", closed: "定休日なし", access: "小田急小田原線 本厚木駅北口より徒歩7分程度", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/gold-kaitori/shop/honatsugi-brandshop/" },
+      { name: "なんぼや 本厚木店", chain: "なんぼや", address: "神奈川県厚木市中町3-11-15", postalCode: "243-0018", hours: "11:00〜19:00", closed: "定休日なし", access: "小田急小田原線 本厚木駅北口より徒歩7分程度", tel: "0120-66-1333", checkedAt: "2026-11-25", sourceUrl: "https://nanboya.com/gold-kaitori/shop/honatsugi-brandshop/" },
       { name: "おたからや 本厚木店", chain: "おたからや", address: "神奈川県厚木市中町4丁目14-6 パティオビル1階", postalCode: "243-0018", hours: "10:00〜18:00", closed: "土曜日", access: "小田急線 本厚木駅北口より徒歩3分", tel: "0120-713-753", sourceUrl: "https://honatsugi.originality-otakaraya.net/" },
       { name: "おたからや ヨークマート厚木インター店", chain: "おたからや", address: "神奈川県厚木市酒井3052 ヨークマート厚木インター", postalCode: "243-0022", hours: "10:00〜20:00", closed: "年中無休", access: "海老名JCTから車で8分", tel: "0120-803-650", sourceUrl: "https://www.otakaraya-shop.jp/atsugi-inter/" },
     ],
@@ -706,7 +708,7 @@ export const localStores: Record<string, CityStores> = {
       { name: "買取大吉 草加店", chain: "買取大吉", address: "埼玉県草加市高砂2-18-4 リコメンド草加ビル1階", hours: "10:00〜19:00", closed: "年中無休", access: "東武スカイツリーライン 草加駅隣接のイトーヨーカドー・マルイの交差点を抜けてから徒歩2分", tel: "048-951-2660", parking: "公式の駐車場情報は近隣のコインパーキング「高砂２丁目パーキング」（8:00〜22:00は60分200円）", sourceUrl: "https://www.kaitori-daikichi.jp/store/soka/" },
       { name: "買取大吉 西友草加店", chain: "買取大吉", address: "埼玉県草加市高砂1-6-21", hours: "10:00〜19:00", closed: "年中無休", access: "東武スカイツリーライン 草加駅より徒歩4分", tel: "048-606-3660", parking: "公式の案内は西友草加店の駐車場（平日8:00〜20:00は30分100円・土日8:00〜20:00は20分100円。1円以上のお買上げで1時間、2,000円以上で2時間無料）", sourceUrl: "https://www.kaitori-daikichi.jp/store/seiyu-soka/" },
       { name: "買取大吉 草加金明店", chain: "買取大吉", address: "埼玉県草加市金明町417-5", hours: "10:00〜17:00", closed: "年中無休（臨時休業を除く）", access: "東武スカイツリーライン 新田駅から徒歩3分", tel: "0120-00-7152", parking: "公式の駐車場情報は「第一興商のザ・パーク 新田第１」（60分200円・店舗まで徒歩1分）", sourceUrl: "https://www.kaitori-daikichi.jp/list/gold/store/soka-kinmei/" },
-      { name: "なんぼや 草加ヴァリエ店", chain: "なんぼや", address: "埼玉県草加市高砂2-5-25 東武草加ヴァリエ「VARIE-1」2F", postalCode: "340-0015", hours: "10:00〜20:00（最終受付19:30）", closed: "定休日なし（施設に準じる）", access: "東武スカイツリーライン 草加駅 中央改札口より徒歩圏内", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/shop/saitama/soka-varie-brandshop/" },
+      { name: "なんぼや 草加ヴァリエ店", chain: "なんぼや", address: "埼玉県草加市高砂2-5-25 東武草加ヴァリエ「VARIE-1」2F", postalCode: "340-0015", hours: "10:00〜20:00（最終受付19:30）", closed: "定休日なし（施設に準じる）", access: "東武スカイツリーライン 草加駅 中央改札口より徒歩圏内", tel: "0120-66-1333", checkedAt: "2026-12-17", sourceUrl: "https://nanboya.com/shop/saitama/soka-varie-brandshop/" },
       { name: "大黒屋 草加買取センター", chain: "大黒屋", address: "埼玉県草加市高砂2丁目6-20-1F 並木ビル", postalCode: "340-0015", hours: "10:00〜18:00", closed: "水曜日", access: "東武スカイツリーライン 草加駅 東口より徒歩2分", tel: "048-920-3051", parking: "公式の案内は徒歩1分の三井のリパーク。ブランド品の買取時に限り駐車場代を店舗が負担", sourceUrl: "https://shop.e-daikoku.com/info/spot/detail?code=0000000118" },
     ],
   },
@@ -717,13 +719,13 @@ export const localStores: Record<string, CityStores> = {
       { name: "買取大吉 浜松中沢柳通り店", chain: "買取大吉", address: "静岡県浜松市中央区中沢町74-21", hours: "10:00～19:00", closed: "木曜日", access: "遠州鉄道八幡駅より徒歩10分・遠州鉄道助信駅より徒歩10分", tel: "053-569-2633", parking: "専用駐車場2台（無料・店舗から柳通り沿いを馬込川方面へ20mの左側）", sourceUrl: "https://www.kaitori-daikichi.jp/store/hamamatsu-nakazawa/" },
       { name: "ザ・ゴールド 浜松若林店", chain: "ザ・ゴールド", address: "静岡県浜松市中央区若林町1232", postalCode: "432-8051", hours: "10:00～18:00", closed: "年中無休（一部夏季・年末年始は除く）", access: "国道257号線沿い、可美小学校東の角", tel: "053-525-7776", parking: "7台（店舗情報欄の表記）", sourceUrl: "https://www.the-gold.jp/shop/shizuoka/28.html" },
       { name: "大黒屋 質浜松買取センター", chain: "大黒屋", address: "静岡県浜松市中央区鴨江3丁目76-12 1階東号室", postalCode: "432-8023", hours: "月水木金 10:00～18:00／土日祝 10:00～17:00", closed: "火曜日", access: "JR浜松駅より西へ車で約10分", tel: "053-489-8751", parking: "店舗前に専用駐車場3台", sourceUrl: "https://shop.e-daikoku.com/info/spot/detail?code=0000000386" },
-      { name: "なんぼや 浜松店", chain: "なんぼや", address: "静岡県浜松市中央区旭町10-7", postalCode: "430-0927", hours: "10:00～18:00", closed: "定休日なし（1月1日のみ休業）", access: "JR浜松駅北口より徒歩2分程度、遠州鉄道 新浜松駅西出口より徒歩2分程度", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/gold-kaitori/shop/shizuoka/hamamatsu-brandshop/" },
+      { name: "なんぼや 浜松店", chain: "なんぼや", address: "静岡県浜松市中央区旭町10-7", postalCode: "430-0927", hours: "10:00～18:00", closed: "定休日なし（1月1日のみ休業）", access: "JR浜松駅北口より徒歩2分程度、遠州鉄道 新浜松駅西出口より徒歩2分程度", tel: "0120-66-1333", checkedAt: "2026-12-08", sourceUrl: "https://nanboya.com/gold-kaitori/shop/shizuoka/hamamatsu-brandshop/" },
     ],
   },
   "himeji-kin-kaitori": {
     updated: "2026-11-27",
     stores: [
-      { name: "なんぼや 姫路店", chain: "なんぼや", address: "兵庫県姫路市駅前町188-1 グランフェスタ3番街 B1F", postalCode: "670-0927", hours: "10:00～20:00", closed: "定休日なし", access: "JR姫路駅 北口より徒歩4分程度、山陽姫路駅 改札口より徒歩3分", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/shop/himeji-brandshop/" },
+      { name: "なんぼや 姫路店", chain: "なんぼや", address: "兵庫県姫路市駅前町188-1 グランフェスタ3番街 B1F", postalCode: "670-0927", hours: "10:00～20:00", closed: "定休日なし", access: "JR姫路駅 北口より徒歩4分程度、山陽姫路駅 改札口より徒歩3分", tel: "0120-66-1333", checkedAt: "2026-11-27", sourceUrl: "https://nanboya.com/shop/himeji-brandshop/" },
       { name: "おたからや 姫路本店", chain: "おたからや", address: "兵庫県姫路市駅前町342", postalCode: "670-0927", hours: "10:00～19:00", closed: "年中無休（年末年始は除く）", access: "山陽姫路駅より徒歩3分、JR姫路駅 ピオレ側出口より徒歩5分（みゆき通り商店街）", tel: "0120-555-600", sourceUrl: "https://www.otakaraya.jp/shop/himeji-honten/" },
       { name: "買取大吉 姫路田寺店", chain: "買取大吉", address: "兵庫県姫路市田寺8-13-52", hours: "10:00～18:00（土曜10:00～15:00）", closed: "日曜", access: "しまむら田寺店の道路向い", tel: "0120-886-681", sourceUrl: "https://www.kaitori-daikichi.jp/store/himeji-tadera/" },
       { name: "こちら買取本舗 姫路店", chain: "こちら買取本舗", address: "兵庫県姫路市二階町71 丸善姫路ビル1F", postalCode: "670-0922", hours: "10:00～18:00", closed: "水曜", access: "JR・山陽姫路駅徒歩約6分、みゆき通り商店街沿い", tel: "0120-979-399", sourceUrl: "https://www.carbon-gold.com/shop/himeji" },
@@ -737,7 +739,7 @@ export const localStores: Record<string, CityStores> = {
       { name: "大黒屋 質藤沢駅北口店", chain: "大黒屋", address: "神奈川県藤沢市藤沢462 石田屋ビル2階A号室", postalCode: "251-0052", hours: "10:00～18:00", closed: "日曜日（12月29日〜1月3日は年末年始休業）", access: "JR藤沢駅北口 徒歩約2分（店舗情報欄の表記は徒歩3分）", tel: "0466-55-0531", sourceUrl: "https://shop.e-daikoku.com/info/spot/detail?code=0000000150" },
       { name: "おたからや 藤沢店", chain: "おたからや", address: "神奈川県藤沢市藤沢484-4 オーク湘南藤沢ビル1階", postalCode: "251-0052", hours: "10:00～19:00", closed: "年中無休（年末年始を除く）", access: "JR藤沢駅北口より徒歩4分", parking: "公式の案内は近隣のコインパーキング「D-パーキング スポーツクラブNAS藤沢」（22台）・「タイムズ藤沢北口第13」（3台）", tel: "0120-555-600", sourceUrl: "https://www.otakaraya.jp/shop/fujisawa/" },
       { name: "おたからや 湘南藤沢オーパ店", chain: "おたからや", address: "神奈川県藤沢市南藤沢22-3 湘南藤沢オーパ3階", postalCode: "251-0055", hours: "10:00～21:00（査定の最終受付は18:30・以降は事前予約制）", closed: "年中無休（1月1日〜1月3日は年末年始休業）", access: "藤沢駅南口すぐ", parking: "公式の駐車場情報は「フリートパーキング」（約396台・6:00〜24:00は30分250円）", tel: "0466-90-5900", sourceUrl: "https://www.otakaraya-shop.jp/fujisawa-opa/" },
-      { name: "なんぼや 藤沢ODAKYU湘南GATE店", chain: "なんぼや", address: "神奈川県藤沢市南藤沢21-1 ODAKYU湘南GATE 5F", postalCode: "251-8570", hours: "10:00～20:00", closed: "年中無休", access: "JR藤沢駅南口より徒歩4分", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/shop/kanagawa/shonan-brandshop/" },
+      { name: "なんぼや 藤沢ODAKYU湘南GATE店", chain: "なんぼや", address: "神奈川県藤沢市南藤沢21-1 ODAKYU湘南GATE 5F", postalCode: "251-8570", hours: "10:00～20:00", closed: "年中無休", access: "JR藤沢駅南口より徒歩4分", tel: "0120-66-1333", checkedAt: "2026-12-14", sourceUrl: "https://nanboya.com/shop/kanagawa/shonan-brandshop/" },
     ],
   },
   "higashiosaka-kin-kaitori": {
@@ -755,7 +757,7 @@ export const localStores: Record<string, CityStores> = {
     stores: [
       { name: "大黒屋 枚方市駅前店", chain: "大黒屋", address: "大阪府枚方市岡東町17-5 小澤ビル105号室", postalCode: "573-0032", hours: "9:30〜18:00", closed: "年中無休", access: "京阪本線 枚方市駅2番出口より徒歩2分", tel: "072-861-1030", sourceUrl: "https://shop.e-daikoku.com/info/spot/detail?code=0000000358" },
       { name: "大黒屋 質枚方関西外大前買取センター", chain: "大黒屋", address: "大阪府枚方市都丘町2-6 102", postalCode: "573-1165", hours: "10:30〜19:00", closed: "木曜", access: "枚方市駅より車で8分", parking: "店舗前に専用無料駐車場2台", tel: "072-896-9548", sourceUrl: "https://shop.e-daikoku.com/info/spot/detail?code=0000000378" },
-      { name: "なんぼや くずはモール店", chain: "なんぼや", address: "大阪府枚方市楠葉花園町15-1 くずはモール3F", postalCode: "573-1121", hours: "平日10:00〜20:00／土日祝10:00〜21:00", access: "京阪本線 樟葉駅より徒歩1分", sourceUrl: "https://nanboya.com/shop/osaka/kuzuha-mall-brandshop/" },
+      { name: "なんぼや くずはモール店", chain: "なんぼや", address: "大阪府枚方市楠葉花園町15-1 くずはモール3F", postalCode: "573-1121", hours: "平日10:00〜20:00／土日祝10:00〜21:00", access: "京阪本線 樟葉駅より徒歩1分", checkedAt: "2026-11-29", sourceUrl: "https://nanboya.com/shop/osaka/kuzuha-mall-brandshop/" },
       { name: "おたからや 宮之阪駅前店", chain: "おたからや", address: "大阪府枚方市宮之阪2-2-1", postalCode: "573-0022", hours: "10:00〜19:00", closed: "年中無休", access: "京阪交野線 宮之阪駅より徒歩3分", tel: "0120-120-250", sourceUrl: "https://www.otakaraya-shop.jp/miyanosakaten/" },
       { name: "買取大吉 枚方長尾元町店", chain: "買取大吉", address: "大阪府枚方市長尾元町5-21-10", hours: "10:00〜19:00", closed: "年中無休", access: "JR学研都市線 長尾駅より徒歩1分", tel: "0120-117-207", sourceUrl: "https://www.kaitori-daikichi.jp/store/nagaomotomachi/" },
       { name: "エコリング 枚方店", chain: "エコリング", address: "大阪府枚方市大垣内町1丁目1番3号", postalCode: "573-0027", hours: "11:00〜18:30", closed: "毎週水曜日・年末年始", access: "枚方市駅から徒歩約4分", tel: "0120-850-041", sourceUrl: "https://www.eco-ring.com/shop/osaka/hirakata/hirakata" },
@@ -767,7 +769,7 @@ export const localStores: Record<string, CityStores> = {
       { name: "買取大吉 八王子店", chain: "買取大吉", address: "東京都八王子市横山町5-10", hours: "10:00～19:00", closed: "年中無休", access: "JR八王子駅より徒歩9分", tel: "0120-381-048", telNote: "総合受付", sourceUrl: "https://www.kaitori-daikichi.jp/store/hachioji/" },
       { name: "大黒屋 質八王子買取センター", chain: "大黒屋", address: "東京都八王子市中町7-9 中町ビル1F", postalCode: "192-0085", hours: "10:00～19:00", closed: "なし", access: "八王子駅より徒歩5分", tel: "042-620-5223", sourceUrl: "https://shop.e-daikoku.com/info/spot/detail?code=0000000049" },
       { name: "大黒屋 質高尾狭間買取センター", chain: "大黒屋", address: "東京都八王子市狭間町1455-2 宮田ビル1階", postalCode: "193-0941", hours: "月～土 10:00～18:30／日祝 10:00～16:00", closed: "なし", access: "京王高尾線 徒歩3分", tel: "042-669-5520", sourceUrl: "https://shop.e-daikoku.com/info/spot/detail?code=0000000259" },
-      { name: "なんぼや 八王子オクトーレ店", chain: "なんぼや", address: "東京都八王子市旭町9-1 八王子オクトーレ8F", postalCode: "192-0083", hours: "10:00～20:00", access: "JR八王子駅北口より徒歩2分", tel: "0120-66-1333", sourceUrl: "https://nanboya.com/shop/tokyo/hachioji-tokyu-brandshop/" },
+      { name: "なんぼや 八王子オクトーレ店", chain: "なんぼや", address: "東京都八王子市旭町9-1 八王子オクトーレ8F", postalCode: "192-0083", hours: "10:00～20:00", access: "JR八王子駅北口より徒歩2分", tel: "0120-66-1333", checkedAt: "2026-12-03", sourceUrl: "https://nanboya.com/shop/tokyo/hachioji-tokyu-brandshop/" },
     ],
   },
   "gifu-kin-kaitori": {
@@ -792,7 +794,7 @@ export const localStores: Record<string, CityStores> = {
   "kinshicho-kin-kaitori": {
     updated: "2026-12-09",
     stores: [
-      { name: "なんぼや 錦糸町店", chain: "なんぼや", address: "東京都墨田区錦糸3-3-1 太田ビル2F", postalCode: "130-0013", hours: "11:00〜19:00", closed: "定休日なし", access: "JR線 錦糸町駅 北口改札より徒歩1分程度／東京メトロ半蔵門線 錦糸町駅 3番出口より徒歩1分程度", tel: "0120-66-1333", telNote: "総合案内", sourceUrl: "https://nanboya.com/gold-kaitori/shop/tokyo/kinshicho-brandshop/" },
+      { name: "なんぼや 錦糸町店", chain: "なんぼや", address: "東京都墨田区錦糸3-3-1 太田ビル2F", postalCode: "130-0013", hours: "11:00〜19:00", closed: "定休日なし", access: "JR線 錦糸町駅 北口改札より徒歩1分程度／東京メトロ半蔵門線 錦糸町駅 3番出口より徒歩1分程度", tel: "0120-66-1333", telNote: "総合案内", checkedAt: "2026-12-09", sourceUrl: "https://nanboya.com/gold-kaitori/shop/tokyo/kinshicho-brandshop/" },
       { name: "おたからや 錦糸町北口店", chain: "おたからや", address: "東京都墨田区錦糸2丁目3-10", postalCode: "130-0013", hours: "10:00〜19:00", closed: "年中無休", access: "JR錦糸町駅 北口徒歩1分", tel: "0120-551-797", sourceUrl: "https://www.otakaraya-shop.jp/kinshichokitaguchi/" },
       { name: "おたからや 錦糸町マルイ店", chain: "おたからや", address: "東京都墨田区江東橋3丁目9-10 錦糸町マルイ", postalCode: "130-0022", hours: "10:00〜20:00", closed: "年中無休（12月31日〜1月3日は年末年始休業）", tel: "0120-803-650", sourceUrl: "https://www.otakaraya-shop.jp/kinshicho-0101/" },
       { name: "おたからや 錦糸町店", chain: "おたからや", address: "東京都墨田区江東橋4-19-2 キャッスルマンション錦糸町 303号室", postalCode: "130-0022", hours: "10:30〜18:00", closed: "月曜日", access: "JR総武線・東京メトロ半蔵門線 錦糸町駅より徒歩3分", tel: "03-5625-7411", sourceUrl: "https://kinshicho.original-otakaraya.net/" },
@@ -801,7 +803,7 @@ export const localStores: Record<string, CityStores> = {
   "kamata-kin-kaitori": {
     updated: "2026-12-09",
     stores: [
-      { name: "なんぼや 東急プラザ蒲田店", chain: "なんぼや", address: "東京都大田区西蒲田7-69-1 東急プラザ蒲田 4F", postalCode: "144-0051", hours: "10:00〜20:00（最終受付19:30）", access: "JR線 蒲田駅 中央改札より徒歩1分程度／東急池上線・東急多摩川線 蒲田駅 改札口より徒歩1分程度", tel: "0120-66-1333", telNote: "総合案内", sourceUrl: "https://nanboya.com/gold-kaitori/shop/tokyo/kamata-brandshop/" },
+      { name: "なんぼや 東急プラザ蒲田店", chain: "なんぼや", address: "東京都大田区西蒲田7-69-1 東急プラザ蒲田 4F", postalCode: "144-0051", hours: "10:00〜20:00（最終受付19:30）", access: "JR線 蒲田駅 中央改札より徒歩1分程度／東急池上線・東急多摩川線 蒲田駅 改札口より徒歩1分程度", tel: "0120-66-1333", telNote: "総合案内", checkedAt: "2026-12-09", sourceUrl: "https://nanboya.com/gold-kaitori/shop/tokyo/kamata-brandshop/" },
       { name: "おたからや 蒲田西口本店", chain: "おたからや", address: "東京都大田区西蒲田7丁目65-1 サンライズモール", postalCode: "144-0051", hours: "10:00〜19:00", closed: "年中無休（年末年始は除く）", access: "JR蒲田駅 西口より徒歩3分", tel: "0120-555-600", sourceUrl: "https://www.otakaraya.jp/shop/kamata-nishiguchi/" },
       { name: "おたからや 蒲田東口店", chain: "おたからや", address: "東京都大田区蒲田5-2-6", postalCode: "144-0052", hours: "10:30〜18:00", closed: "不定休", access: "JR京浜東北線 蒲田駅東口 徒歩2分", tel: "03-6424-8909", sourceUrl: "https://www.otakaraya-shop.jp/kamata/" },
       { name: "おたからや 京急蒲田店", chain: "おたからや", address: "東京都大田区蒲田4-18-12 クオーレイナバ1階", postalCode: "144-0052", hours: "10:00〜19:00", closed: "不定休（12月31日〜1月3日は年末年始休業）", access: "京浜急行 京急蒲田駅西口 徒歩0分", tel: "0120-365-749", sourceUrl: "https://www.otakaraya-shop.jp/kq-kamata/" },
@@ -810,7 +812,7 @@ export const localStores: Record<string, CityStores> = {
   "kamiooka-kin-kaitori": {
     updated: "2026-12-09",
     stores: [
-      { name: "なんぼや ウィング上大岡店", chain: "なんぼや", address: "神奈川県横浜市港南区上大岡西1-6-1 ウィング上大岡3F", postalCode: "233-0002", hours: "10:00〜20:00（最終受付19:30）", access: "京急本線 上大岡駅 出口（3階）から駅直結／横浜市営ブルーライン 上大岡駅より徒歩3分", tel: "0120-66-1333", telNote: "総合案内", sourceUrl: "https://nanboya.com/gold-kaitori/shop/kanagawa/wing-kamiooka-brandshop/" },
+      { name: "なんぼや ウィング上大岡店", chain: "なんぼや", address: "神奈川県横浜市港南区上大岡西1-6-1 ウィング上大岡3F", postalCode: "233-0002", hours: "10:00〜20:00（最終受付19:30）", access: "京急本線 上大岡駅 出口（3階）から駅直結／横浜市営ブルーライン 上大岡駅より徒歩3分", tel: "0120-66-1333", telNote: "総合案内", checkedAt: "2026-12-09", sourceUrl: "https://nanboya.com/gold-kaitori/shop/kanagawa/wing-kamiooka-brandshop/" },
       { name: "おたからや 上大岡本店", chain: "おたからや", address: "神奈川県横浜市港南区上大岡西1丁目18-5 ミオカ 1階", postalCode: "233-0002", hours: "10:00〜19:00", closed: "年中無休（年末年始は除く）", access: "京急線 上大岡駅 西口より徒歩2分／市営地下鉄 上大岡駅 7番出口より徒歩1分", tel: "0120-555-600", sourceUrl: "https://www.otakaraya.jp/shop/kamiooka/" },
       { name: "おたからや 上大岡中央商店街店", chain: "おたからや", address: "神奈川県横浜市港南区上大岡西1丁目16-15", postalCode: "233-0002", hours: "10:00〜19:00", closed: "年中無休（年末年始は除く）", access: "上大岡駅より徒歩1分", tel: "0120-555-600", sourceUrl: "https://www.otakaraya.jp/shop/kamiooka-chuo/" },
     ],
@@ -818,7 +820,7 @@ export const localStores: Record<string, CityStores> = {
   "totsuka-kin-kaitori": {
     updated: "2026-12-09",
     stores: [
-      { name: "なんぼや 東急プラザ戸塚店", chain: "なんぼや", address: "神奈川県横浜市戸塚区戸塚町16-1 東急プラザ戸塚1F", postalCode: "244-0003", hours: "10:00〜20:00（最終受付19:30）", closed: "定休日なし（施設に準ずる）", access: "JR東海道本線・横須賀線・横浜市営地下鉄 戸塚駅 西口直結", tel: "0120-66-1333", telNote: "総合案内", sourceUrl: "https://nanboya.com/gold-kaitori/shop/kanagawa/totsuka-brandshop/" },
+      { name: "なんぼや 東急プラザ戸塚店", chain: "なんぼや", address: "神奈川県横浜市戸塚区戸塚町16-1 東急プラザ戸塚1F", postalCode: "244-0003", hours: "10:00〜20:00（最終受付19:30）", closed: "定休日なし（施設に準ずる）", access: "JR東海道本線・横須賀線・横浜市営地下鉄 戸塚駅 西口直結", tel: "0120-66-1333", telNote: "総合案内", checkedAt: "2026-12-09", sourceUrl: "https://nanboya.com/gold-kaitori/shop/kanagawa/totsuka-brandshop/" },
       { name: "おたからや ラピス戸塚店", chain: "おたからや", address: "神奈川県横浜市戸塚区戸塚町8 ラピス戸塚2 1F", postalCode: "244-0003", hours: "10:00〜19:00", closed: "年中無休（年末年始を除く）", access: "JR戸塚駅 東口より徒歩1分／地下鉄戸塚駅 出口1直結", tel: "0120-450-888", sourceUrl: "https://lapis-totsuka.originality-otakaraya.net/" },
       { name: "おたからや 戸塚店", chain: "おたからや", address: "神奈川県横浜市戸塚区戸塚町4088 神保ビル4階", postalCode: "244-0003", hours: "10:00〜18:00", closed: "土曜日", access: "JR戸塚駅から徒歩5分", parking: "5,000円以上の買取成立（金券類除く）で駐車場代500円キャッシュバック（駐車券か駐車証明書を提示）", tel: "0120-168-087", sourceUrl: "https://www.totsuka.original-otakaraya.net/" },
     ],

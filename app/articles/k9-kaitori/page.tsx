@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import goldData from "@/data/gold-spot-prices.json";
+import TanakaMemberNote from "@/components/TanakaMemberNote";
 import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 import Image from "next/image";
@@ -51,7 +52,7 @@ function Schemas() {
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gold-biyori.com/articles/" },
     { "@type": "ListItem", position: 3, name: "9金（K9）の買取価格", item: URL },
   ] };
-  const art = { "@context": "https://schema.org", "@type": "Article", headline: TITLE, description: DESC, datePublished: "2026-11-18", dateModified: "2026-11-18",
+  const art = { "@context": "https://schema.org", "@type": "Article", headline: TITLE, description: DESC, datePublished: "2026-11-18", dateModified: "2026-12-29",
     author: { "@type": "Organization", name: "金買取びより編集部" }, publisher: { "@type": "Organization", name: "金買取びより", url: "https://gold-biyori.com" } };
   const faq = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
   return (<>
@@ -85,9 +86,10 @@ export default function K9KaitoriPage() {
       </div>
       <article className="prose">
         <h1 className="text-2xl md:text-3xl font-bold mb-2 !border-none !pb-0 !mt-0">9金（K9）の買取価格 — 1gの価格と、金の含有量に対する買取の割合</h1>
-        <p className="text-warm-gray text-sm mb-8">公開: 2026年11月18日／比較表: 2026年11月18日17:00の田中貴金属の公表値／最新の目安: {pubLabel}の地金価格（毎朝自動更新）</p>
+        <p className="text-warm-gray text-sm mb-8">公開: 2026年11月18日／更新: 2026年12月29日／比較表: 2026年11月18日17:00の田中貴金属の公表値／最新の目安: {pubLabel}の地金価格（毎朝自動更新）</p>
 
         <p>9金（K9）は、<strong>金を37.5%含む金合金</strong>です（品位375）。田中貴金属の RE:TANAKA が2026年11月18日17:00に発表した<strong>K9のリサイクル価格（製品の買取価格）は1g 6,089円</strong>（税込・鑑定料・手数料込み）でした。同時刻の金の店頭買取価格（1g 20,876円）から計算した、K9に含まれる金の地金の値は1g 約7,828円で、<strong>リサイクル価格はその77.8%</strong>にあたります（当サイトの計算）。最新の地金価格にこの比率をかけた目安は1g 約{yen(K9_EST)}円です（{pubLabel}）。</p>
+        <TanakaMemberNote />
 
         <h2>品位別の買取価格と、金の含有量に対する割合</h2>
         <p>同じ時刻に発表された地金価格とリサイクル価格を品位ごとに比べました。</p>

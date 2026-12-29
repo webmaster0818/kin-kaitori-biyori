@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import goldData from "@/data/gold-spot-prices.json";
+import TanakaMemberNote from "@/components/TanakaMemberNote";
 import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 import Image from "next/image";
@@ -91,7 +92,7 @@ export default function WhiteGoldTohaPage() {
       </div>
       <article className="prose">
         <h1 className="text-2xl md:text-3xl font-bold mb-2 !border-none !pb-0 !mt-0">ホワイトゴールドとは — 定義・ロジウムめっき・プラチナとの違い</h1>
-        <p className="text-warm-gray text-sm mb-8">公開: 2026年11月14日／価格: {pubLabel}の田中貴金属の公表値（毎朝自動更新）</p>
+        <p className="text-warm-gray text-sm mb-8">公開: 2026年11月14日／更新: 2026年12月29日／価格: {pubLabel}の田中貴金属の公表値（毎朝自動更新）</p>
 
         <p><strong>ホワイトゴールド（WG）とは、主にパラジウム等を割り金とした白色の金合金です。</strong>日本ジュエリー協会の表示規定では「白色金」とも表記し、表示例として K14WG・Au585WG を挙げています。白く見えても主成分は金であり、プラチナ（白金）とは別の金属です。</p>
         <p>K18WGに含まれる金は75%（品位750）で、田中貴金属の最新の金の店頭買取価格（1g {yen(T.au_buyback_per_g)}円・{pubLabel}）で計算すると、<strong>金の含有量の価値は1gあたり約{yen(AU_750)}円</strong>です。</p>
@@ -139,6 +140,7 @@ export default function WhiteGoldTohaPage() {
 
         <h2>買取での扱い</h2>
         <p>田中貴金属の貴金属製品買取（RE:TANAKA）は、ネックレス・リング・ピアスなど貴金属ジュエリー製品全般を買取の対象とし、金製品ではK9未満を買取できない品位としています。複数の品種・品位を組み合わせた製品（例: Pt850/K18のリング）は、パーツごとに品位を特定すると案内しています。デザイン・ブランド・石の価値は評価しないとしています。</p>
+        <TanakaMemberNote />
         <p>ホワイトゴールドとプラチナが一緒になったジュエリーや、刻印が読めない製品は、店舗でパーツごとに確認することになります。刻印の読み方は<Link href="/articles/kin-jundo-mikata/">金の純度の見分け方</Link>をご覧ください。</p>
 
         <h2>よくある質問</h2>

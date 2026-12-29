@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import goldData from "@/data/gold-spot-prices.json";
+import TanakaMemberNote from "@/components/TanakaMemberNote";
+import { TANAKA_MEMBER_TEXT } from "@/data/tanaka-member";
 import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 import Image from "next/image";
@@ -88,6 +90,7 @@ const FAQS = [
   { q: "インゴットと延べ棒は違うものですか？", a: "同じものを指します。金を一定の重さ・形に鋳造した地金をインゴット、または延べ棒と呼びます。田中貴金属の商品名は「金地金」です。" },
   { q: "他社製のインゴットも売れますか？", a: "田中貴金属は、持ち込まれた地金の製造ブランドや重量等を確認して買取価格を確定するとしており、製造ブランドがないなど当社の基準に満たない地金は買取を断る場合があると案内しています。他社製バーの扱いは店舗に事前にご確認ください。" },
   { q: "売却代金は現金で受け取れますか？", a: "田中貴金属の直営店では、2022年10月3日から資産用貴金属商品の現金決済の上限が100万円（税込）となり、これを超える売却代金は指定口座への振込です（同社「地金・コインのご売却」）。" },
+  { q: "田中貴金属の直営店でインゴットを売買するときに必要なものは？", a: TANAKA_MEMBER_TEXT },
   { q: "インゴットの価格はいつ更新されますか？", a: "田中貴金属は営業日の9:30と14:00に地金価格を公表し、相場が大きく動いた場合は同日内の他の時間にも変更すると案内しています。当ページの金額は毎朝の取得時点の公表値で計算しています。" },
 ];
 
@@ -109,7 +112,7 @@ export default function IngotTohaPage() {
       </div>
       <article className="prose">
         <h1 className="text-2xl md:text-3xl font-bold mb-2 !border-none !pb-0 !mt-0">インゴットとは — 金地金のサイズ・手数料・刻印と1本あたりの価格</h1>
-        <p className="text-warm-gray text-sm mb-8">公開: 2026年11月14日／価格: {pubLabel}の田中貴金属の公表値（毎朝自動更新）</p>
+        <p className="text-warm-gray text-sm mb-8">公開: 2026年11月14日／更新: 2026年12月29日／価格: {pubLabel}の田中貴金属の公表値（毎朝自動更新）</p>
 
         <p><strong>インゴットとは、金を一定の重さと形に鋳造した地金（延べ棒）です。</strong>国内最大手の田中貴金属の金地金は純度99.99%、サイズは5gから1kgまでの9種類で、同社はLBMA（ロンドン地金市場協会）公認の溶解業者であると案内しています。</p>
         <p>田中貴金属の最新の公表値では、金の店頭小売価格（購入時）が<strong>1g {yen(RETAIL)}円</strong>、店頭買取価格（売却時）が<strong>1g {yen(BUY)}円</strong>です（いずれも税込・{pubLabel}）。この価格で計算すると、100gのインゴット1本は購入時 約{yen(R100.pay)}円（手数料込み）、売却時 約{yen(R100.get)}円（手数料差引後）です。</p>
@@ -144,6 +147,8 @@ export default function IngotTohaPage() {
           <li>製造過程で表面に凹みや曇りが生じる場合があると田中貴金属は案内しています。</li>
           <li>計算書（購入時の書類）は、売却時の取得費の確認に使います。田中貴金属は「御計算書は再発行できません」としています。</li>
         </ul>
+
+        <TanakaMemberNote />
 
         <CtaBox />
 
@@ -189,7 +194,7 @@ export default function IngotTohaPage() {
           <li>LBMA「About Good Delivery」<a href="https://www.lbma.org.uk/good-delivery/about-good-delivery" target="_blank" rel="noopener noreferrer">lbma.org.uk</a></li>
           <li>国税庁 タックスアンサー No.3161「金地金の譲渡による所得」<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/joto/3161.htm" target="_blank" rel="noopener noreferrer">nta.go.jp</a></li>
         </ul>
-        <p className="text-sm text-warm-gray">確認日: 2026年11月14日。手数料・取扱条件は変更される場合があります。ご利用前に、公式サイトにて最新情報をご確認ください。</p>
+        <p className="text-sm text-warm-gray">確認日: 2026年11月14日（田中貴金属の会員登録は2026年12月29日）。手数料・取扱条件は変更される場合があります。ご利用前に、公式サイトにて最新情報をご確認ください。</p>
 
         <ServiceCaptureGrid label="当サイトで比較している買取サービス4社の公式サイト" />
         <RelatedArticles currentSlug="ingot-toha" relatedSlugs={["kin-kounyu-chuiten", "kin-nobebo-kaitori", "ingot-100g-kaitori", "kinka-ingot-kaitori", "k24-kaitori", "kin-kaitori-zeikin", "kin-toushin-hiyou-hikaku", "ingot-bunkatsu"]} />

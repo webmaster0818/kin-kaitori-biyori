@@ -3,6 +3,7 @@ import goldData from "@/data/gold-spot-prices.json";
 import { GoldSpotPriceCard } from "@/components/GoldSpotPriceCard";
 import { WeightPriceTable } from "@/components/WeightPriceTable";
 import { TodayPriceAnswer } from "@/components/TodayPriceAnswer";
+import TanakaMemberNote from "@/components/TanakaMemberNote";
 import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 import { GoldSimulator } from "@/components/GoldSimulator";
@@ -37,7 +38,7 @@ function FaqSchema() {
   const faqData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [
     { "@type": "Question", name: "2026年に金インゴットの買取・売却は規制されますか？", acceptedAnswer: { "@type": "Answer", text: "個人の金売却を新たに規制する制度は2026年時点で確認されていません（令和8年度税制改正大綱に該当項目なし）。200万円超売却時の支払調書・マイナンバー告知など従来の制度は継続します。なお2026年3月公布の犯収法施行規則改正により、2027年4月から買取店での本人確認がICチップ読み取り原則に厳格化されます。" } },
     { "@type": "Question", name: "金の延べ棒（インゴット）はどこで売れますか？", acceptedAnswer: { "@type": "Answer", text: "田中貴金属、三菱マテリアルなどの地金商のほか、買取大吉、おたからや、なんぼやなどの買取専門店でも売却可能です。買取専門店は手数料無料の場合が多く、複数社の比較がしやすいためおすすめです。" } },
-    { "@type": "Question", name: "インゴットの買取に手数料はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "業者によります。田中貴金属などの地金商では、500g未満のインゴットに対してバーチャージ（小口手数料）として数千円〜1万円程度かかる場合があります。買取大吉・ティファナ・ウリエルは査定料・手数料の無料を公式に明記しています。ヒカカク！は一括査定の利用が無料で、手数料は申し込み先の業者ごとに確認が必要です。" } },
+    { "@type": "Question", name: "インゴットの買取に手数料はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "業者によります。田中貴金属などの地金商では、500g未満のインゴットに対してバーチャージ（小口手数料）がかかる場合があります。田中貴金属の売却時の手数料は、1件あたりの合計重量に応じて2,200円〜16,500円（税込・2026年12月29日確認）です。買取大吉・ティファナ・ウリエルは査定料・手数料の無料を公式に明記しています。ヒカカク！は一括査定の利用が無料で、手数料は申し込み先の業者ごとに確認が必要です。" } },
     { "@type": "Question", name: "インゴットを売ったら税金はかかりますか？", acceptedAnswer: { "@type": "Answer", text: "はい、売却益は譲渡所得として課税対象です。年間50万円の特別控除があり、5年超保有なら課税額が半減します。また、1回200万円を超える取引では支払調書が税務署に提出されます。" } },
     { "@type": "Question", name: "刻印がないインゴットでも売れますか？", acceptedAnswer: { "@type": "Answer", text: "刻印がないインゴットでも買取可能です。X線蛍光分析装置（XRF）で純度を判定できます。ただし、公認ブランド（LBMA認定）の刻印がある方が信頼性が高く、スムーズに高値で買い取ってもらえます。" } },
     { "@type": "Question", name: "金の延べ棒を分割して売却できますか？", acceptedAnswer: { "@type": "Answer", text: "物理的に切断することは可能ですが、一般的には推奨されません。インゴットは公認ブランドの刻印・シリアルナンバーが価値の一部なので、切断するとその価値が失われます。税金対策のための分割売却は、年をまたいで複数回に分けて売る方法が一般的です。" } },
@@ -46,7 +47,7 @@ function FaqSchema() {
 }
 
 function ArticleSchema() {
-  const d = { "@context": "https://schema.org", "@type": "Article", headline: "金の延べ棒・インゴット買取ガイド — 相場・税金・2026年の買取規制まで解説", datePublished: "2026-04-24", dateModified: "2026-07-29", author: { "@type": "Organization", name: "金買取びより" }, publisher: { "@type": "Organization", name: "金買取びより", url: "https://gold-biyori.com" } };
+  const d = { "@context": "https://schema.org", "@type": "Article", headline: "金の延べ棒・インゴット買取ガイド — 相場・税金・2026年の買取規制まで解説", datePublished: "2026-04-24", dateModified: "2026-12-29", author: { "@type": "Organization", name: "金買取びより" }, publisher: { "@type": "Organization", name: "金買取びより", url: "https://gold-biyori.com" } };
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(d) }} />;
 }
 
@@ -138,7 +139,7 @@ export default function KinNobeboKaitoriPage() {
           <table>
             <thead><tr><th>売却先</th><th>メリット</th><th>デメリット</th><th>手数料</th></tr></thead>
             <tbody>
-              <tr><td><strong>地金商（田中貴金属等）</strong></td><td>信頼性が高い、買取価格を公開</td><td>500g未満はバーチャージ、店舗が限られる</td><td>バーチャージ：数千円〜1.6万円</td></tr>
+              <tr><td><strong>地金商（田中貴金属等）</strong></td><td>信頼性が高い、買取価格を公開</td><td>500g未満はバーチャージ、店舗が限られる</td><td>バーチャージ：2,200円〜16,500円（田中貴金属・税込）</td></tr>
               <tr><td><strong>買取専門店（買取大吉等）</strong></td><td>手数料無料、全国に店舗多数</td><td>地金商より若干低い場合あり</td><td>無料</td></tr>
               <tr><td><strong>一括査定（ヒカカク！）</strong></td><td>複数業者を比較して最高値が探せる</td><td>実物査定までに時間がかかる</td><td>無料</td></tr>
             </tbody>
@@ -147,7 +148,9 @@ export default function KinNobeboKaitoriPage() {
 
         <h3>バーチャージ（小口手数料）に注意</h3>
 
-        <p>田中貴金属や三菱マテリアルなどの地金商では、500g未満のインゴットを売却する際に<strong>バーチャージ（小口手数料）</strong>が発生します。金額は5gバーで約4,400円、100gバーで約16,500円程度です。</p>
+        <p>田中貴金属や三菱マテリアルなどの地金商では、500g未満のインゴットを売却する際に<strong>バーチャージ（小口手数料）</strong>が発生します。田中貴金属の売却時の手数料は1件あたりの合計重量で決まり、20g未満 2,200円、20g以上50g未満 4,400円、50g以上100g未満 8,800円、100g以上500g未満 16,500円、500g以上は不要です（税込・<a href="https://gold.tanaka.co.jp/inquire/buying/charge02.html" target="_blank" rel="noopener noreferrer">売買価格と別途手数料</a>・2026年12月29日確認）。</p>
+
+        <TanakaMemberNote />
 
         <p>一方、買取大吉やおたからやなどの<strong>買取専門店はバーチャージが不要</strong>です。特に小型のインゴット（5g〜100g）を売る場合は、手数料無料の買取専門店の方がトータルで有利になることがあります。</p>
 

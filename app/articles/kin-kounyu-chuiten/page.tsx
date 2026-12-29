@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import goldData from "@/data/gold-spot-prices.json";
+import { TANAKA_MEMBER_TEXT } from "@/data/tanaka-member";
 import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 import Image from "next/image";
@@ -39,6 +40,7 @@ const FAQS = [
   { q: "金の購入価格と売却価格はなぜ違うのですか？", a: "田中貴金属は、購入するときに適用される「小売価格」と、売却するときに適用される「買取価格」の2つを公表しています。同じ日でも小売価格のほうが高いため、買ってすぐに売ると差額の分だけ受取額が少なくなります。" },
   { q: "小さい地金は割高ですか？", a: "田中貴金属では、500g未満の地金の売買に地金代金とは別の手数料がかかります。購入時は5g・10g・20gで1本8,800円、50gで13,200円、100g・200g・300gで16,500円（税込）です。同社は、溶解・検査を行って地金に製造し直しており、小型の地金はその費用が割高になるためと説明しています。" },
   { q: "金を買うときに本人確認はありますか？", a: "犯罪収益移転防止法は、代金の支払が現金で200万円を超える宝石・貴金属等の売買契約を、事業者が取引時確認を行う取引としています（警察庁 JAFIC の概要）。購入・売却のどちらにも当たります。" },
+  { q: "田中貴金属の直営店で金を買うのに会員登録は必要ですか？", a: TANAKA_MEMBER_TEXT },
   { q: "「金を買うよう指示された」電話は詐欺ですか？", a: "山口県警察は、警察官や検事などをかたる電話で「資金調査」などの名目で金地金を購入させ、玄関先などに置かせてだまし取る事件が全国で発生しているとして注意を呼びかけています。電話などで金の購入を指示された場合は、警察にご相談ください。" },
 ];
 
@@ -48,7 +50,7 @@ function Schemas() {
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gold-biyori.com/articles/" },
     { "@type": "ListItem", position: 3, name: "金を購入するときの注意点", item: URL },
   ] };
-  const art = { "@context": "https://schema.org", "@type": "Article", headline: TITLE, description: DESC, datePublished: "2026-11-16", dateModified: "2026-11-16",
+  const art = { "@context": "https://schema.org", "@type": "Article", headline: TITLE, description: DESC, datePublished: "2026-11-16", dateModified: "2026-12-29",
     author: { "@type": "Organization", name: "金買取びより編集部" }, publisher: { "@type": "Organization", name: "金買取びより", url: "https://gold-biyori.com" } };
   const faq = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
   return (<>
@@ -82,7 +84,7 @@ export default function KinKounyuChuitenPage() {
       </div>
       <article className="prose">
         <h1 className="text-2xl md:text-3xl font-bold mb-2 !border-none !pb-0 !mt-0">金を購入するときの注意点 — 費用・手続き・勧誘の手口</h1>
-        <p className="text-warm-gray text-sm mb-8">公開: 2026年11月16日／価格: {pubLabel}の田中貴金属の公表値（毎朝自動更新）</p>
+        <p className="text-warm-gray text-sm mb-8">公開: 2026年11月16日／更新: 2026年12月29日／価格: {pubLabel}の田中貴金属の公表値（毎朝自動更新）</p>
 
         <p>金地金の購入では、<strong>購入価格と買取価格の差</strong>、<strong>500g未満の地金にかかる別途手数料</strong>、<strong>売却時の税金</strong>を事前に確認しておく必要があります。最新の田中貴金属の金の店頭小売価格は1g {yen(AU_RETAIL)}円、店頭買取価格は1g {yen(AU_BUY)}円で、その差は1gあたり{yen(AU_RETAIL - AU_BUY)}円（買取価格の{spreadPct.toFixed(1)}%）です（税込・{pubLabel}）。当サイトは購入をおすすめする立場ではなく、費用と手続きの事実を公式情報にもとづいて掲載しています。</p>
 
@@ -98,7 +100,7 @@ export default function KinKounyuChuitenPage() {
             </tbody>
           </table>
         </div>
-        <p className="text-sm text-warm-gray">計算方法（当サイト）: 購入額＝店頭小売価格×重さ＋購入時の別途手数料（地金1本ごと）。受取額＝店頭買取価格×重さ−売却時の別途手数料（1件あたりの合計重量で500g以上は不要、100g以上500g未満16,500円、50g以上100g未満8,800円、20g以上50g未満4,400円、20g未満2,200円）。必要な値上がり幅＝（購入額＋売却時の手数料）÷重さ÷今日の買取価格−1。税金・振込手数料は含めていません。手数料は田中貴金属「売買価格と別途手数料」（2026年11月16日確認）によります。</p>
+        <p className="text-sm text-warm-gray">計算方法（当サイト）: 購入額＝店頭小売価格×重さ＋購入時の別途手数料（地金1本ごと）。受取額＝店頭買取価格×重さ−売却時の別途手数料（1件あたりの合計重量で500g以上は不要、100g以上500g未満16,500円、50g以上100g未満8,800円、20g以上50g未満4,400円、20g未満2,200円）。必要な値上がり幅＝（購入額＋売却時の手数料）÷重さ÷今日の買取価格−1。税金・振込手数料は含めていません。手数料は田中貴金属「売買価格と別途手数料」（2026年12月29日確認）によります。</p>
         <p>5gの地金では、購入時と売却時の手数料の合計（{yen(8800 + 2200)}円）が重さに対して大きいため、必要な値上がり幅が大きくなります。500g以上は別途手数料がかからず、差は小売価格と買取価格の差だけです。各サイズの寸法と1本あたりの価格は<Link href="/articles/ingot-toha/">インゴットとは</Link>に掲載しています。</p>
 
         <h2>購入前に確認しておきたい点</h2>
@@ -110,6 +112,14 @@ export default function KinKounyuChuitenPage() {
         <p>田中貴金属は、売却時に製造ブランドや重量等を確認して買取価格を確定し、「当社の基準に満たない（製造ブランドが無い等）地金・コインは、お買取りをお断りさせていただく場合がございます」と案内しています。購入時の計算書・保証書などは、売却時の確認や税金の計算（取得費）に使うため保管しておくことをおすすめします。</p>
         <h3>4. 現金での受け渡しには上限・本人確認があります</h3>
         <p>犯罪収益移転防止法では、代金の支払が現金で200万円を超える宝石・貴金属等の売買契約で、事業者が取引時確認（本人確認など）を行います。また、田中貴金属の直営店では、2022年10月3日から資産用貴金属商品の現金決済の上限が100万円（税込）となり、100万円を超える売却代金は金融機関口座への振込です。</p>
+        <h3 id="tanaka-kaiin">田中貴金属の直営店は、2027年1月4日から会員登録とマイナンバーカードが必要です</h3>
+        <p>田中貴金属は、2027年1月4日から、直営店での地金・コインの購入と売却、貴金属製品の売却に<strong>「田中貴金属 総合口座」への会員登録を必須</strong>とします。すべての取引でマイナンバーカードのICチップの読み取りによる本人確認を行うため、<strong>来店時にはマイナンバーカードの原本</strong>が必要です。すでに総合口座に登録している場合、追加の手続きは不要と案内されています。</p>
+        <ul>
+          <li><strong>未成年者の名義で取引する場合</strong>: 事前に未成年者本人の会員登録が必要です。本人とすべての親権者のマイナンバーカード、親権者全員を確認できる書類（戸籍謄本など）を持参します。</li>
+          <li><strong>代理人が取引する場合</strong>: 事前に取引者本人の会員登録が必要です。委任状、委任状に押印した実印の印鑑登録証明書（発行日から3か月以内）、本人と代理人のマイナンバーカード、会員番号がわかるものを持参します。</li>
+          <li><strong>相続や成年後見人制度などによる取引</strong>: 店頭への問い合わせが案内されています。</li>
+        </ul>
+        <p className="text-sm text-warm-gray">対象の直営店は、銀座本店・横浜元町店・仙台店・名古屋店・心斎橋店・福岡西鉄グランドホテル店です（2026年12月29日確認）。</p>
         <h3>5. 元本は保証されません</h3>
         <p>田中貴金属は「純金・プラチナ・銀は元本保証の商品ではありません。相場の変動によりご購入された価格を下回ることもございます」と明記しています。過去の下落の記録は<Link href="/articles/kin-kakaku-boraku-kako/">金価格の暴落の記録</Link>にまとめています。</p>
         <h3>6. 売却時の利益には税金がかかります</h3>
@@ -136,12 +146,13 @@ export default function KinKounyuChuitenPage() {
         <h2>出典</h2>
         <ul className="text-sm">
           <li>田中貴金属工業「売買価格と別途手数料」<a href="https://gold.tanaka.co.jp/inquire/buying/charge02.html" target="_blank" rel="noopener noreferrer">gold.tanaka.co.jp</a>・「地金・コインのご購入」<a href="https://gold.tanaka.co.jp/inquire/buying/index.html" target="_blank" rel="noopener noreferrer">gold.tanaka.co.jp</a>・「地金・コインのご売却」<a href="https://gold.tanaka.co.jp/inquire/selling.html" target="_blank" rel="noopener noreferrer">gold.tanaka.co.jp</a>・「本日の貴金属価格」<a href="https://gold.tanaka.co.jp/commodity/souba/" target="_blank" rel="noopener noreferrer">gold.tanaka.co.jp</a></li>
+          <li>田中貴金属工業のお知らせ「会員制度導入について」（2026年10月6日）<a href="https://gold.tanaka.co.jp/topics/topics_detail.php?id=395" target="_blank" rel="noopener noreferrer">gold.tanaka.co.jp</a>・「会員登録を必須化」（10月19日）<a href="https://gold.tanaka.co.jp/topics/topics_detail.php?id=397" target="_blank" rel="noopener noreferrer">gold.tanaka.co.jp</a>・「本人確認方法および必要書類について」（12月17日）<a href="https://gold.tanaka.co.jp/topics/topics_detail.php?id=405" target="_blank" rel="noopener noreferrer">gold.tanaka.co.jp</a>（いずれも2026年12月29日確認）</li>
           <li>国税庁 タックスアンサー No.3161「金地金の譲渡による所得」<a href="https://www.nta.go.jp/taxes/shiraberu/taxanswer/joto/3161.htm" target="_blank" rel="noopener noreferrer">nta.go.jp</a></li>
           <li>警察庁 犯罪収益移転防止対策室（JAFIC）「犯罪収益移転防止法の概要」<a href="https://www.npa.go.jp/sosikihanzai/jafic/hourei/data/hougaiyou20240401.pdf" target="_blank" rel="noopener noreferrer">npa.go.jp</a></li>
           <li>東京都消費生活総合センター 消費者注意情報「必ず儲かると勧誘され、30年間分割払いする金地金購入契約を結んでしまった！」（2019年1月9日）<a href="https://www.shouhiseikatu.metro.tokyo.lg.jp/sodan/kinkyu/documents/kinnjigane190109.pdf" target="_blank" rel="noopener noreferrer">shouhiseikatu.metro.tokyo.lg.jp</a></li>
           <li>山口県警察本部 生活安全企画課 防犯情報「金地金を狙った詐欺に注意！」（2025年12月19日）<a href="https://www.pref.yamaguchi.lg.jp/uploaded/attachment/228213.pdf" target="_blank" rel="noopener noreferrer">pref.yamaguchi.lg.jp</a></li>
         </ul>
-        <p className="text-sm text-warm-gray">確認日: 2026年11月16日。価格・手数料は変更される場合があります。ご購入・ご売却の前に、各社の最新情報をご確認ください。</p>
+        <p className="text-sm text-warm-gray">確認日: 2026年11月16日（田中貴金属の手数料・売却の案内・会員登録は2026年12月29日）。価格・手数料は変更される場合があります。ご購入・ご売却の前に、各社の最新情報をご確認ください。</p>
 
         <RelatedArticles currentSlug="kin-kounyu-chuiten" relatedSlugs={["kin-ingot-kounyusaki", "ingot-toha", "kin-nobebo-kaitori", "kin-kaitori-zeikin", "junkin-tsumitate-hikaku", "kin-toushin-hiyou-hikaku"]} />
       </article>

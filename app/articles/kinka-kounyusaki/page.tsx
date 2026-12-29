@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import TanakaMemberNote from "@/components/TanakaMemberNote";
 import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 import Image from "next/image";
@@ -53,7 +54,7 @@ function Schemas() {
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gold-biyori.com/articles/" },
     { "@type": "ListItem", position: 3, name: "金貨はどこで買う", item: URL },
   ] };
-  const art = { "@context": "https://schema.org", "@type": "Article", headline: TITLE, description: DESC, datePublished: "2026-11-25", dateModified: "2026-11-25",
+  const art = { "@context": "https://schema.org", "@type": "Article", headline: TITLE, description: DESC, datePublished: "2026-11-25", dateModified: "2026-12-29",
     author: { "@type": "Organization", name: "金買取びより編集部" }, publisher: { "@type": "Organization", name: "金買取びより", url: "https://gold-biyori.com" } };
   const faq = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
   return (<>
@@ -87,7 +88,7 @@ export default function KinkaKounyusakiPage() {
       </div>
       <article className="prose">
         <h1 className="text-2xl md:text-3xl font-bold mb-2 !border-none !pb-0 !mt-0">金貨はどこで買う？ — 購入先と、公表価格から見た上乗せ率・戻り率</h1>
-        <p className="text-warm-gray text-sm mb-8">公開: 2026年11月25日／価格: 田中貴金属 2026年11月24日 17:00公表・徳力本店 同日 09:30発表／出典の確認日: 2026年11月25日</p>
+        <p className="text-warm-gray text-sm mb-8">公開: 2026年11月25日／更新: 2026年12月29日／価格: 田中貴金属 2026年11月24日 17:00公表・徳力本店 同日 09:30発表／出典の確認日: 2026年11月25日</p>
 
         <p>地金型の金貨（ウィーン金貨ハーモニー・メイプルリーフ金貨など）は、<strong>田中貴金属・徳力本店・石福金属興業などの地金商</strong>の店頭や通信販売で購入できます。日本の記念貨幣は<strong>造幣局</strong>が発行時に申込みを受け付けて販売します。2026年11月24日の公表価格で計算すると、金貨の小売価格は含まれる金の地金価格より<strong>1オンスで約{ONE.tPrem.toFixed(0)}%、1/10オンスで約{TENTH.tPrem.toFixed(0)}%高く</strong>、同じ日に買って売った場合に戻る金額は1オンスで小売価格の約{ONE.tBack.toFixed(0)}%でした（田中貴金属の価格・当サイトの計算）。</p>
 
@@ -96,7 +97,7 @@ export default function KinkaKounyusakiPage() {
           <table>
             <thead><tr><th>購入先</th><th>扱う金貨（公式の掲載）</th><th>買い方・備考</th></tr></thead>
             <tbody>
-              <tr><td><strong>田中貴金属</strong></td><td>ウィーン金貨ハーモニー・メイプルリーフ金貨（1・1/2・1/4・1/10オンス）</td><td>直営店のほか、インターネットでの地金・コイン購入の案内あり。価格は営業日の9:30と14:00に公表。メイプルリーフ金貨1オンスは在庫がなく販売を中止中（11月24日公表時点）</td></tr>
+              <tr><td><strong>田中貴金属</strong></td><td>ウィーン金貨ハーモニー・メイプルリーフ金貨（1・1/2・1/4・1/10オンス）</td><td>直営店のほか、インターネットでの地金・コイン購入の案内あり。直営店での購入は2027年1月4日から「田中貴金属 総合口座」への会員登録とマイナンバーカードの原本が必要（12月29日確認）。価格は営業日の9:30と14:00に公表。メイプルリーフ金貨1オンスは在庫がなく販売を中止中（11月24日公表時点）</td></tr>
               <tr><td><strong>徳力本店</strong></td><td>ウィーン金貨・メイプルリーフ金貨（1・1/2・1/4・1/10オンス）</td><td>店頭・WEB・電話での地金購入の案内あり。同社で買ったコインは「プレミアム有」の買取価格</td></tr>
               <tr><td><strong>石福金属興業</strong></td><td>メイプルリーフ金貨・ウィーン金貨ハーモニー（1・1/2・1/4・1/10オンス）</td><td>購入方法は同社サイトの「購入方法」で案内</td></tr>
               <tr><td><strong>造幣局</strong></td><td>日本の記念貨幣（発行のたびに販売）</td><td>はがき・オンラインショップで申込み。申込数が販売数を上回ると抽選</td></tr>
@@ -104,6 +105,7 @@ export default function KinkaKounyusakiPage() {
           </table>
         </div>
         <p className="text-sm text-warm-gray">出典: 田中貴金属「本日の地金価格」（コイン価格）、徳力本店「相場情報」、石福金属興業「地金型コイン」、造幣局「昭和100年記念貨幣の販売について」。三菱マテリアルも金貨を取り扱っていますが、2026年11月25日の確認時は同社サイトがシステムメンテナンス中で、商品ページを確認できませんでした。</p>
+        <TanakaMemberNote className="text-sm text-warm-gray" />
         <p>造幣局の記念貨幣の例として、2026年8〜9月に申込みを受け付けた「昭和100年記念貨幣」（千円・純銀31.1g・34,800円）は、販売数40,000個に対して164,774個の申込みがあり、抽選の倍率は4.58倍でした。金貨ではありませんが、記念貨幣は発行時の申込み・抽選で買う仕組みであることが分かります。</p>
 
         <h2>金の地金価格に対する上乗せ率（2026年11月24日）</h2>

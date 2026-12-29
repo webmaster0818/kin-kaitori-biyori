@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import TanakaMemberNote from "@/components/TanakaMemberNote";
 import Link from "next/link";
 import DealerComparisonTable from "@/components/DealerComparisonTable";
 import RelatedArticles from "@/components/RelatedArticles";
@@ -278,6 +279,7 @@ export default function K24KaitoriPage() {
           <p>田中貴金属は直接の小売・買取を行っているため、スプレッドが小さい（{priceDateJa}時点で約{tanakaSpread.toLocaleString()}円/g）のが特徴です。一方、一般の買取業者は田中貴金属の買取価格よりさらに数百円/g程度低いのが一般的です。</p>
 
           <p>ただし、<strong>田中貴金属では持ち込み買取のみ対応</strong>で、出張買取や一括査定には対応していません。利便性を考慮すると、一括査定で複数業者を比較し、最も田中貴金属の価格に近い業者を選ぶのが実践的です。</p>
+          <TanakaMemberNote />
 
           <h2>純金コイン vs 純金インゴット — どちらが高く売れるか</h2>
 

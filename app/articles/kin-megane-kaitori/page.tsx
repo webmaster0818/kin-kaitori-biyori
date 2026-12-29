@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import goldData from "@/data/gold-spot-prices.json";
+import { TANAKA_MEMBER_TEXT } from "@/data/tanaka-member";
 import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 import Image from "next/image";
@@ -54,7 +55,7 @@ function Schemas() {
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gold-biyori.com/articles/" },
     { "@type": "ListItem", position: 3, name: "18金のメガネフレームの買取", item: URL },
   ] };
-  const art = { "@context": "https://schema.org", "@type": "Article", headline: TITLE, description: DESC, datePublished: "2026-12-09", dateModified: "2026-12-09",
+  const art = { "@context": "https://schema.org", "@type": "Article", headline: TITLE, description: DESC, datePublished: "2026-12-09", dateModified: "2026-12-29",
     author: { "@type": "Organization", name: "金買取びより編集部" }, publisher: { "@type": "Organization", name: "金買取びより", url: "https://gold-biyori.com" } };
   const faq = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
   return (<>
@@ -88,7 +89,7 @@ export default function KinMeganeKaitoriPage() {
       </div>
       <article className="prose">
         <h1 className="text-2xl md:text-3xl font-bold mb-2 !border-none !pb-0 !mt-0">18金のメガネフレームの買取 — 刻印・GPとGFの違い・重さ別の金の値</h1>
-        <p className="text-warm-gray text-sm mb-8">公開: 2026年12月9日／買取条件・参考価格は2026年12月9日に各社公式で確認／金の値: {priceDateJa}の当サイト参考値（毎朝自動更新）</p>
+        <p className="text-warm-gray text-sm mb-8">公開: 2026年12月9日／更新: 2026年12月29日／買取条件・参考価格は2026年12月9日に各社公式で確認／金の値: {priceDateJa}の当サイト参考値（毎朝自動更新）</p>
 
         <p>「K18」「18K」「750」の刻印がある金縁メガネは、レンズがなくても、フレームが曲がっていても、<strong>金として重さと品位で値段が付く</strong>製品です。今日（{priceDateJa}）の当サイトのK18参考値は<strong>1g {yen(K18)}円</strong>で、金の部分が20gなら約{yen(K18 * 20)}円です。一方で、「K18GP」「GF」の刻印はめっき・金張りを示し、18金のフレームではありません。田中貴金属のRE:TANAKAは、メガネ枠を「品位が特定しづらいもの」に挙げ、<strong>付属品を除いた貴金属部分のみの状態</strong>で品位が特定できれば買取できる場合がある、としています。</p>
 
@@ -145,7 +146,7 @@ export default function KinMeganeKaitoriPage() {
         <ul>
           <li><strong>刻印</strong>: フレームの内側・鼻当て付近で「K18」「750」などを確認します。なんぼやの解説は、長く使ったフレームは刻印が薄れたり消えたりしている場合があるとして、気になる場合は査定に出すことを勧めています（<Link href="/articles/kin-jundo-mikata/">金の純度の見方</Link>）。</li>
           <li><strong>分解するかどうか</strong>: なんぼやは、金として査定する一般的な方法として分解査定を挙げ、一度分解すると店舗では組み立て直せないと注意しています。複数社で比べたい場合は、金以外のパーツを除いた額をおおよそで出す概算査定を案内しています。</li>
-          <li><strong>地金商の条件</strong>: 田中貴金属のRE:TANAKAは、メガネは付属品を除いた貴金属部分のみの状態で品種・品位が特定できれば買取できる場合がある、としています。デザイン・ブランドなど貴金属以外の価値は評価しないとしています。</li>
+          <li><strong>地金商の条件</strong>: 田中貴金属のRE:TANAKAは、メガネは付属品を除いた貴金属部分のみの状態で品種・品位が特定できれば買取できる場合がある、としています。デザイン・ブランドなど貴金属以外の価値は評価しないとしています。{TANAKA_MEMBER_TEXT}</li>
           <li><strong>ブランドのフレーム</strong>: カルティエ・ピアジェなどは、金の値に加えてブランド品として値段が付くことがあります。金の重さで値段を付ける店と、ブランド品として査定する店の両方で見積もりを取ると比べられます（<Link href="/articles/kowareta-kin-kaitori/">壊れた金の買取</Link>・<Link href="/articles/k18-kaitori/">K18の買取相場</Link>）。</li>
         </ul>
 

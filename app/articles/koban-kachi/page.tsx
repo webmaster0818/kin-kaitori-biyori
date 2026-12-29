@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import goldData from "@/data/gold-spot-prices.json";
+import { TANAKA_MEMBER_TEXT } from "@/data/tanaka-member";
 import Link from "next/link";
 import RelatedArticles from "@/components/RelatedArticles";
 import Image from "next/image";
@@ -48,7 +49,7 @@ function Schemas() {
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gold-biyori.com/articles/" },
     { "@type": "ListItem", position: 3, name: "小判の価値", item: URL },
   ] };
-  const art = { "@context": "https://schema.org", "@type": "Article", headline: TITLE, description: DESC, datePublished: "2026-11-16", dateModified: "2026-11-16",
+  const art = { "@context": "https://schema.org", "@type": "Article", headline: TITLE, description: DESC, datePublished: "2026-11-16", dateModified: "2026-12-29",
     author: { "@type": "Organization", name: "金買取びより編集部" }, publisher: { "@type": "Organization", name: "金買取びより", url: "https://gold-biyori.com" } };
   const faq = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
   return (<>
@@ -82,7 +83,7 @@ export default function KobanKachiPage() {
       </div>
       <article className="prose">
         <h1 className="text-2xl md:text-3xl font-bold mb-2 !border-none !pb-0 !mt-0">小判の価値 — 含まれる金の量と地金としての値</h1>
-        <p className="text-warm-gray text-sm mb-8">公開: 2026年11月16日／金価格: {pubLabel}の田中貴金属の公表値（毎朝自動更新）</p>
+        <p className="text-warm-gray text-sm mb-8">公開: 2026年11月16日／更新: 2026年12月29日／金価格: {pubLabel}の田中貴金属の公表値（毎朝自動更新）</p>
 
         <p>小判の価値は、<strong>含まれる金の量</strong>で大きく変わります。貨幣博物館（日本銀行金融研究所）によると、慶長小判は重さ17.9g・品位86%で約15gの金を含み、最新の田中貴金属の金の店頭買取価格（1g {yen(AU_BUY)}円・{pubLabel}）で計算すると、<strong>地金としての値は約{yen(keicho * AU_BUY)}円</strong>です。ただしこれは金の量だけで計算した値で、古銭としての評価額ではありません。</p>
 
@@ -132,7 +133,7 @@ export default function KobanKachiPage() {
 
         <h2>小判を売るときに確認しておきたいこと</h2>
         <ul>
-          <li><strong>地金として売る場合</strong>: 田中貴金属のRE:TANAKAは、貴金属工芸品として小判・大判（レプリカ）を買取対象に挙げています。ただし、デザイン・ブランド・歴史的価値など、貴金属以外の価値は評価しないと明記しています。</li>
+          <li><strong>地金として売る場合</strong>: 田中貴金属のRE:TANAKAは、貴金属工芸品として小判・大判（レプリカ）を買取対象に挙げています。ただし、デザイン・ブランド・歴史的価値など、貴金属以外の価値は評価しないと明記しています。{TANAKA_MEMBER_TEXT}</li>
           <li><strong>銀製の小判・大判</strong>: RE:TANAKAは2021年4月以降、銀製品の買取対象を、メダル・コイン、大判・小判、盃のうち銀の含有または品位の刻印があるもの（Ag800以上）としています。</li>
           <li><strong>古銭として売る場合</strong>: 本物かどうか、保存状態などで評価が変わります。当サイトでは古銭としての評価額を掲載しておりません。売却の前に、複数の業者で査定を受けることをおすすめします。</li>
         </ul>
