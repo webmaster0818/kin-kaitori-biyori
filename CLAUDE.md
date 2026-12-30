@@ -1251,3 +1251,8 @@ major都市8のde-thin: 浜松5/姫路5/藤沢5/東大阪5/枚方6/八王子5/�
 - 田中: 公式のお知らせ id=395・397・405 を 12/29 curl（robots は全許可）で再確認。直営店での売買・RE:TANAKA への持ち込みに触れている頁に追加＝kin-kounyu-chuiten（見出し・未成年/代理人の必要書類・FAQ）・ingot-toha・kinka-kounyusaki・k24・kin-nobebo・silver・k9・white-gold-toha・kin-megane・小判5頁・tempo-goryoban。**文面は `data/tanaka-member.ts` の1か所**（表示部品 `components/TanakaMemberNote.tsx`）。1/4 以降に公式を確認して「必要になります」を現在形に（kin-kounyu-chuiten の見出しと表の1文、kinka-kounyusaki の表、kin-ingot-kounyusaki は個別に書いてある）
 - kin-nobebo-kaitori の誤りを訂正: 売却時の手数料「5gバーで約4,400円」→ 公式は20g未満 2,200円（20〜50g未満 4,400／50〜100g未満 8,800／100〜500g未満 16,500／500g以上 不要）
 - 🚨なんぼや（nanboya.com）は robots.txt が ClaudeBot を拒否＝**今後 curl しない・朝の店舗照合からも外す**。日次スクリプトはもともと取得していない（田中のみ）。`local-stores.ts` のなんぼや25店に `checkedAt`（最後に公式で確認した日）を入れたので、頁の `updated` を進めてもなんぼやの日付は動かさない。記事本文・k14/k22 の表・喜平の列はすでに確認日つき
+
+### 2026-12-30 朝ルーチン: yokkaichi（四日市）掲載6店を公式で照合 → 一致・駐車場5店追加・確認日 11/19→12/30
+- 12/30 curl（UA 指定なし・robots 確認後・6本とも 200）: 買取大吉 四日市店・四日市新正店・MEGAドン・キホーテ四日市店・四日市生桑店／おたからや トナリエ四日市店・三滝通り店＝住所・時間・定休・電話・アクセス一致。生桑店の公式には駐車場の記載なし（不掲載）
+- 裏付けのない定型文を訂正：「大手買取チェーンや貴金属店が集まり」「JR四日市周辺にも買取店が点在」「諏訪方面でも」→ 6店の所在に。FAQ「買取大吉など…近鉄四日市駅周辺の店舗で即日現金化」→ 新正店・三滝通り店の公式文言に（本文・FAQPage とも）
+- 次の最古は matsusaka（10/18・403 据え置き）・kakogawa（11/20）。記事側は umeda（10/12・noindex）・kin-kaitori-sagi（10/9）
