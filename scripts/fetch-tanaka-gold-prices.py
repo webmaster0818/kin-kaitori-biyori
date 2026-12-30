@@ -23,7 +23,7 @@ URL = "https://gold.tanaka.co.jp/commodity/souba/"
 
 
 def fetch_html() -> str:
-    req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0 (KinKaitori-Bot)"})
+    req = urllib.request.Request(URL, headers={"User-Agent": "KinKaitori-Bot/1.0 (automated)"})
     with urllib.request.urlopen(req, timeout=15) as r:
         return r.read().decode("utf-8")
 
@@ -74,7 +74,7 @@ def fetch_retanaka_ag() -> dict:
     取れなければ {}（silver-kaitori は行を出さない）。日次処理は止めない。
     """
     try:
-        req = urllib.request.Request(RETANAKA_URL, headers={"User-Agent": "Mozilla/5.0 (KinKaitori-Bot)"})
+        req = urllib.request.Request(RETANAKA_URL, headers={"User-Agent": "KinKaitori-Bot/1.0 (automated)"})
         with urllib.request.urlopen(req, timeout=15) as r:
             html = r.read().decode("utf-8", errors="ignore")
         # 銀製品の表（<section id="ag_price">）の 品位 1000 (999) の行のセル。プラチナ表にも同じ品位表記があるので section で絞る
