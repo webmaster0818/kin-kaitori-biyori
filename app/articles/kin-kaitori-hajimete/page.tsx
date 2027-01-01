@@ -46,8 +46,8 @@ function FaqSchema() {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData) }} />;
 }
 
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 
 function ArticleSchema() {
   const d = { "@context": "https://schema.org", "@type": "Article", headline: `金買取に必要なものは？本人確認書類と当日の流れ・注意点【${priceDateJa}更新】`, datePublished: "2026-04-24", dateModified: goldData.date, author: { "@type": "Organization", name: "金買取びより" }, publisher: { "@type": "Organization", name: "金買取びより", url: "https://kin-kaitori-biyori.pages.dev" } };

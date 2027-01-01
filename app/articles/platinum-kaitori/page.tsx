@@ -24,8 +24,8 @@ const LP_PT = Math.round(_LPT.pt_buyback_per_g).toLocaleString();
 const LP_PT850 = Math.round(_LPT.pt_buyback_per_g * 0.85).toLocaleString();
 const LP_PT900 = Math.round(_LPT.pt_buyback_per_g * 0.9).toLocaleString();
 
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 
 export const metadata: Metadata = {
   title: "【2026年最新】プラチナ買取相場ガイド — Pt900/Pt950/Pt1000の価格と高く売る方法",

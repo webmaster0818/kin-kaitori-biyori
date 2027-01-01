@@ -14,8 +14,8 @@ const URL = "https://gold-biyori.com/articles/gosokui-kinen-kinka/";
 const DESC = "平成2年の天皇陛下御即位記念10万円金貨（純金30g・直径33mm・200万枚）の規格を造幣局・財務省の公式で確認し、含まれる金の値を田中貴金属の価格で毎朝計算しています。令和元年の御即位記念1万円金貨との違いもまとめました。";
 
 const AU_B = goldData.tanaka_official.au_buyback_per_g as number;
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const pubLabel = `2026年${_pm}月${_pd}日取得`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const pubLabel = `${_py}年${_pm}月${_pd}日取得`;
 const yen = (n: number) => Math.round(n).toLocaleString();
 
 const H_G = 30; // 平成2年 10万円金貨

@@ -16,8 +16,8 @@ const DESC = "英国王立造幣局（ロイヤルミント）が発行したピ
 
 const T = goldData.tanaka_official;
 const AU_B = T.au_buyback_per_g as number;
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const pubLabel = `2026年${_pm}月${_pd}日取得`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const pubLabel = `${_py}年${_pm}月${_pd}日取得`;
 const yen = (n: number) => Math.round(n).toLocaleString();
 
 const FINE50 = 15.5 * 22 / 24; // 22金＝金 22/24

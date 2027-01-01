@@ -26,10 +26,10 @@ const LP_PT900 = Math.round(_LPT.pt_buyback_per_g * 0.9).toLocaleString();
 
 const k24Souba = goldData.purity_buyback_estimate_per_g.k24;
 const k18Souba = goldData.purity_buyback_estimate_per_g.k18;
-const [, soubaMonth, soubaDay] = goldData.date.split("-").map(Number);
+const [soubaYear, soubaMonth, soubaDay] = goldData.date.split("-").map(Number);
 // ⚠️ 見出し・本文の「2026年◯月」が4月のまま固定され、titleだけ動的で食い違っていた。
 //    相場データの日付から組み立てて、毎朝の更新に自動追随させる。
-const soubaYm = `2026年${soubaMonth}月`;
+const soubaYm = `${soubaYear}年${soubaMonth}月`;
 
 export const metadata: Metadata = {
   title: `金買取相場 今日のK24は1g${k24Souba.toLocaleString()}円・K18は${k18Souba.toLocaleString()}円【${soubaMonth}月${soubaDay}日更新】`,

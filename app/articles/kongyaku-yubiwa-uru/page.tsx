@@ -54,8 +54,8 @@ function FaqSchema() {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"婚約破棄になった指輪、相手に返さなくてもいい？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"法的には婚約解消の責任側により異なる。一般的には返還しない・売却前に協議推奨。\"}}, {\"@type\": \"Question\", \"name\": \"離婚時、婚約指輪は財産分与の対象？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"原則として「特有財産」扱いで分与対象外。ただし元夫婦間の合意で異なる場合あり。\"}}, {\"@type\": \"Question\", \"name\": \"売却益に税金はかかる？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"30万円以下なら非課税。30万円超は譲渡所得で50万円控除あり、年間50万円以上で課税。\"}}, {\"@type\": \"Question\", \"name\": \"売る前にクリーニングすべき？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"簡単な拭き取り程度であれば問題ありません。深いクリーニングは専門業者に任せるか、業者の査定後に行うことをおすすめします。\"}}, {\"@type\": \"Question\", \"name\": \"売却後の心理的ケアは？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"売却金で新生活の準備（引っ越し・転職費用等）に充当する考え方が多い。形を変えてリフォームも選択肢。\"}}]}" }} />;
 }
 
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 
 export const metadata: Metadata = {
   title: "【2026年最新】婚約指輪を売る方法｜離婚・破談時の買取相場と注意点を完全解説",

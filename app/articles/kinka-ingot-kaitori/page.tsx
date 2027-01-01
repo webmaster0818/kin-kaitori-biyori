@@ -32,8 +32,8 @@ const IG_C1_AFTER = Math.max(0, IG_C1_GAIN - 500000);
 const IG_C2_GAIN = IG_500 - 5000000;
 const IG_C2_AFTER = Math.max(0, IG_C2_GAIN - 500000);
 
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 
 export const metadata: Metadata = {
   title: "金貨・インゴットの買取相場はいくら？今日のK24価格と種類別目安・税金",

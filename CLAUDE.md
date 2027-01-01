@@ -1273,5 +1273,5 @@ major都市8のde-thin: 浜松5/姫路5/藤沢5/東大阪5/枚方6/八王子5/�
 - kin-toha（「金 種類」「金 重さ」）: 純度8種・色4種の表と重さの節、title/h1 に種類・重さ。platinum-toha（「プラチナ 見分け方」「刻印 種類」）: 刻印8種の表と銀との重さの比、title/h1 に見分け方・刻印。kin-mitsudo（「金 比重」）: 比重の語と説明。出典＝JJA 表示規定 PDF・造幣局 2頁・徳力本店の物性表（1/1 に robots 確認後 curl・200）
 - kinseido-kaitori-guide（「18金 買取価格」）: RE:TANAKA の金製品リサイクル価格を `components/RetanakaGoldTable.tsx` で表示。**日次の `fetch-tanaka-gold-prices.py` が `retanaka_au_recycle_per_g` を保存**（取れない日は null＝表ごと出さない）。K10 は JIS・造幣局の現行 416 に
 - gin-kaitori: 出典のない年平均（2025年 約125円など）→ 田中の年次銀価格推移（2025年 209.40円・税抜小売）。「素材価値の10〜100倍」を削除、ブリタニアシルバー 950→958、FAQ を配列1つに
-- 🚨 **相場の日付の年が `2026年${_pm}月${_pd}日` と直書き**のファイルが約350本あり、1/1 から「2026年1月1日」と誤表示（deploy で311頁）。今回直したのは gin-kaitori・kamata・kamiooka・kinshicho の4頁と、kin-toha・platinum-toha・kin-mitsudo の予備の表記だけ。残りは100頁以上のため判断待ち。直し方＝`const [_py, _pm, _pd]` にして `${_py}年`
+- 🚨 **相場の日付の年が `2026年${_pm}月${_pd}日` と直書きで、1/1 から311頁が「2026年1月1日」と誤表示** → 親の承認を得て全ファイルを `const [_py, _pm, _pd] = goldData.date.split("-")` ＋ `${_py}年` に置換（12時台の2回目の公開・347ファイル。kin-kaitori-souba の「2026年◯月時点」も同じ直し方）。全390頁を機械で比べ、差は年の1文字だけ。新しい記事でも年を直書きしない。title の「【2026年最新】」などは変えていない
 - 田中貴金属の元素データ（tanaka-preciousmetals.com）は 1/1 に robots.txt が 503＝開いていない（確認日は 11月のまま）

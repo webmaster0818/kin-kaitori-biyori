@@ -14,10 +14,10 @@ const DESC = "王水（濃塩酸と濃硝酸を3:1で混ぜた液）が金を溶
 
 const AU_B = goldData.tanaka_official.au_buyback_per_g as number;
 const _pub = (goldData as Record<string, unknown>).tanaka_published_at as string | null | undefined;
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
 const pubLabel = (() => {
   const m = _pub ? /^(\d{4})-(\d{2})-(\d{2}) (\d{1,2}:\d{2})$/.exec(_pub) : null;
-  return m ? `${Number(m[1])}年${Number(m[2])}月${Number(m[3])}日 ${m[4]}公表` : `2026年${_pm}月${_pd}日取得`;
+  return m ? `${Number(m[1])}年${Number(m[2])}月${Number(m[3])}日 ${m[4]}公表` : `${_py}年${_pm}月${_pd}日取得`;
 })();
 const yen = (n: number) => Math.round(n).toLocaleString();
 

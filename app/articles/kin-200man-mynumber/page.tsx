@@ -54,8 +54,8 @@ function FaqSchema() {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"マイナンバーを提出したくない場合、売れない？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"200万円超の取引はできません。200万円以下に分割するか、提出に同意する必要があります。\"}}, {\"@type\": \"Question\", \"name\": \"マイナンバー提出後に税金がかかるの？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"提出自体は税金とは別。譲渡益が年間50万円超なら確定申告が必要。\"}}, {\"@type\": \"Question\", \"name\": \"家族複数の名義で売却すれば回避できる？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"実際の所有者が異なる場合は合法。所有者が同一人物なのに名義変えは脱税リスク。\"}}, {\"@type\": \"Question\", \"name\": \"マイナンバー通知カードでもいい？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"通知カードは令和2年5月25日に廃止されていますが、記載の氏名・住所などが住民票と一致している場合に限り、番号確認書類として使えます（国税庁）。一致しない場合は番号付きの住民票の写しかマイナンバーカードを使います。\"}}, {\"@type\": \"Question\", \"name\": \"複数回に分けて売る場合の業者の対応は？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"同じ業者で短期間に複数回 = 合算判断される可能性あり。事前に業者へ確認。\"}}]}" }} />;
 }
 
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 
 export const metadata: Metadata = {
   title: "【2026年最新】金の200万円超売却時のマイナンバー提出義務｜法律と業者対応を完全解説",

@@ -34,8 +34,8 @@ const irregular = STORES.filter((s) => /不定休/.test(s.closed ?? "")).length;
 const weekly = STORES.filter((s) => /[月火水木金土日]曜/.test(s.closed ?? "")).map((s) => `${s.name}（${s.closed}）`);
 const chains = Array.from(new Set(STORES.map((s) => s.chain).filter(Boolean)));
 
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 
 const FAQS: { q: string; a: string }[] = [
   { q: "戸塚駅で夜まで営業している金買取店はありますか？", a: "掲載した3店のうち、最も遅くまで営業しているのはなんぼや 東急プラザ戸塚店（10:00〜20:00・最終受付19:30）です。おたからや ラピス戸塚店は19:00まで、おたからや 戸塚店は18:00までです（2026年12月9日に各公式で確認）。" },

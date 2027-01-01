@@ -14,8 +14,8 @@ const URL = "https://gold-biyori.com/articles/gojissen-ginka/";
 const DESC = "明治4年から大正11年までの五十銭銀貨（竜・旭日・小型）の直径・重さ・品位を日本銀行 貨幣博物館の一覧で確認し、直径での見分け方と、1枚に含まれる銀の値（田中貴金属の銀価格で毎朝更新）、一円銀貨との銀の量の比較を掲載しています。";
 
 const AG_B = goldData.tanaka_official.ag_buyback_per_g as number;
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const pubLabel = `2026年${_pm}月${_pd}日取得`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const pubLabel = `${_py}年${_pm}月${_pd}日取得`;
 const yen = (n: number) => Math.round(n).toLocaleString();
 
 /* 日本銀行 貨幣博物館「明治以降の貨幣」の五十銭銀貨（表記どおり） */

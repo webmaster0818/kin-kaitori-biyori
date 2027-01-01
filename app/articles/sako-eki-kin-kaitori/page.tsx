@@ -18,8 +18,8 @@ import ServiceCaptureGrid from "@/components/ServiceCaptureGrid";
 */
 
 const CHECKED = "2026年11月14日";
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 const tanakaBuy = goldData.tanaka_official.au_buyback_per_g;
 const [, _tm, _td] = (goldData.tanaka_published_at ?? goldData.date).slice(0, 10).split("-").map(Number);
 const tanakaPubJa = `${_tm}月${_td}日`;

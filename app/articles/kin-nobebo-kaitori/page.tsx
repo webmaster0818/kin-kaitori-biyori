@@ -51,8 +51,8 @@ function ArticleSchema() {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(d) }} />;
 }
 
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 
 export const metadata: Metadata = { title: "金の延べ棒・インゴット買取ガイド — 相場・税金・2026年の買取規制まで解説", description: "金の延べ棒（インゴット・ゴールドバー）の最新買取相場、重量別の買取価格目安、売却時の税金、そして2026年の買取規制の最新動向（変わること・変わらないこと）を一次情報にもとづいて解説します。", alternates: { canonical: "https://gold-biyori.com/articles/kin-nobebo-kaitori/" } };
 

@@ -15,8 +15,8 @@ const DESC = "オーストリア造幣局が鋳造するダカット金貨（1�
 
 const T = goldData.tanaka_official;
 const AU_B = T.au_buyback_per_g as number;
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const pubLabel = `2026年${_pm}月${_pd}日取得`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const pubLabel = `${_py}年${_pm}月${_pd}日取得`;
 const yen = (n: number) => Math.round(n).toLocaleString();
 
 const SIZES = [

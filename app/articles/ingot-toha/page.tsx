@@ -16,8 +16,8 @@ const DESC = "インゴット（金地金）の意味、田中貴金属の9サ�
 const RETAIL = goldData.tanaka_official.au_retail_per_g as number;
 const BUY = goldData.tanaka_official.au_buyback_per_g as number;
 const _pub = (goldData as Record<string, unknown>).tanaka_published_at as string | null | undefined;
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 const pubLabel = (() => {
   const m = _pub ? /^(\d{4})-(\d{2})-(\d{2}) (\d{1,2}:\d{2})$/.exec(_pub) : null;
   return m ? `${Number(m[1])}年${Number(m[2])}月${Number(m[3])}日 ${m[4]}公表` : `${priceDateJa}取得`;

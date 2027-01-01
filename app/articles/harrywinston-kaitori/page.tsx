@@ -54,8 +54,8 @@ function FaqSchema() {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"ハリーウィンストンの結婚指輪、保証書なしでも買取可能ですか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"可能です。鑑定書なしの場合10〜20%減額されますが、本物と確認できれば買取されます。\"}}, {\"@type\": \"Question\", \"name\": \"ダイヤ部分と地金部分は別々に評価されますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"はい、合算評価。ダイヤモンドはGIA等の鑑定書に基づく評価、地金は金・プラチナの市場価値で査定。\"}}, {\"@type\": \"Question\", \"name\": \"ハリーウィンストンの買取相場の目安は？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"新品定価の30〜50%が一般的。状態・付属品により変動。\"}}, {\"@type\": \"Question\", \"name\": \"壊れたハリーウィンストン製品は買取できますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"可能。ダイヤモンドと地金の素材価値が残るため、修理可能・不可能に関わらず査定対象。\"}}, {\"@type\": \"Question\", \"name\": \"ハリーウィンストンと他ブランド（カルティエ・ティファニー）の買取差は？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"ハリーウィンストンが最高峰。同程度のスペックでも、ハリーウィンストンの方がブランドプレミアムが高い傾向。\"}}]}" }} />;
 }
 
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 
 export const metadata: Metadata = {
   title: "【2026年最新】ハリーウィンストン買取相場｜婚約指輪・ネックレス・時計のブランド別査定額",

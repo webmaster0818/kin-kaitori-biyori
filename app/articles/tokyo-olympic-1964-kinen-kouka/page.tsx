@@ -14,8 +14,8 @@ const DESC = "昭和39年（1964年）の東京オリンピック記念1,000円�
 
 const T = goldData.tanaka_official;
 const AG_B = T.ag_buyback_per_g as number;
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const pubLabel = `2026年${_pm}月${_pd}日取得`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const pubLabel = `${_py}年${_pm}月${_pd}日取得`;
 const yen = (n: number) => Math.round(n).toLocaleString();
 
 const ag1000 = 20 * 0.925;

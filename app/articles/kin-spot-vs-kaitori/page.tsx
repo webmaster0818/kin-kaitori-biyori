@@ -54,8 +54,8 @@ function FaqSchema() {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"スポット価格と買取価格はどれくらい差がある？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"業者により2〜20%程度。金専門業者で2〜5%、リサイクルショップで10〜20%。\"}}, {\"@type\": \"Question\", \"name\": \"スポット価格は毎日変動する？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"はい、市場の取引時間中はリアルタイム変動。田中貴金属の店頭価格は朝に発表され、その日のうちは固定される。\"}}, {\"@type\": \"Question\", \"name\": \"スポット価格より高く買い取ってくれる業者はある？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"特殊例（買取キャンペーン等）以外、原則ない。スポット価格 = 取引市場の上限値。\"}}, {\"@type\": \"Question\", \"name\": \"少量でも高く売る方法は？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"金専門業者を選ぶ・複数業者で比較。少量なら宅配買取（送料無料）も検討。\"}}, {\"@type\": \"Question\", \"name\": \"スポット価格の高い時期はいつ？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"歴史的には経済不安時・インフレ局面で金価格が上昇。直近は2024〜2026年で歴史的高値圏。\"}}]}" }} />;
 }
 
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 
 export const metadata: Metadata = {
   title: "【2026年最新】金スポット価格と買取価格の違い｜なぜ業者の買取は安いのか",

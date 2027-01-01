@@ -78,8 +78,8 @@ function FaqSchema() {
   );
 }
 
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 
 export const metadata: Metadata = {
   title: "【2026年最新】金の買取方法4つを比較 — 店頭・出張・宅配・一括査定のメリット・デメリット",

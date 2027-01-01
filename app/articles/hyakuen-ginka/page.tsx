@@ -15,8 +15,8 @@ const URL = "https://gold-biyori.com/articles/hyakuen-ginka/";
 const DESC = "鳳凰（昭和32年）・稲穂（昭和34年）・東京オリンピック記念（昭和39年）の100円銀貨の品位・重さ・直径を日本銀行 貨幣博物館と造幣局の資料で確認し、含まれる銀の量と、田中貴金属の銀価格で換算した値を毎朝更新で掲載しています。";
 
 const AG_B = goldData.tanaka_official.ag_buyback_per_g as number;
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const pubLabel = `2026年${_pm}月${_pd}日取得`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const pubLabel = `${_py}年${_pm}月${_pd}日取得`;
 const yen = (n: number) => Math.round(n).toLocaleString();
 
 const W = 4.8;

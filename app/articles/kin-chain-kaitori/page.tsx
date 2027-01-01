@@ -62,8 +62,8 @@ function FaqSchema() {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"切れた金チェーンは買取できる？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"可能です。重量で査定するため、切れた場所は関係ありません。\"}}, {\"@type\": \"Question\", \"name\": \"絡まったチェーンは解いてから売るべき？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"不要。無理に解くと切れる可能性が増えるため、絡まったまま業者へ。査定額は変わりません。\"}}, {\"@type\": \"Question\", \"name\": \"メンズ太チェーンの平均買取額は？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"重量による。K18喜平30gで約" + _gm(_GP.k18 * 30) + "万円が目安（" + GP_DATE + "時点）。詳細は重量と相場による。\"}}, {\"@type\": \"Question\", \"name\": \"プレート・トップなしのチェーンだけでも売れる？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"問題なく売れます。チェーン本体の重量で査定。\"}}, {\"@type\": \"Question\", \"name\": \"金メッキのチェーンは？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"純度が低く、ほとんどの業者で買取対象外または数十円程度。\"}}]}" }} />;
 }
 
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 
 export const metadata: Metadata = {
   title: "【2026年最新】金のチェーン買取相場｜切れた・絡まったチェーンでも高く売る方法",

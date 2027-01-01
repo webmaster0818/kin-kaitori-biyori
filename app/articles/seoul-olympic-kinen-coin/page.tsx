@@ -17,8 +17,8 @@ const DESC = "1988年ソウルオリンピックの記念コイン（5万ウォ�
 const T = goldData.tanaka_official;
 const AU_B = T.au_buyback_per_g as number;
 const AG_B = T.ag_buyback_per_g as number;
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const pubLabel = `2026年${_pm}月${_pd}日取得`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const pubLabel = `${_py}年${_pm}月${_pd}日取得`;
 const yen = (n: number) => Math.round(n).toLocaleString();
 
 /* 韓国銀行の規格。au/ag は品位（質量比）。value は金＋銀の値 */

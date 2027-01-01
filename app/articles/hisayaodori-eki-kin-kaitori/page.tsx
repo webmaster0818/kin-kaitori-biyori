@@ -23,8 +23,8 @@ import ServiceCaptureGrid from "@/components/ServiceCaptureGrid";
 */
 
 const CHECKED = "2026年11月15日"; // 初回確認 2026-08-24、10/14・10/21・11/5・11/15 に公式店舗ページで再確認（11/5 は既存4店とも住所・営業時間に変化なし・かんてい局を追加／11/15 は5店とも住所・営業時間・最寄り表記に変化なし）
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 const _purity = goldData.purity_buyback_estimate_per_g as Record<string, number>;
 const _tanakaAu = goldData.tanaka_official.au_buyback_per_g as number;
 const _publishedAt = (goldData as { tanaka_published_at?: string | null }).tanaka_published_at;

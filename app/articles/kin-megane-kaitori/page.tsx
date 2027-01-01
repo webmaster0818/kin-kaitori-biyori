@@ -20,8 +20,8 @@ const P = goldData.purity_buyback_estimate_per_g;
 const K18 = P.k18 as number;
 const K14 = P.k14 as number;
 const AU_B = goldData.tanaka_official.au_buyback_per_g as number;
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 const yen = (n: number) => Math.round(n).toLocaleString();
 
 /* なんぼや「金眼鏡(メガネ)買取」の買取参考価格（更新日 2026-12-08・税込・2026-12-09 取得） */

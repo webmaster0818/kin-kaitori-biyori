@@ -13,8 +13,8 @@ const URL = "https://gold-biyori.com/articles/gin-mekki-mikata/";
 const DESC = "銀メッキと銀製品（シルバー）の見分け方を、日本ジュエリー協会の表示規定の刻印で整理しました。銀めっきの記号「AGP」、銀の品位表示（SV925・Silver925など）、めっき層に含まれる銀の量と今日の値の計算、田中貴金属（RE:TANAKA）での買取の扱いを掲載しています。";
 
 const AG_B = goldData.tanaka_official.ag_buyback_per_g as number;
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 const yen = (n: number) => n.toLocaleString("ja-JP", { maximumFractionDigits: 2 });
 
 /* 銀の密度 10.50 g/cm³（田中貴金属 貴金属元素データ Ag・293K）。めっき層の銀の質量＝面積(cm²)×厚み(μm)×1e-4×10.50 */

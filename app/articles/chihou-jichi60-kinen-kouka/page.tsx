@@ -15,8 +15,8 @@ const DESC = "地方自治法施行60周年記念貨幣（47都道府県の千�
 
 const T = goldData.tanaka_official;
 const AG_B = T.ag_buyback_per_g as number;
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const pubLabel = `2026年${_pm}月${_pd}日取得`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const pubLabel = `${_py}年${_pm}月${_pd}日取得`;
 const yen = (n: number) => Math.round(n).toLocaleString();
 
 const AG_PURE = 31.1; // 純銀 31.1g（全47都道府県共通）

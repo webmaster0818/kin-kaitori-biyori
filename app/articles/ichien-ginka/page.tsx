@@ -14,8 +14,8 @@ const DESC = "明治の一円銀貨（貿易一円銀・貿易銀）の重さ・
 
 const T = goldData.tanaka_official;
 const AG_B = T.ag_buyback_per_g as number;
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const pubLabel = `2026年${_pm}月${_pd}日取得`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const pubLabel = `${_py}年${_pm}月${_pd}日取得`;
 const yen = (n: number) => Math.round(n).toLocaleString();
 
 /* 日本銀行 貨幣博物館「明治以降の貨幣」の表の値（重量は表記どおり） */

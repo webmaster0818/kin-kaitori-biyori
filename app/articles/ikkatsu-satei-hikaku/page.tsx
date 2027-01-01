@@ -54,8 +54,8 @@ function FaqSchema() {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"一括査定の利用に費用はかかる？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"完全無料。複数業者の見積もりも、最終的にキャンセルしても料金は発生しません。\"}}, {\"@type\": \"Question\", \"name\": \"一括査定の見積もりは正確？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Web査定のため概算。実物査定で金額が変わる可能性がある旨を理解しておくと安心。\"}}, {\"@type\": \"Question\", \"name\": \"どのサイトを使うのが一番おすすめ？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"貴金属カテゴリの掲載社数を公式に示しているヒカカク！（1,083社・2026年11月3日確認）が比べやすい選択肢です。他のサービスは掲載社数の公式表記を確認できませんでした。\"}}, {\"@type\": \"Question\", \"name\": \"見積もり後、必ず売らないといけない？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"全ての一括査定サイトでキャンセル無料。見積もりだけ取得し売らないことも可能。\"}}, {\"@type\": \"Question\", \"name\": \"複数のサイトに同時に依頼してもいい？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"可能。むしろ複数サイトで重複しない業者の見積もりを集める方が効果的。\"}}]}" }} />;
 }
 
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 
 export const metadata: Metadata = {
   title: "金買取の一括査定サイト比較【2026年10月】｜ヒカカク！とウリドキの公式表記・使い方と注意点",

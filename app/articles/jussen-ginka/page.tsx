@@ -14,8 +14,8 @@ const URL = "https://gold-biyori.com/articles/jussen-ginka/";
 const DESC = "明治4年・明治6年・明治30年・明治40年の十銭銀貨の直径・重さ・品位・通用期限を日本銀行 貨幣博物館の一覧で確認し、1枚に含まれる銀の量と、田中貴金属の銀価格で換算した値を毎朝更新で掲載しています。五銭・二十銭銀貨との比較もあります。";
 
 const AG_B = goldData.tanaka_official.ag_buyback_per_g as number;
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const pubLabel = `2026年${_pm}月${_pd}日取得`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const pubLabel = `${_py}年${_pm}月${_pd}日取得`;
 const yen = (n: number) => Math.round(n).toLocaleString();
 
 /* 日本銀行 貨幣博物館「明治以降の貨幣」の十銭銀貨（表記どおり） */

@@ -62,8 +62,8 @@ function FaqSchema() {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"片方しかないピアスでも買取できますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"可能です。業者は金として重量で査定するため、ペアでなくても価格は同じ。\"}}, {\"@type\": \"Question\", \"name\": \"古くて変色しているピアスでも売れる？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"売れます。表面の変色は買取価格に影響しません。\"}}, {\"@type\": \"Question\", \"name\": \"子供用の小さいピアスでも査定対象？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"対象です。1g未満でも金として査定可能。複数まとめると効率的。\"}}, {\"@type\": \"Question\", \"name\": \"メッキピアス（K18GP）は買取できる？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"金含有量が極めて少ないため、ほとんどの業者で買取不可または数十円程度。\"}}, {\"@type\": \"Question\", \"name\": \"壊れたピアス（針が曲がった等）は？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"問題なく買取可。素材としての価値で判断するため、形状は関係ありません。\"}}]}" }} />;
 }
 
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 
 export const metadata: Metadata = {
   title: "【2026年最新】金のピアス買取相場｜片方紛失・小さいピアスでも売れるコツ",

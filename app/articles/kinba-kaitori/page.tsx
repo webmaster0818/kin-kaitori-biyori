@@ -23,8 +23,8 @@ const LP_DATE = `${Number(goldData.date.split("-")[1])}月${Number(goldData.date
 const LP_K14 = Math.round(_LPP.k14).toLocaleString();
 const LP_K18 = Math.round(_LPP.k18).toLocaleString();
 
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 
 export const metadata: Metadata = {
   title: "金歯の買取相場は1本いくら？今日の金価格から見る目安と売り方",

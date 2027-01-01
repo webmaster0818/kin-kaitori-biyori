@@ -15,8 +15,8 @@ const URL = "https://gold-biyori.com/articles/saibansho100-kinen-kouka/";
 const DESC = "裁判所制度100周年記念の5千円銀貨（1990年・銀92.5%・15g・500万枚）の規格と図柄を造幣局と財務省の公式で確認し、含まれる銀の値を田中貴金属の価格で毎朝計算しています。同じ年の議会開設100周年・花の万博の5千円銀貨との比較もあります。";
 
 const AG_B = goldData.tanaka_official.ag_buyback_per_g as number;
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const pubLabel = `2026年${_pm}月${_pd}日取得`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const pubLabel = `${_py}年${_pm}月${_pd}日取得`;
 const yen = (n: number) => Math.round(n).toLocaleString();
 
 const AG_PURE = 15 * 0.925; // 13.875g

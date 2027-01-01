@@ -11,8 +11,8 @@ import { ExpertQA } from "@/components/ExpertQA";
 import Image from "next/image";
 import ServiceCapture from "@/components/ServiceCapture";
 
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 const _BP = goldData.purity_buyback_estimate_per_g as Record<string, number>;
 const K18_10G = Math.round(_BP.k18 * 10).toLocaleString();
 const K18_30G = Math.round(_BP.k18 * 30).toLocaleString();

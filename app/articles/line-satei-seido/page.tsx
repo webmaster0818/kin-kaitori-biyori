@@ -54,8 +54,8 @@ function FaqSchema() {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"LINE査定額は実際の買取額と同じ？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"概算のため±10〜20%の差が出ることが多い。実物査定で確定。\"}}, {\"@type\": \"Question\", \"name\": \"LINE査定の精度を上げる方法は？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"刻印が明確な写真、正確な重量申告、付属品の有無を伝えると精度が上がる。\"}}, {\"@type\": \"Question\", \"name\": \"LINE査定後、必ず売らないといけない？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"全ての業者でキャンセル無料。LINE査定だけ受けて売らないことも可能。\"}}, {\"@type\": \"Question\", \"name\": \"写真は何枚送るべき？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"本体全体・刻印部分・付属品 で3〜5枚が目安。多すぎても処理が遅くなる場合あり。\"}}, {\"@type\": \"Question\", \"name\": \"LINE査定で大量の金製品を一気に査定できる？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"可能だが、業者により上限あり。10点以上の場合は出張買取の方が効率的。\"}}]}" }} />;
 }
 
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 
 export const metadata: Metadata = {
   title: "【2026年最新】金買取のLINE査定・写真査定の精度｜実物査定との差と活用法",

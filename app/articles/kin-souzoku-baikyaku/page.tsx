@@ -52,8 +52,8 @@ function ArticleSchema() {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(d) }} />;
 }
 
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 
 export const metadata: Metadata = { title: "【2026年最新】相続した金・遺品の金を売却するガイド — 税金・手続き・注意点", description: "相続した金・遺品の金を売却する際の税金（譲渡所得・相続税）、取得費の計算方法、遺品整理で見つかった金の査定方法、トラブルを避けるポイントを解説します。", alternates: { canonical: "https://gold-biyori.com/articles/kin-souzoku-baikyaku/" } };
 

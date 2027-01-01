@@ -14,8 +14,8 @@ const _gy = (n: number) => Math.round(n).toLocaleString();
 const _gm = (n: number) => Math.round(n / 10000).toLocaleString();
 
 
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 
 export const metadata: Metadata = {
   title: "【2026年最新】ダイヤモンド・宝石買取ガイド — 4Cの評価基準と高く売るコツ",

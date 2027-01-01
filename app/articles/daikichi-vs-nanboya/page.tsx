@@ -41,8 +41,8 @@ function ArticleSchema() {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(d) }} />;
 }
 
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 
 export const metadata: Metadata = { title: "【2026年最新】買取大吉 vs なんぼやの比較 — 金買取はどちらがお得？", description: "買取大吉となんぼやを店舗数・買取方法・手数料・口コミ・対応品目で比較。金買取でどちらがお得かがわかる2026年最新の比較ガイド。", alternates: { canonical: "https://gold-biyori.com/articles/daikichi-vs-nanboya/" } };
 

@@ -62,8 +62,8 @@ function FaqSchema() {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: "{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"壊れたロレックスの金時計でも買取できますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"可能です。動かなくてもケース・ブレスの金部分の素材価値+ブランドプレミアムがあるため、無垢の場合数十万円以上の買取例も。\"}}, {\"@type\": \"Question\", \"name\": \"18金時計とステンレス時計の見分け方は？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"ケースの裏蓋やラグ部分の刻印を確認。「K18」「750」「18KT」があれば18金。重量も判別の目安（金は重く、ステンレスは軽い）。\"}}, {\"@type\": \"Question\", \"name\": \"ロレックスのコンビモデルの金重量はどう測る？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"業者で専用測定。一般的にデイトジャスト・コンビは金部分20〜35g程度。正確な値は専門業者で査定。\"}}, {\"@type\": \"Question\", \"name\": \"ブランド保証書なしでも金時計は売れますか？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"売れますが、ある場合と比べて10〜15%安くなる傾向。本物確認の証明がないため業者が慎重な査定をすることが理由。\"}}, {\"@type\": \"Question\", \"name\": \"金時計の買取相場はどこで確認できる？\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"ロレックス各モデルの買取価格はロデオドライブ・コメ兵・買取大吉等の業者公式サイトで確認可能。複数社の比較がおすすめ。\"}}]}" }} />;
 }
 
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 
 export const metadata: Metadata = {
   title: "【2026年最新】金時計（ロレックス含む）買取相場｜18金無垢・ツートーン・ブランド別に解説",

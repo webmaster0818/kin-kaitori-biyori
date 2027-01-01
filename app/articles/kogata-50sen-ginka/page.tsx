@@ -14,8 +14,8 @@ const URL = "https://gold-biyori.com/articles/kogata-50sen-ginka/";
 const DESC = "大正11年（1922年）発行の小型の五十銭銀貨（直径23.50mm・4.95g・銀72%）の規格を日本銀行 貨幣博物館の一覧で確認し、含まれる銀の量と、田中貴金属の銀価格で換算した値を毎朝更新で掲載しています。明治の大型の五十銭銀貨との比較もあります。";
 
 const AG_B = goldData.tanaka_official.ag_buyback_per_g as number;
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const pubLabel = `2026年${_pm}月${_pd}日取得`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const pubLabel = `${_py}年${_pm}月${_pd}日取得`;
 const yen = (n: number) => Math.round(n).toLocaleString();
 
 /* 日本銀行 貨幣博物館「明治以降の貨幣」の五十銭銀貨（重量・直径は表記どおり） */
