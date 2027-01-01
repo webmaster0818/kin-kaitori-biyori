@@ -7,16 +7,16 @@ import Image from "next/image";
 /* kwexp-20261116: 「金 密度」。出典: 田中貴金属（TANAKA）貴金属元素データ Au・Pt・Pd・Ag（密度 293K）、
    徳力本店「貴金属材料の物理特性（参考値）」、田中貴金属「金地金」（寸法）、USGS Mineral Commodity Summaries 2026: Gold。確認日 2026-11-16。
    体積・水の量・立方体の一辺などはすべて当サイトの計算 */
-const TITLE = "金の密度は19.32g/cm³ — 重さと体積の換算表・他の貴金属との比較";
+const TITLE = "金の比重・密度は19.32 — 重さと体積の換算表・他の貴金属との比較";
 const URL = "https://gold-biyori.com/articles/kin-mitsudo/";
-const DESC = "金の密度（19.32g/cm³）を田中貴金属の元素データで確認し、1g〜1kgの体積、プラチナ・パラジウム・銀との比較、水に沈めて確かめる方法の精度、2025年の世界の産金量の体積を計算しました。";
+const DESC = "金の比重（密度19.32g/cm³）を田中貴金属の元素データと徳力本店の物性表で確認し、1g〜1kgの体積、プラチナ・パラジウム・銀との比較、水に沈めて確かめる方法の精度、2025年の世界の産金量の体積を計算しました。";
 
 const AU_BUY = goldData.tanaka_official.au_buyback_per_g as number;
 const _pub = (goldData as Record<string, unknown>).tanaka_published_at as string | null | undefined;
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
 const pubLabel = (() => {
   const m = _pub ? /^(\d{4})-(\d{2})-(\d{2}) (\d{1,2}:\d{2})$/.exec(_pub) : null;
-  return m ? `${Number(m[1])}年${Number(m[2])}月${Number(m[3])}日 ${m[4]}公表` : `2026年${_pm}月${_pd}日取得`;
+  return m ? `${Number(m[1])}年${Number(m[2])}月${Number(m[3])}日 ${m[4]}公表` : `${_py}年${_pm}月${_pd}日取得`;
 })();
 const yen = (n: number) => Math.round(n).toLocaleString();
 
@@ -34,6 +34,7 @@ const worldM3 = (WORLD_T * 1e6) / D_AU / 1e6;
 const cube = (v: number) => Math.cbrt(v);
 
 const FAQS = [
+  { q: "金の比重と密度は違うものですか？", a: "比重は水を1としたときの重さの比で単位がなく、密度は1cm³あたりの重さ（g/cm³）です。水の密度は約1g/cm³のため、金の比重はおよそ19.3で、密度の19.32g/cm³とほぼ同じ数字になります。" },
   { q: "金の密度はいくつですか？", a: "田中貴金属の貴金属元素データでは、金の密度は19.32（293K＝約20℃）です。徳力本店の物性表も19.32g/cm³としています。1cm³の純金は約19.32gです。" },
   { q: "金とプラチナはどちらが重いですか？", a: "同じ体積ならプラチナのほうが重くなります。田中貴金属の元素データでは、プラチナの密度は21.45、金は19.32で、プラチナは金より約11%重い計算です（当サイトの計算）。" },
   { q: "K18など合金の密度はいくつですか？", a: "合金の密度は、金以外に混ぜる金属（割り金）の種類と割合で変わるため、品位だけでは1つの値に決まりません。当サイトでは、公的な資料で確認できた純金属の値のみを掲載しています。" },
@@ -46,7 +47,7 @@ function Schemas() {
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gold-biyori.com/articles/" },
     { "@type": "ListItem", position: 3, name: "金の密度", item: URL },
   ] };
-  const art = { "@context": "https://schema.org", "@type": "Article", headline: TITLE, description: DESC, datePublished: "2026-11-16", dateModified: "2026-11-16",
+  const art = { "@context": "https://schema.org", "@type": "Article", headline: TITLE, description: DESC, datePublished: "2026-11-16", dateModified: "2027-01-01",
     author: { "@type": "Organization", name: "金買取びより編集部" }, publisher: { "@type": "Organization", name: "金買取びより", url: "https://gold-biyori.com" } };
   const faq = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
   return (<>
@@ -79,10 +80,10 @@ export default function KinMitsudoPage() {
         <div className="article-hero-overlay rounded-xl" />
       </div>
       <article className="prose">
-        <h1 className="text-2xl md:text-3xl font-bold mb-2 !border-none !pb-0 !mt-0">金の密度 — 19.32g/cm³から求める体積と重さ</h1>
+        <h1 className="text-2xl md:text-3xl font-bold mb-2 !border-none !pb-0 !mt-0">金の比重・密度 — 19.32g/cm³から求める体積と重さ</h1>
         <p className="text-warm-gray text-sm mb-8">公開: 2026年11月16日／金価格: {pubLabel}の田中貴金属の公表値（毎朝自動更新）</p>
 
-        <p><strong>金の密度は19.32g/cm³</strong>です（田中貴金属の貴金属元素データ・293K）。1cm³の純金の重さは約19.32gで、水（約1g/cm³）の約19倍にあたります。1cm³の純金を最新の田中貴金属の店頭買取価格（1g {yen(AU_BUY)}円・{pubLabel}）で換算すると、約{yen(D_AU * AU_BUY)}円です（当サイトの計算）。</p>
+        <p><strong>金の密度は19.32g/cm³、比重（水を1としたときの重さの比）は約19.3</strong>です（田中貴金属の貴金属元素データ・293K）。1cm³の純金の重さは約19.32gで、水（約1g/cm³）の約19倍にあたります。1cm³の純金を最新の田中貴金属の店頭買取価格（1g {yen(AU_BUY)}円・{pubLabel}）で換算すると、約{yen(D_AU * AU_BUY)}円です（当サイトの計算）。</p>
 
         <h2>重さ別の体積と立方体にしたときの一辺</h2>
         <div className="table-wrapper">
@@ -108,7 +109,7 @@ export default function KinMitsudoPage() {
             </tbody>
           </table>
         </div>
-        <p className="text-sm text-warm-gray">密度は田中貴金属（TANAKA）「貴金属元素データ」の密度（293K）の値です。徳力本店の物性表（参考値）も、金19.32・プラチナ21.45・パラジウム12.02・銀10.5g/cm³としています。</p>
+        <p className="text-sm text-warm-gray">密度は田中貴金属（TANAKA）「貴金属元素データ」の密度（293K）の値です。徳力本店の物性表（参考値・2027年1月1日確認）も、金19.32・プラチナ21.45・パラジウム12.02・銀10.5g/cm³としています。同じ表で、銀925（スターリングシルバー）は10.4g/cm³です。</p>
         <p>同じ大きさなら、プラチナは金より約{((21.45 / D_AU - 1) * 100).toFixed(0)}%重く、銀は金の約{((10.5 / D_AU) * 100).toFixed(0)}%の重さです。プラチナの性質は<Link href="/articles/platinum-toha/">プラチナとは</Link>、パラジウムは<Link href="/articles/palladium-toha/">パラジウムとは</Link>でご説明しています。</p>
 
         <h2>水に沈めて密度を確かめる方法の精度</h2>
@@ -149,7 +150,7 @@ export default function KinMitsudoPage() {
           <li>田中貴金属工業「金地金」（寸法）<a href="https://gold.tanaka.co.jp/commodity/gold_bar.html" target="_blank" rel="noopener noreferrer">gold.tanaka.co.jp</a>・「本日の貴金属価格」<a href="https://gold.tanaka.co.jp/commodity/souba/" target="_blank" rel="noopener noreferrer">gold.tanaka.co.jp</a></li>
           <li>U.S. Geological Survey「Mineral Commodity Summaries 2026: Gold」<a href="https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-gold.pdf" target="_blank" rel="noopener noreferrer">pubs.usgs.gov</a></li>
         </ul>
-        <p className="text-sm text-warm-gray">確認日: 2026年11月16日。</p>
+        <p className="text-sm text-warm-gray">確認日: 2026年11月16日（徳力本店の物性表は2027年1月1日に再確認）。</p>
 
         <RelatedArticles currentSlug="kin-mitsudo" relatedSlugs={["kin-toha", "kin-nisemono-mikata", "kin-omosa-hakarikata", "ingot-toha", "platinum-toha", "kin-jundo-mikata", "kinpaku-toha", "kin-dekikata", "archimedes-kin"]} />
       </article>

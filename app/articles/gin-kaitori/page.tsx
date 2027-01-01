@@ -20,7 +20,43 @@ const _LPT = goldData.tanaka_official as Record<string, number>;
 const LP_AG = Math.round(_LPT.ag_buyback_per_g).toLocaleString();
 const LP_AG925 = Math.round(_LPT.ag_buyback_per_g * 0.925).toLocaleString();
 const LP_DATE = `${Number(goldData.date.split("-")[1])}月${Number(goldData.date.split("-")[2])}日`;
-const LP_K24 = Math.round(_LPP.k24).toLocaleString();
+
+/* RE:TANAKA 銀製品リサイクル価格（日次取得。取れない日は null で文ごと出さない） */
+const _rt = goldData as Record<string, unknown>;
+const RT_AG = typeof _rt.retanaka_ag_recycle_per_g === "number" ? _rt.retanaka_ag_recycle_per_g : null;
+
+/* 田中貴金属「年次銀価格推移」参考小売価格（税抜・円/g）。2027-01-01 確認。2026年分は同ページに未掲載 */
+const AG_YEARLY = [
+  { y: 2020, avg: 72.69, max: 102.1, min: 45.6 },
+  { y: 2021, avg: 92.01, max: 102.7, min: 80.6 },
+  { y: 2022, avg: 94.22, max: 108.2, min: 83.1 },
+  { y: 2023, avg: 108.32, max: 123.6, min: 90.6 },
+  { y: 2024, avg: 141.42, max: 172.6, min: 108.4 },
+  { y: 2025, avg: 209.4, max: 406.5, min: 137.4 },
+];
+
+const FAQS = [
+  {
+    q: "銀（シルバー）の買取相場は1gあたりいくらですか？",
+    a: `${LP_DATE}時点で、田中貴金属の銀の店頭買取価格は1gあたり約${LP_AG}円です。これは地金（インゴット）の価格で、SV925に含まれる銀の値に換算すると約${LP_AG925}円です。アクセサリーなど製品の買取価格は、ここから各社の条件や手数料を差し引いた額になります。`,
+  },
+  {
+    q: "シルバーアクセサリーは買取できますか？",
+    a: "対象とする製品は店によって異なります。田中貴金属の RE:TANAKA は、銀製品の買取をメダル・小判・大判・盃のうち刻印があるものに限っており、一般的なアクセサリーは対象外です。銀のアクセサリーを扱う買取店に、対象品目と最低重量をご確認ください。",
+  },
+  {
+    q: "銀食器やカトラリーは買取できますか？",
+    a: "銀食器を扱う買取店で査定を受けられます。重量があるため、アクセサリー1点より買取額は大きくなります。「SV925」「STERLING」などの銀の刻印があるか、銀めっき（AGP・EPNSなど）ではないかを先にご確認ください。",
+  },
+  {
+    q: "銀の変色（黒ずみ）は買取価格に影響しますか？",
+    a: "黒ずみは表面の硫化によるもので、銀の含有量は変わりません。素材としての査定は、含有量と重さをもとに行われます。",
+  },
+  {
+    q: "銀メッキの製品は買取できますか？",
+    a: "銀メッキ（AGP、EPNS、Silver Platedなど）の製品は銀の含有量が極めて少ないため、銀製品としての買取は難しくなります。「SV925」「925」「STERLING」など銀の品位を示す刻印をご確認ください。",
+  },
+];
 
 function BreadcrumbSchema() {
   const breadcrumbData = {
@@ -44,13 +80,7 @@ function FaqSchema() {
   const faqData = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: [
-      { "@type": "Question", name: "銀（シルバー）の買取相場は1gあたりいくらですか？", acceptedAnswer: { "@type": "Answer", text: `${LP_DATE}時点、銀の買取相場は1gあたり約${LP_AG}円です（SV1000/純銀の場合）。SV925（スターリングシルバー）の場合は1gあたり約${LP_AG925}円が目安です。金やプラチナに比べて単価は低いですが、重量のある製品ならまとまった金額になります。` } },
-      { "@type": "Question", name: "シルバーアクセサリーは買取できますか？", acceptedAnswer: { "@type": "Answer", text: "はい、SV925やSV950の刻印があるシルバーアクセサリーは買取可能です。ただし、銀は1gあたりの単価が低いため、軽いアクセサリー1点では数百円程度の買取額にとどまるのが一般的です。まとめて売る方が効率的です。" } },
-      { "@type": "Question", name: "銀食器やカトラリーは買取できますか？", acceptedAnswer: { "@type": "Answer", text: "はい、銀食器やカトラリーも買取可能です。特にクリストフルやティファニーなどのブランド銀食器は、銀の素材価値に加えてブランド価値が上乗せされ、高額買取が期待できます。" } },
-      { "@type": "Question", name: "銀の変色（黒ずみ）は買取価格に影響しますか？", acceptedAnswer: { "@type": "Answer", text: "素材買取の場合、変色は価格に影響しません。銀の黒ずみは表面の硫化反応であり、素材としての価値は変わりません。ただし、ブランド買取として評価される場合は、磨いてから持ち込んだ方が印象が良くなることがあります。" } },
-      { "@type": "Question", name: "銀と金を一緒に査定に出せますか？", acceptedAnswer: { "@type": "Answer", text: "はい、まとめて査定に出せます。金・銀・プラチナなど複数の貴金属をまとめて持ち込むと、総重量が増えるため業者が取引効率を考慮して1gあたりの単価を上げてくれることがあります。" } },
-    ],
+    mainEntity: FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
   };
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData) }} />;
 }
@@ -61,16 +91,16 @@ function ArticleSchema() {
     "@type": "Article",
     headline: "【2026年最新】銀（シルバー）買取相場ガイド — SV925・SV1000の1gあたり価格と高く売る方法",
     datePublished: "2026-04-24",
-    dateModified: "2026-04-24",
+    dateModified: "2027-01-01",
     author: { "@type": "Organization", name: "金買取びより" },
-    publisher: { "@type": "Organization", name: "金買取びより", url: "https://kin-kaitori-biyori.pages.dev" },
+    publisher: { "@type": "Organization", name: "金買取びより", url: "https://gold-biyori.com" },
     description: "銀（シルバー）の最新買取相場を1gあたりの価格で掲載。SV925・SV1000の純度別価格、銀食器・シルバーアクセサリーの買取事情、高く売るコツを解説します。",
   };
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleData) }} />;
 }
 
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 
 export const metadata: Metadata = {
   title: "【2026年最新】銀（シルバー）買取相場ガイド — SV925・SV1000の1gあたり価格と高く売る方法",
@@ -118,9 +148,10 @@ export default function GinKaitoriPage() {
         <h1 className="text-2xl md:text-3xl font-bold mb-2 !border-none !pb-0 !mt-0">【2026年最新】銀（シルバー）買取相場ガイド</h1>
         <p className="text-warm-gray text-sm mb-8">最終更新: {priceDateJa}（相場は毎朝自動更新）</p>
 
-        <p>銀（シルバー）は金やプラチナに次ぐ代表的な貴金属です。アクセサリー、食器、工芸品、工業用途など幅広く使われており、<strong>不要になった銀製品を売却したい</strong>という方も多いでしょう。</p>
-
-        <p>「銀の買取相場はいくら？」「SV925のアクセサリーは売れる？」「銀食器をまとめて売りたい」——この記事では、銀の買取に関する<strong>相場・製品別の価格目安・高く売るコツ</strong>をすべて解説します。</p>
+        <p><strong>銀の地金の買取価格は1gあたり約{LP_AG}円、SV925に含まれる銀の値は約{LP_AG925}円です</strong>（{LP_DATE}時点の田中貴金属の店頭買取価格と、その92.5%）。アクセサリーや食器など製品の買取価格は、この値から各社の条件や手数料を差し引いた額になります。</p>
+        {RT_AG !== null && (
+          <p>製品の買取価格の例として、田中貴金属の貴金属製品買取（RE:TANAKA）は、<strong>銀製品を品位1000〜800まで一律で1g {RT_AG}円</strong>（税込）と公表しています。対象はメダル・小判・大判・盃のうち刻印があるもの（買取総重量10g以上）に限られ、一般的なSV925のアクセサリーは含まれません。今日の価格の詳細は<Link href="/articles/silver-kaitori/" className="text-accent hover:underline">シルバーの買取相場</Link>をご覧ください（出典: <a href="https://gold.tanaka.co.jp/retanaka/price/" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">RE:TANAKA「リサイクル価格」</a>・毎朝取得）。</p>
+        )}
 
         <p>この記事では、以下の内容をご説明します。</p>
         <ul>
@@ -149,7 +180,8 @@ export default function GinKaitoriPage() {
             </thead>
             <tbody>
               <tr><td><strong>SV1000（純銀）</strong></td><td>99.9%以上</td><td>インゴット、一部の銀貨</td><td>非常に柔らかい。加工品にはほぼ使われない</td></tr>
-              <tr><td><strong>SV950</strong></td><td>95.0%</td><td>高級銀食器、工芸品</td><td>硬度がやや高い。ブリタニアシルバーとも呼ばれる</td></tr>
+              <tr><td><strong>SV958（ブリタニアシルバー）</strong></td><td>95.8%</td><td>銀食器など</td><td>日本ジュエリー協会の表示規定で Ag958・SV958 と表示する</td></tr>
+              <tr><td><strong>SV950</strong></td><td>95.0%</td><td>銀食器、工芸品</td><td>JIS の品位区分の1つ</td></tr>
               <tr><td><strong>SV925（スターリングシルバー）</strong></td><td>92.5%</td><td>アクセサリー、ジュエリー</td><td>最も一般的。「925」の刻印で表記</td></tr>
               <tr><td><strong>SV900（コインシルバー）</strong></td><td>90.0%</td><td>銀貨、アンティーク</td><td>旧来の銀貨に使われた純度</td></tr>
             </tbody>
@@ -167,7 +199,7 @@ export default function GinKaitoriPage() {
             <thead>
               <tr>
                 <th>純度</th>
-                <th>1gあたり買取価格（税込目安）</th>
+                <th>1gに含まれる銀の値（税込・地金の店頭買取価格×純度）</th>
               </tr>
             </thead>
             <tbody>
@@ -181,30 +213,28 @@ export default function GinKaitoriPage() {
 
         <p>銀の小売価格は{LP_DATE}時点で1gあたり約{Math.round(_LPT.ag_retail_per_g).toLocaleString()}円、買取参考価格は約{LP_AG}円です（田中貴金属の公表値・毎朝自動更新）。金やプラチナに比べて<strong>1gあたりの単価は低い</strong>ですが、重量のある銀食器やインゴットであればまとまった金額になります。</p>
 
-        <h3>銀価格の推移</h3>
+        <h3>銀価格の推移（田中貴金属の年間平均）</h3>
 
         <div className="table-wrapper">
           <table>
             <thead>
               <tr>
                 <th>年</th>
-                <th>銀 1gあたり買取価格（年間平均目安）</th>
+                <th>年間平均（1g・税抜の小売価格）</th>
                 <th>前年比</th>
+                <th>最高〜最低</th>
               </tr>
             </thead>
             <tbody>
-              <tr><td>2020年</td><td>約60円</td><td>—</td></tr>
-              <tr><td>2021年</td><td>約80円</td><td>+33%</td></tr>
-              <tr><td>2022年</td><td>約75円</td><td>-6%</td></tr>
-              <tr><td>2023年</td><td>約85円</td><td>+13%</td></tr>
-              <tr><td>2024年</td><td>約105円</td><td>+24%</td></tr>
-              <tr><td>2025年</td><td>約125円</td><td>+19%</td></tr>
-              <tr><td>2026年（1〜4月）</td><td>約135円</td><td>+8%</td></tr>
+              {AG_YEARLY.map((r, i) => (
+                <tr key={r.y}><td>{r.y}年</td><td>{r.avg.toFixed(2)}円</td><td>{i === 0 ? "—" : `+${((r.avg / AG_YEARLY[i - 1].avg - 1) * 100).toFixed(0)}%`}</td><td>{r.max.toFixed(1)}円〜{r.min.toFixed(1)}円</td></tr>
+              ))}
             </tbody>
           </table>
         </div>
 
-        <p>銀の買取価格は2020年の約60円から2026年の約135円へと、<strong>6年間で約2.3倍</strong>に上昇しています。金ほどではありませんが、銀も高値圏で推移しています。</p>
+        <p>田中貴金属の年間平均は、2020年の72.69円から2025年の209.40円へと、<strong>5年間で約{(209.4 / 72.69).toFixed(1)}倍</strong>になりました。2025年は最低137.4円から最高406.5円まで大きく動いています。前年比と倍率は当サイトの計算です。</p>
+        <p className="text-sm text-warm-gray">出典: 田中貴金属工業<a href="https://gold.tanaka.co.jp/commodity/souba/y-silver.php" target="_blank" rel="noopener noreferrer">「年次銀価格推移」</a>（参考小売価格・税抜。2027年1月1日確認。2026年の年間値は同ページに未掲載）。買取価格ではなく小売価格の推移です。</p>
 
         <h2>銀製品別の買取価格目安</h2>
 
@@ -230,7 +260,7 @@ export default function GinKaitoriPage() {
         </div>
 
         <blockquote>
-          <p><strong>重要：</strong>クロムハーツ、ティファニー、ゴローズなどのブランドシルバーアクセサリーは、素材価値の<strong>10倍〜100倍以上</strong>の買取額がつくことがあります。ブランド買取専門店にも見積もりを取ることをおすすめします。</p>
+          <p><strong>重要：</strong>ブランドのシルバーアクセサリーは、素材の価格とは別に、ブランド品として査定される場合があります。ブランド買取専門店にも見積もりを取ることをおすすめします。</p>
         </blockquote>
 
         <h3>銀食器・カトラリー</h3>
@@ -287,7 +317,7 @@ export default function GinKaitoriPage() {
           </li>
           <li>
             <strong>ブランド品はブランド買取店にも見積もりを取る</strong>
-            <p>クロムハーツ、ティファニー、ゴローズなどのシルバーアクセサリーは、素材買取の数十倍〜100倍以上の価格がつく場合があります。必ずブランド買取専門店にも見積もりを取ることをおすすめします。</p>
+            <p>素材としての査定では、ブランドやデザインは価格に反映されません。ブランド品は、ブランド買取専門店にも見積もりを取ることをおすすめします。</p>
           </li>
           <li>
             <strong>銀食器はブランドと状態を確認する</strong>
@@ -299,7 +329,7 @@ export default function GinKaitoriPage() {
           </li>
           <li>
             <strong>複数業者で比較する</strong>
-            <p>銀は業者によって買取レートに差があります。特に大量の銀製品を売る場合は、数社に見積もりを取ることで数千円〜数万円の差が出ることがあります。</p>
+            <p>銀は業者によって買取レートに差があります。特に大量の銀製品を売る場合は、1gあたりの単価・最低重量・手数料を数社で比べることをおすすめします。</p>
           </li>
         </ol>
 
@@ -345,28 +375,7 @@ export default function GinKaitoriPage() {
         <h2>銀買取に関するFAQ</h2>
 
         <div className="space-y-3 not-prose">
-          {[
-            {
-              q: "銀（シルバー）の買取相場は1gあたりいくらですか？",
-              a: `${LP_DATE}時点、純銀（SV1000）で1gあたり約${LP_AG}円、SV925で約${LP_AG925}円が目安です。金（K24で約${LP_K24}円/g）と比べると単価は低いですが、重量のある銀食器やインゴットならまとまった金額になります。`,
-            },
-            {
-              q: "シルバーアクセサリーは買取できますか？",
-              a: "SV925やSV950の刻印があるシルバーアクセサリーは買取可能です。クロムハーツやティファニーなどのブランド品は素材価値の数十倍以上の買取額が期待できます。",
-            },
-            {
-              q: "銀食器やカトラリーは買取できますか？",
-              a: "はい、銀食器やカトラリーも買取可能です。重量があるためまとまった金額になります。クリストフルなどのブランド食器はブランド価値も加算されます。",
-            },
-            {
-              q: "銀の変色（黒ずみ）は買取価格に影響しますか？",
-              a: "素材買取の場合、変色は価格に影響しません。黒ずみは表面の硫化反応で、素材の価値は変わりません。",
-            },
-            {
-              q: "銀メッキの製品は買取できますか？",
-              a: "銀メッキ（EPNS、Silver Platedなど）の製品は銀の含有量が極めて少ないため、ほとんどの業者で買取不可です。「925」「STERLING」の刻印がある製品のみが対象です。",
-            },
-          ].map((faq) => (
+          {FAQS.map((faq) => (
             <details key={faq.q} className="bg-white border border-warm-border rounded-xl overflow-hidden">
               <summary className="flex items-center justify-between p-5 font-medium text-sm">
                 <span>{faq.q}</span>
@@ -390,7 +399,7 @@ export default function GinKaitoriPage() {
 
         <p>銀（シルバー）は金やプラチナと比べて1gあたりの単価は低いですが、銀食器やカトラリー、大型のシルバーアクセサリーなど<strong>重量のある製品であればまとまった買取額</strong>になります。</p>
 
-        <p>特にブランドシルバー（クロムハーツ、ティファニー、ゴローズなど）は素材価値の数十倍以上の価格がつくため、<strong>必ずブランド買取専門店にも見積もりを取る</strong>ことが重要です。</p>
+        <p>ブランドのシルバー製品は、<strong>ブランド買取専門店にも見積もりを取る</strong>ことをおすすめします。</p>
 
         <ol>
           <li><strong>まとめて売る（金・プラチナと一緒に査定に出す）</strong></li>

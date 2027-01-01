@@ -34,8 +34,8 @@ const irregular = STORES.filter((s) => /不定休/.test(s.closed ?? "")).length;
 const weekly = STORES.filter((s) => /[月火水木金土日]曜/.test(s.closed ?? "")).map((s) => `${s.name}（${s.closed}）`);
 const chains = Array.from(new Set(STORES.map((s) => s.chain).filter(Boolean)));
 
-const [, _pm, _pd] = goldData.date.split("-").map(Number);
-const priceDateJa = `2026年${_pm}月${_pd}日`;
+const [_py, _pm, _pd] = goldData.date.split("-").map(Number);
+const priceDateJa = `${_py}年${_pm}月${_pd}日`;
 
 const FAQS: { q: string; a: string }[] = [
   {

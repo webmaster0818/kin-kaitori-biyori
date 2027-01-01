@@ -8,6 +8,7 @@ import { ExpertQA } from "@/components/ExpertQA";
 import Image from "next/image";
 import { GoldSpotPriceCard } from "@/components/GoldSpotPriceCard";
 import { WeightPriceTable } from "@/components/WeightPriceTable";
+import { RetanakaGoldTable } from "@/components/RetanakaGoldTable";
 import { TodayPriceAnswer, formatDateJa } from "@/components/TodayPriceAnswer";
 import goldData from "@/data/gold-spot-prices.json";
 import ServiceCaptureGrid from "@/components/ServiceCaptureGrid";
@@ -55,10 +56,10 @@ function FaqSchema() {
     "@type": "FAQPage",
     mainEntity: [
       { "@type": "Question", name: todayFaq.q, acceptedAnswer: { "@type": "Answer", text: todayFaq.a } },
-      { "@type": "Question", name: "K18とK10の買取価格はどのくらい違いますか？", acceptedAnswer: { "@type": "Answer", text: "K18は金の純度75%、K10は41.7%です。買取価格は純金含有量に比例するため、同じ重量ならK10はK18の約55%の価格になります。最新の1gあたり目安は本ページの「本日の買取相場」カードと重量別早見表（毎日自動更新）でご確認ください。" } },
+      { "@type": "Question", name: "K18とK10の買取価格はどのくらい違いますか？", acceptedAnswer: { "@type": "Answer", text: "K18は金の純度75%、K10は41.6%以上です。買取価格は純金含有量に比例するため、同じ重量ならK10はK18の約55%の価格になります。最新の1gあたり目安は本ページの「本日の買取相場」カードと重量別早見表（毎日自動更新）でご確認ください。" } },
       { "@type": "Question", name: "K18WGやK18PGはK18（イエロー）より安くなりますか？", acceptedAnswer: { "@type": "Answer", text: "なりません。K18WG（ホワイトゴールド）もK18PG（ピンクゴールド）も純金含有量は同じ75%で、業者の査定基準は「純金含有量×重量」のため、買取価格はK18と同じです。" } },
       { "@type": "Question", name: "ホワイトゴールドの黄ばみやピンクゴールドの変色は減額されますか？", acceptedAnswer: { "@type": "Answer", text: "減額されません。K18WGの黄ばみは表面のロジウムメッキの劣化、K18PGのくすみは銅の酸化が主因で、いずれも内部の金含有量には影響しないため、買取価格は変わりません。" } },
-      { "@type": "Question", name: "「750」「417」という刻印は何ですか？", acceptedAnswer: { "@type": "Answer", text: "千分率表記です。「750」は金750/1000（75%）＝K18相当、「417」（または416）は金417/1000（41.7%）＝K10相当を意味します。海外製品に多い表記です。" } },
+      { "@type": "Question", name: "「750」「416」「417」という刻印は何ですか？", acceptedAnswer: { "@type": "Answer", text: "千分率表記です。「750」は金750/1000（75%）＝K18相当、「416」は金416/1000（41.6%）以上＝K10相当を意味します。「417」はK10の以前の表示です。海外製品に多い表記です。" } },
       { "@type": "Question", name: "K18GPやK10GPの製品も買取できますか？", acceptedAnswer: { "@type": "Answer", text: "GP（Gold Plated＝金メッキ）やGF（Gold Filled＝金張り）は金の含有量が非常に少ないため、ほとんどの業者で買取不可または数十円程度です。刻印にGP・GFが付いていないか必ずご確認ください。" } },
     ],
   };
@@ -112,6 +113,8 @@ export default function KinseidoKaitoriGuidePage() {
 
           <TodayPriceAnswer purity="k18" />
 
+          <RetanakaGoldTable />
+
           <p>金製品の買取価格は<strong>「品位（純度）×重量×当日の金相場」</strong>で決まります。この記事では、日本で最も流通量が多い<strong>K18（18金）</strong>、手頃な価格で人気の<strong>K10（10金）</strong>、そしてカラーバリエーションである<strong>K18WG（ホワイトゴールド）・K18PG（ピンクゴールド）</strong>の買取知識を1ページにまとめました。</p>
 
           <p>この記事では、以下の内容をご説明します。</p>
@@ -150,7 +153,7 @@ export default function KinseidoKaitoriGuidePage() {
                 <tr><td><strong>K18WG</strong></td><td>75%</td><td>750</td><td>約75%（K18と同じ）</td><td>銀白色のジュエリー</td></tr>
                 <tr><td><strong>K18PG</strong></td><td>75%</td><td>750</td><td>約75%（K18と同じ）</td><td>ピンク色のジュエリー</td></tr>
                 <tr><td><strong>K14</strong></td><td>58.5%</td><td>585</td><td>約59%</td><td>海外ブランド・ハワイアン</td></tr>
-                <tr><td><strong>K10</strong></td><td>41.7%</td><td>417 / 416</td><td>約42%</td><td>国内カジュアルブランド</td></tr>
+                <tr><td><strong>K10</strong></td><td>41.6%以上</td><td>416（以前は417）</td><td>約42%</td><td>国内カジュアルブランド</td></tr>
               </tbody>
             </table>
           </div>
@@ -167,13 +170,13 @@ export default function KinseidoKaitoriGuidePage() {
           <ul>
             <li><strong>切れたネックレス・壊れた留め具：</strong>問題なく買取可能。金の買取は素材価値がベースのため、状態は価格に影響しません</li>
             <li><strong>宝石付きの指輪：</strong>金の素材価値＋宝石の価値で査定。宝石の評価は業者差が大きいため、宝石鑑定に強い業者にも見積もりを</li>
-            <li><strong>ブランドジュエリー：</strong>ティファニー・カルティエ・ブルガリなどは素材価格の1.5〜3倍以上になることも。ブランド買取店にも見積もりを取ることをおすすめします</li>
+            <li><strong>ブランドジュエリー：</strong>ブランド品として査定する店では、素材の価格とは別に評価される場合があります。ブランド買取店にも見積もりを取ることをおすすめします</li>
             <li><strong>ピアス片方のみ：</strong>重量ベースなので片方だけでも買取可能</li>
           </ul>
 
           <h2>K10（10金）— 手頃な価格で人気の品位</h2>
 
-          <p>K10は<strong>金の純度が41.7%（417/1000）</strong>の合金です。4℃、スタージュエリー、ヴァンドーム青山など、日本のジュエリーブランドで広く採用されています。</p>
+          <p>K10は<strong>金の純度が41.6%以上（品位416）</strong>の合金です。造幣局は、平成24年4月以降に受け付けた製品から、品位の表示を「417」から「416」に改めています。</p>
 
           <ul>
             <li><strong>価格が手頃：</strong>K18の約半分の価格で金のジュエリーが購入できる</li>
@@ -197,7 +200,7 @@ export default function KinseidoKaitoriGuidePage() {
 
           <h2>K18PG（ピンクゴールド）— こちらもK18と同価格</h2>
 
-          <p>K18PGは「18金ピンクゴールド」の略で、<strong>純金75%＋銅20〜25%＋銀・パラジウム等</strong>の合金です。銅の割合が多いほどピンクが濃くなり、濃いものは「ローズゴールド」と呼ばれることもありますが、刻印が「K18PG」「750」であれば買取上の扱いは同じです。</p>
+          <p>K18PGは「18金ピンクゴールド」の略で、<strong>純金75%に、銅の比率が高い割り金</strong>を混ぜた合金です（日本ジュエリー協会の表示規定）。銅の割合が多いほどピンクが濃くなり、濃いものは「ローズゴールド」と呼ばれることもありますが、刻印が「K18PG」「750」であれば買取上の扱いは同じです。</p>
 
           <p>買取価格はK18・K18WGと同じ。<strong>銅の酸化による色あせ・くすみがあっても減額されません</strong>。サイズ直しの穴や凹みがあるリングも、重量で査定されるため問題なく買取できます。</p>
 
@@ -216,13 +219,13 @@ export default function KinseidoKaitoriGuidePage() {
               </thead>
               <tbody>
                 <tr><td><strong>K18 / 750</strong></td><td>18金（純度75%）</td><td>K18は日本式、750は国際式</td></tr>
-                <tr><td><strong>18K / 18KT</strong></td><td>18金（海外式表記）</td><td>正規品にも使われるが、品質管理が不十分な製品もあるため注意が必要</td></tr>
-                <tr><td><strong>K10 / 417 / 416</strong></td><td>10金（純度41.7%）</td><td>417・416は千分率表記</td></tr>
+                <tr><td><strong>18K / 18KT</strong></td><td>18金（海外式表記）</td><td>日本ジュエリー協会の表示規定では、Kは数値の前に置くのが原則</td></tr>
+                <tr><td><strong>K10 / 416 / 417</strong></td><td>10金（純度41.6%以上）</td><td>現在のJISと造幣局の表示は416。417は以前の表示</td></tr>
                 <tr><td><strong>K18WG / K10WG</strong></td><td>ホワイトゴールド</td><td>買取価格は同品位のイエローと同じ</td></tr>
                 <tr><td><strong>K18PG / K10PG</strong></td><td>ピンクゴールド</td><td>同上</td></tr>
                 <tr><td><strong>K18YG / K10YG</strong></td><td>イエローゴールド</td><td>通常の金色</td></tr>
                 <tr><td><strong>GP</strong></td><td>Gold Plated（金メッキ）</td><td>金の価値はほぼない。買取不可が多い</td></tr>
-                <tr><td><strong>GF</strong></td><td>Gold Filled（金張り）</td><td>GPより金は多いが買取価格は非常に低い</td></tr>
+                <tr><td><strong>GF</strong></td><td>Gold Filled（金張り）</td><td>別の金属に金合金の薄板を張った素材（金合金の質量比が20分の1以上）</td></tr>
               </tbody>
             </table>
           </div>
@@ -290,7 +293,7 @@ export default function KinseidoKaitoriGuidePage() {
               todayFaq,
               {
                 q: "K18とK10の買取価格はどのくらい違いますか？",
-                a: "K18は金の純度75%、K10は41.7%です。買取価格は純金含有量に比例するため、同じ重量ならK10はK18の約55%の価格になります。最新の1gあたり目安は本ページの「本日の買取相場」カードと重量別早見表（毎日自動更新）でご確認ください。",
+                a: "K18は金の純度75%、K10は41.6%以上です。買取価格は純金含有量に比例するため、同じ重量ならK10はK18の約55%の価格になります。最新の1gあたり目安は本ページの「本日の買取相場」カードと重量別早見表（毎日自動更新）でご確認ください。",
               },
               {
                 q: "K18WGやK18PGはK18（イエロー）より安くなりますか？",
@@ -301,8 +304,8 @@ export default function KinseidoKaitoriGuidePage() {
                 a: "減額されません。K18WGの黄ばみは表面のロジウムメッキの劣化、K18PGのくすみは銅の酸化が主因で、いずれも内部の金含有量には影響しないため、買取価格は変わりません。無理に磨くと傷を増やすリスクがあるため、そのまま査定に出すことをおすすめします。",
               },
               {
-                q: "「750」「417」という刻印は何ですか？",
-                a: "千分率表記です。「750」は金750/1000（75%）＝K18相当、「417」（または416）は金417/1000（41.7%）＝K10相当を意味します。海外製品に多い表記で、いずれも問題なく買取できます。",
+                q: "「750」「416」「417」という刻印は何ですか？",
+                a: "千分率表記です。「750」は金750/1000（75%）＝K18相当、「416」は金416/1000（41.6%）以上＝K10相当を意味します。「417」はK10の以前の表示です。海外製品に多い表記で、いずれも問題なく買取できます。",
               },
               {
                 q: "K18GPやK10GPの製品も買取できますか？",
@@ -349,7 +352,7 @@ export default function KinseidoKaitoriGuidePage() {
 
           <h2>まとめ</h2>
 
-          <p>金製品の買取価格は「品位×重量×当日の相場」で決まります。K18は純度75%、K10は41.7%で、<strong>K18WG・K18PGはカラーが違うだけでK18と同価格</strong>です。変色・黄ばみ・チェーン切れは減額要因になりません。</p>
+          <p>金製品の買取価格は「品位×重量×当日の相場」で決まります。K18は純度75%、K10は41.6%以上で、<strong>K18WG・K18PGはカラーが違うだけでK18と同価格</strong>です。変色・黄ばみ・チェーン切れは減額要因になりません。</p>
 
           <p>売却時のポイントは以下の3つです。</p>
 

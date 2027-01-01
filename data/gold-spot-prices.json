@@ -5,6 +5,17 @@
   "fetched_at": "2027-01-01T11:05:00.337608",
   "tanaka_published_at": "2026-12-30 09:30",
   "retanaka_ag_recycle_per_g": 130,
+  "retanaka_au_recycle_per_g": {
+    "k24": 18363,
+    "k22": 16759,
+    "k20": 15007,
+    "k18": 13382,
+    "k15": 10363,
+    "k14": 9639,
+    "k12": 8099,
+    "k10": 6596,
+    "k9": 5835
+  },
   "retanaka_published_at": "2026-12-30 09:30",
   "tanaka_official": {
     "au_buyback_per_g": 20124,

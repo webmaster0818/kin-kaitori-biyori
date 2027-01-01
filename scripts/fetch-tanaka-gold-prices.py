@@ -84,7 +84,22 @@ def fetch_retanaka_ag() -> dict:
         if not m or not pub:
             print("WARN: RE:TANAKA 銀製品リサイクル価格の表が見つかりません")
             return {}
+        # 金製品の表（id="au_price"）の品位別リサイクル価格。kinseido-kaitori-guide の冒頭で使う。
+        # 1つでも取れない品位があれば au は None（ページ側は表ごと出さない）
+        au: dict | None = None
+        j = html.find('id="au_price"')
+        if j >= 0:
+            sec = html[j:html.find("</section>", j)]
+            got = {
+                k.lower(): int(v.replace(",", ""))
+                for k, v in re.findall(r"<th>\s*(K\d{1,2})\s*</th>\s*<td[^>]*>\s*(?:&yen;|¥|￥)\s*([\d,]+)", sec)
+            }
+            if all(k in got for k in ("k24", "k22", "k18", "k14", "k10", "k9")):
+                au = got
+            else:
+                print(f"WARN: RE:TANAKA 金製品リサイクル価格の品位がそろいません: {sorted(got)}")
         return {
+            "au_per_g": au,
             "ag_per_g": int(m.group(1).replace(",", "")),
             "published_at": f"{pub.group(1)}-{int(pub.group(2)):02d}-{int(pub.group(3)):02d} {pub.group(4)}",
         }
@@ -142,6 +157,8 @@ def main():
         # RE:TANAKA 銀製品リサイクル価格（Ag800〜1000 一律・1g税込）と発表日時。silver-kaitori 冒頭で使う。
         # ⚠️ これも tanaka_official の中に入れない（同上）
         "retanaka_ag_recycle_per_g": retanaka.get("ag_per_g"),
+        # RE:TANAKA 金製品リサイクル価格（品位別・1g税込・手数料込み）。取れない日は null
+        "retanaka_au_recycle_per_g": retanaka.get("au_per_g"),
         "retanaka_published_at": retanaka.get("published_at"),
         "tanaka_official": {
             "au_buyback_per_g": prices.get("au_buyback_per_g"),
