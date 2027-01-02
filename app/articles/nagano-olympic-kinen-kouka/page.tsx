@@ -23,6 +23,12 @@ const goldValue = 15.6 * AU_B;
 const silverPure = 15 * 0.925;
 const silverValue = silverPure * AG_B;
 
+/* 古銭買取店アンティーリンクの掲示額（税込・2027-01-02 10:15 更新の表示。1/2 に robots 確認後 curl・200）。
+   比較に使う金の値は同じ日の田中貴金属の金の店頭買取価格 20,363円/g（固定の記録。毎朝の更新では変えない） */
+const SHOP_PRICE = 292300;
+const SHOP_AU = 20363;
+const SHOP_PCT = Math.round((SHOP_PRICE / (15.6 * SHOP_AU)) * 100);
+
 const ROWS = [
   { issue: "第1次", year: "平成9年", gold: "ジャンプ", silver: "アイスホッケー", wn: "スノーボード", goldPrice: "38,000円", start: "金貨申込 平成8年10月30日〜11月5日／銀貨・500円 平成9年2月7日" },
   { issue: "第2次", year: "平成9年", gold: "フィギュアスケート", silver: "バイアスロン", wn: "ボブスレー", goldPrice: "38,737円", start: "金貨申込 平成9年5月19日〜5月28日／銀貨・500円 平成9年8月7日" },
@@ -30,6 +36,7 @@ const ROWS = [
 ];
 
 const FAQS = [
+  { q: "長野オリンピック記念1万円金貨の買取価格はいくらですか？", a: `古銭買取店アンティーリンクの掲示額は292,300円です（税込・2027年1月2日10:15更新）。同じ日の田中貴金属の金の店頭買取価格で計算した金の値（15.6g）の約${SHOP_PCT}%にあたります（当サイトの計算）。第1次〜第3次で重さは同じで、買取価格は金の価格に合わせて変わります。` },
   { q: "長野オリンピックの記念硬貨は何種類ありますか？", a: "造幣局・財務省の一覧では、第1次〜第3次の3回、それぞれ10,000円金貨・5,000円銀貨・500円白銅貨の3種類が発行され、合計9種類です。金貨の裏面はりんどう、銀貨はかもしか、500円はらいちょう（いずれも長野県の県花・県獣・県鳥）です。" },
   { q: "長野オリンピック記念1万円金貨に含まれる金の値は？", a: `純金15.6gを田中貴金属の金の店頭買取価格（${pubLabel}・1g ${AU_B.toLocaleString()}円）で計算すると約${yen(goldValue)}円です。発行時の販売価格は38,000円（第1次）・38,737円（第2次・第3次）でした（当サイトの計算・買取価格そのものではありません）。` },
   { q: "5,000円銀貨は額面より高く売れますか？", a: `銀貨は銀92.5%・15gで、含まれる銀は約${silverPure.toFixed(2)}gです。田中貴金属の銀の店頭買取価格で計算すると約${yen(silverValue)}円で、${silverValue < 5000 ? "額面5,000円を下回ります" : "額面5,000円を上回ります"}（当サイトの計算）。記念貨幣としての評価は店によって異なります。` },
@@ -42,7 +49,7 @@ function Schemas() {
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gold-biyori.com/articles/" },
     { "@type": "ListItem", position: 3, name: "長野オリンピック記念硬貨の価値", item: URL },
   ] };
-  const art = { "@context": "https://schema.org", "@type": "Article", headline: TITLE, description: DESC, datePublished: "2026-12-07", dateModified: "2026-12-07",
+  const art = { "@context": "https://schema.org", "@type": "Article", headline: TITLE, description: DESC, datePublished: "2026-12-07", dateModified: "2027-01-02",
     author: { "@type": "Organization", name: "金買取びより編集部" }, publisher: { "@type": "Organization", name: "金買取びより", url: "https://gold-biyori.com" } };
   const faq = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
   return (<>
@@ -76,9 +83,9 @@ export default function NaganoOlympicKinenKoukaPage() {
       </div>
       <article className="prose">
         <h1 className="text-2xl md:text-3xl font-bold mb-2 !border-none !pb-0 !mt-0">長野オリンピック記念硬貨の価値 — 全9種の規格と、金貨・銀貨に含まれる金・銀の値</h1>
-        <p className="text-warm-gray text-sm mb-8">公開: 2026年12月7日／価格: {pubLabel}の田中貴金属の公表値（毎朝自動更新）／規格は2026年12月7日に造幣局・財務省の公式で確認</p>
+        <p className="text-warm-gray text-sm mb-8">公開: 2026年12月7日／価格: {pubLabel}の田中貴金属の公表値（毎朝自動更新）／規格（第1次の金貨・銀貨と財務省の一覧）と買取価格の例は2027年1月2日に確認</p>
 
-        <p>長野オリンピック冬季競技大会（平成10年）の記念硬貨は、第1次〜第3次の3回に分けて、<strong>10,000円金貨・5,000円銀貨・500円白銅貨</strong>の3種類ずつ、合計9種類が発行されました。価値の目安になる金属の量は種類ごとに大きく異なります。最新の田中貴金属の価格（{pubLabel}）で計算すると、1万円金貨（純金15.6g）に含まれる金の値は<strong>約{yen(goldValue)}円</strong>、5千円銀貨（銀92.5%・15g）に含まれる銀の値は<strong>約{yen(silverValue)}円</strong>です。500円白銅貨は貴金属を含みません。</p>
+        <p>長野オリンピック冬季競技大会（平成10年）の記念硬貨は、第1次〜第3次の3回に分けて、<strong>10,000円金貨・5,000円銀貨・500円白銅貨</strong>の3種類ずつ、合計9種類が発行されました。価値の目安になる金属の量は種類ごとに大きく異なります。最新の田中貴金属の価格（{pubLabel}）で計算すると、1万円金貨（純金15.6g）に含まれる金の値は<strong>約{yen(goldValue)}円</strong>、5千円銀貨（銀92.5%・15g）に含まれる銀の値は<strong>約{yen(silverValue)}円</strong>です。500円白銅貨は貴金属を含みません。<strong>1万円金貨の買取価格の例は292,300円</strong>で（古銭買取店アンティーリンクの掲示額・税込・2027年1月2日10:15更新）、同じ日の金の値の約{SHOP_PCT}%でした。</p>
 
         <h2>3種類の規格（造幣局・財務省の公式）</h2>
         <div className="table-wrapper">
@@ -92,6 +99,8 @@ export default function NaganoOlympicKinenKoukaPage() {
           </table>
         </div>
         <p className="text-sm text-warm-gray">出典: 造幣局「長野オリンピック記念（第1次〜第3次）」各貨幣のページ・財務省「記念貨幣一覧（2026.12.1現在）」（2026年12月7日確認）。金属の値は当サイトの計算（金貨＝15.6g×金の店頭買取価格、銀貨＝15g×0.925×銀の店頭買取価格）で、買取価格そのものではありません。</p>
+
+        <p>上の例の買取店は、第1次〜第3次で重さ・大きさが同じで、現在プレミアはついていないと説明しています。パックに目立つ傷や折れがある場合は1,000円、割れや欠けがある場合は2,000円を差し引くとしているため、ケースやパックに入ったまま持ち込みます（<a href="https://antylink.jp/buyinglist/13450/" target="_blank" rel="noopener noreferrer">アンティーリンク</a>・2027年1月2日確認）。</p>
 
         <h2>第1次〜第3次の図柄と発行時期</h2>
         <div className="table-wrapper">
@@ -137,6 +146,7 @@ export default function NaganoOlympicKinenKoukaPage() {
           <li>造幣局「長野オリンピック記念（第1次）10,000円金貨幣」<a href="https://www.mint.go.jp/popup/data_kinen_page28.html" target="_blank" rel="noopener noreferrer">mint.go.jp</a>・「5,000円銀貨幣」<a href="https://www.mint.go.jp/popup/data_kinen_page29.html" target="_blank" rel="noopener noreferrer">mint.go.jp</a>・「500円白銅貨幣」<a href="https://www.mint.go.jp/popup/data_kinen_page30.html" target="_blank" rel="noopener noreferrer">mint.go.jp</a>（第2次・第3次は「記念貨幣（発行データ）」<a href="https://www.mint.go.jp/coin/data/data_kinen_index.html" target="_blank" rel="noopener noreferrer">mint.go.jp</a>から各ページ）</li>
           <li>財務省「記念貨幣一覧」<a href="https://www.mof.go.jp/policy/currency/coin/commemorative_coin/kinenkaitiran.pdf" target="_blank" rel="noopener noreferrer">mof.go.jp</a></li>
           <li>e-Gov法令検索「通貨の単位及び貨幣の発行等に関する法律」<a href="https://laws.e-gov.go.jp/law/362AC0000000042" target="_blank" rel="noopener noreferrer">laws.e-gov.go.jp</a></li>
+          <li>古銭買取専門店アンティーリンク「長野オリンピック1万円金貨の買取価格」<a href="https://antylink.jp/buyinglist/13450/" target="_blank" rel="noopener noreferrer">antylink.jp</a>（2027年1月2日確認）</li>
           <li>田中貴金属工業 RE:TANAKA「お買取りができるもの／できないもの」<a href="https://gold.tanaka.co.jp/retanaka/service/" target="_blank" rel="noopener noreferrer">gold.tanaka.co.jp</a></li>
           <li>田中貴金属工業「本日の貴金属価格」<a href="https://gold.tanaka.co.jp/commodity/souba/" target="_blank" rel="noopener noreferrer">gold.tanaka.co.jp</a></li>
         </ul>

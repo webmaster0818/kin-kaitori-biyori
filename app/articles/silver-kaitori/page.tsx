@@ -52,7 +52,7 @@ const pageTitle = `シルバー（銀・SV925）の買取相場 今日1gはい�
 
 const todayFaq = {
   q: "今日のシルバー（銀）の1g買取価格はいくらですか？",
-  a: `田中貴金属の銀の店頭買取価格は1gあたり${yen2(AG_BUY)}円（税込・${agPubLabel}）、店頭小売価格は${yen2(AG_RETAIL)}円です。SV925（スターリングシルバー）は銀の含有率92.5%のため、素材としての目安は${yen2(AG_BUY)}円×92.5%＝約${yen2(AG_SV925)}円/gです。業者の買取額はここから業者ごとの条件・手数料を差し引いた額になり、製品の状態・付属品でも変わります。銀は金・プラチナに比べ1gあたりの単価が低いため、重量が多いほど有利です。`,
+  a: `田中貴金属の銀の店頭買取価格は1gあたり${yen2(AG_BUY)}円（税込・${agPubLabel}）、店頭小売価格は${yen2(AG_RETAIL)}円です。SV925（スターリングシルバー）は銀の含有率92.5%のため、素材としての目安は${yen2(AG_BUY)}円×92.5%＝約${yen2(AG_SV925)}円/gです。業者の買取額はここから業者ごとの条件・手数料を差し引いた額になり、製品の状態・付属品でも変わります。銀は金・プラチナに比べ1gあたりの単価が低いため、少量では買取額が小さくなります。`,
 };
 
 function BreadcrumbSchema() {
@@ -82,7 +82,7 @@ function FaqSchema() {
       ...(tanakaSv925Faq ? [{ "@type": "Question", name: tanakaSv925Faq.q, acceptedAnswer: { "@type": "Answer", text: tanakaSv925Faq.a } }] : []),
       { "@type": "Question", name: "「SV925」「シルバー925」とは何ですか？", acceptedAnswer: { "@type": "Answer", text: "SV925は銀を92.5%含む合金で、スターリングシルバーとも呼ばれます。純銀（Ag999）は柔らかいため、銅などを7.5%加えて強度を高めたものがSV925です。アクセサリーで最も一般的な銀の純度で、刻印は「SV925」「925」「STERLING」などがあります。" } },
       { "@type": "Question", name: "銀のアクセサリーは買取してもらえますか？", acceptedAnswer: { "@type": "Answer", text: "はい、買取可能です。ただし銀は金・プラチナに比べて1gあたりの単価が大幅に低いため、少量では買取額が小さくなります。業者によっては最低重量や手数料の条件があるため、まとめて査定に出すのがおすすめです。ブランド銀製品はブランド価値が加わることもあります。" } },
-      { "@type": "Question", name: "銀食器や銀の置物も売れますか？", acceptedAnswer: { "@type": "Answer", text: "はい、純銀（Sterling）の食器・トレー・置物なども買取対象です。重量があるため、アクセサリーより買取額が大きくなることがあります。ただし「銀メッキ（Silver Plated／EPNS表記）」は表面だけが銀のため、素材としての買取価格は大きく下がります。刻印をご確認ください。" } },
+      { "@type": "Question", name: "銀食器や銀の置物も売れますか？", acceptedAnswer: { "@type": "Answer", text: "はい、スターリングシルバー（SV925・銀92.5%）や純銀の食器・トレー・置物なども買取対象です。重量があるため、アクセサリーより買取額が大きくなることがあります。ただし「銀メッキ（Silver Plated／EPNS表記）」は表面だけが銀のため、素材としての買取価格は大きく下がります。刻印をご確認ください。" } },
       { "@type": "Question", name: "銀の刻印がない製品も買取できますか？", acceptedAnswer: { "@type": "Answer", text: "はい、刻印がなくても買取は可能です。買取業者がX線蛍光分析装置（XRF）で純度を測定してくれます。ただし銀メッキ製品や洋白（ニッケルシルバー）は銀ではないため、買取対象外または大幅減額になる場合があります。" } },
     ],
   };
@@ -112,7 +112,7 @@ function CtaBox() {
   return (
     <div className="bg-gold-bg border-2 border-accent/30 rounded-xl p-6 my-8">
       <h3 className="font-bold text-base mb-3 text-center">シルバー（銀）製品の無料査定はこちら</h3>
-      <p className="text-sm text-warm-gray text-center mb-4">銀はまとめて出すと効率的です。金・プラチナと一緒に査定すると手取りが増えます。</p>
+      <p className="text-sm text-warm-gray text-center mb-4">銀はまとめて出すと効率的です。金・プラチナの製品と一緒に査定に出せます。</p>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
         <a href="https://hikakaku.com" target="_blank" rel="noopener noreferrer nofollow" className="block bg-accent text-white text-center text-sm font-medium py-3 rounded-lg hover:bg-accent-dark transition-colors">一括査定で最高値を調べる（ヒカカク！）</a>
         <a href="https://kaitori-daikichi.jp" target="_blank" rel="noopener noreferrer nofollow" className="block bg-navy text-white text-center text-sm font-medium py-3 rounded-lg hover:bg-navy-light transition-colors">近くの店舗で査定する（買取大吉）</a>
@@ -260,7 +260,7 @@ export default function SilverKaitoriPage() {
 
         <h3>1. まとめて査定に出す</h3>
 
-        <p>銀は1gあたりの単価が金・プラチナより大幅に低いため、少量だと買取額が小さくなります。<strong>使わない銀アクセサリー・銀食器・銀貨をまとめて</strong>査定に出すと、合計重量が増えて手取りが上がります。金・プラチナ製品と一緒に出すのも効率的です。</p>
+        <p>銀は1gあたりの単価が金・プラチナより大幅に低いため、少量だと買取額が小さくなります。<strong>使わない銀アクセサリー・銀食器・銀貨をまとめて</strong>査定に出すと、最低重量の条件を満たしやすくなります（田中貴金属の RE:TANAKA は、対象の銀製品で1件あたり買取総重量10g以上）。金・プラチナ製品と一緒に出すのも効率的です。</p>
 
         <h3>2. 銀メッキと純銀を見分ける</h3>
 
@@ -311,7 +311,7 @@ export default function SilverKaitoriPage() {
             },
             {
               q: "銀食器や銀の置物も売れますか？",
-              a: "はい、純銀（Sterling）の食器・トレー・置物なども買取対象です。重量があるため、アクセサリーより買取額が大きくなることがあります。ただし「銀メッキ（Silver Plated／EPNS表記）」は表面だけが銀のため、素材としての買取価格は大きく下がります。刻印をご確認ください。",
+              a: "はい、スターリングシルバー（SV925・銀92.5%）や純銀の食器・トレー・置物なども買取対象です。重量があるため、アクセサリーより買取額が大きくなることがあります。ただし「銀メッキ（Silver Plated／EPNS表記）」は表面だけが銀のため、素材としての買取価格は大きく下がります。刻印をご確認ください。",
             },
             {
               q: "銀の刻印がない製品も買取できますか？",

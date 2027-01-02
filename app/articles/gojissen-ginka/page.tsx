@@ -20,8 +20,8 @@ const yen = (n: number) => Math.round(n).toLocaleString();
 
 /* 日本銀行 貨幣博物館「明治以降の貨幣」の五十銭銀貨（表記どおり） */
 const TYPES = [
-  { start: "明治4年（1871年）", design: "龍／旭日", d: 31.51, w: 12.5, r: 0.8, group: "竜", note: "" },
-  { start: "明治5年（1872年）", design: "龍／旭日", d: 30.9, w: 13.5, r: 0.8, group: "竜", note: "" },
+  { start: "明治4年（1871年）", design: "龍／旭日", d: 31.51, w: 12.5, r: 0.8, group: "旭日竜", note: "" },
+  { start: "明治5年（1872年）", design: "龍／旭日", d: 30.9, w: 13.5, r: 0.8, group: "旭日竜", note: "" },
   { start: "明治6年（1873年）", design: "龍／「五十銭」", d: 30.9, w: 13.5, r: 0.8, group: "竜", note: "" },
   { start: "明治30年（1897年）", design: "「五十銭」／龍", d: 30.9, w: 13.5, r: 0.8, group: "竜", note: "明治6年発行分と表裏の呼称を変更したのみ" },
   { start: "明治39年（1906年）", design: "「五十銭」／旭日", d: 27.27, w: 10.1, r: 0.8, group: "旭日", note: "" },
@@ -31,9 +31,20 @@ const ag = (t: { w: number; r: number }) => t.w * t.r;
 const ryu = ag(TYPES[2]);
 const kyoku = ag(TYPES[4]);
 const kogata = ag(TYPES[5]);
+/* 古銭買取店アンティーリンクの掲示額（税込・2027-01-02 10:15 更新の表示。1/2 に robots 確認後 curl・200）。
+   pct は同じ日の田中貴金属の銀の店頭買取価格 227.59円/g で計算した「含まれる銀の値」に対する割合（固定の記録。毎朝の更新では変えない） */
+const SHOP_DATE = "2027年1月2日";
+const SHOP_AG = 227.59;
+const SHOP = [
+  { name: "旭日竜（店の表記は明治3〜4年）", id: 11924, common: "美品 1,375円・並品 1,033円・劣品 762円", base: 1375, fine: 12.5 * 0.8, rare: "大竜（美品）25,000円" },
+  { name: "竜（明治6〜38年）", id: 11917, common: "並年 1,375円（状態問わず）", base: 1375, fine: 13.5 * 0.8, rare: "明治9年 700,000円・明治10年 350,000円・明治18年 6,000円・明治35年 3,500円（いずれも美品）、明治6年の長年 20,000円・中年 5,000円（美品）" },
+  { name: "旭日（明治39年〜）", id: 12157, common: "1,033円", base: 1033, fine: 10.1 * 0.8, rare: "掲載なし" },
+  { name: "小型・鳳凰（大正11年〜）", id: 12165, common: "並年 479円", base: 479, fine: 4.95 * 0.72, rare: "昭和13年（美品）8,000円" },
+].map((s) => ({ ...s, pct: Math.round((s.base / (s.fine * SHOP_AG)) * 100) }));
 const ichien = 27 * 0.9; // 一円銀貨（貿易一円銀）27g・銀90
 
 const FAQS = [
+  { q: "50銭銀貨の買取価格はいくらですか？", a: `古銭買取店アンティーリンクの掲示額（税込・${SHOP_DATE}10:15更新）は、竜50銭の並年が1,375円、旭日50銭が1,033円、小型50銭の並年が479円、旭日竜50銭は状態により762〜1,375円です。明治9年・明治10年の竜50銭などは別の価格で、明治9年の美品は700,000円と掲示されています。並年の価格は銀の価格に合わせて変わります。` },
   { q: "竜50銭・旭日50銭・小型50銭はどう見分けますか？", a: "日本銀行の貨幣博物館の一覧の直径で見分けられます。龍の図柄の型は30.90mm（明治4年の型は31.51mm）、明治39年の旭日の型は27.27mm、大正11年の鳳凰の型（小型）は23.50mmです。直径が約3〜4mmずつ違うため、定規でも区別できます。" },
   { q: "竜50銭銀貨に含まれる銀の値は？", a: `明治6年・明治30年の型（13.5g・銀80%）は銀約${ryu.toFixed(1)}gで、田中貴金属の銀の店頭買取価格（${pubLabel}・1g ${AG_B}円）で換算すると約${yen(ryu * AG_B)}円です（当サイトの計算・買取価格そのものではありません）。` },
   { q: "旭日50銭銀貨に含まれる銀の値は？", a: `明治39年の型（10.1g・銀80%）は銀約${kyoku.toFixed(2)}gで、同じ価格で換算すると約${yen(kyoku * AG_B)}円です（当サイトの計算）。` },
@@ -46,7 +57,7 @@ function Schemas() {
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://gold-biyori.com/articles/" },
     { "@type": "ListItem", position: 3, name: "50銭銀貨の価値", item: URL },
   ] };
-  const art = { "@context": "https://schema.org", "@type": "Article", headline: TITLE, description: DESC, datePublished: "2026-12-11", dateModified: "2026-12-11",
+  const art = { "@context": "https://schema.org", "@type": "Article", headline: TITLE, description: DESC, datePublished: "2026-12-11", dateModified: "2027-01-02",
     author: { "@type": "Organization", name: "金買取びより編集部" }, publisher: { "@type": "Organization", name: "金買取びより", url: "https://gold-biyori.com" } };
   const faq = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) };
   return (<>
@@ -80,9 +91,23 @@ export default function GojissenGinkaPage() {
       </div>
       <article className="prose">
         <h1 className="text-2xl md:text-3xl font-bold mb-2 !border-none !pb-0 !mt-0">50銭銀貨の価値 — 竜・旭日・小型の見分け方と含まれる銀の値</h1>
-        <p className="text-warm-gray text-sm mb-8">公開: 2026年12月11日／価格: {pubLabel}の田中貴金属の公表値（毎朝自動更新）／規格は2026年12月11日に日本銀行 貨幣博物館の資料で確認</p>
+        <p className="text-warm-gray text-sm mb-8">公開: 2026年12月11日／価格: {pubLabel}の田中貴金属の公表値（毎朝自動更新）／規格は日本銀行 貨幣博物館の資料、買取価格の例は2027年1月2日に確認</p>
 
-        <p>五十銭銀貨は、明治4年（1871年）から大正11年（1922年）までに発行が始まった型があり、よく使われる呼び名では<strong>竜50銭（龍の図柄）・旭日50銭（明治39年の型）・小型50銭（大正11年の鳳凰の型）</strong>に分かれます。日本銀行の貨幣博物館の一覧では、竜の型は直径30.90mm・13.5g・銀80%で、含まれる銀は約{ryu.toFixed(1)}g、最新の田中貴金属の銀の店頭買取価格（1g {AG_B}円・{pubLabel}）で換算すると<strong>約{yen(ryu * AG_B)}円</strong>です（当サイトの計算）。同じ50銭でも、型によって銀の値は2倍以上違います。</p>
+        <p>五十銭銀貨は、明治4年（1871年）から大正11年（1922年）までに発行が始まった型があり、よく使われる呼び名では<strong>旭日竜50銭（龍と旭日の図柄）・竜50銭（龍の図柄）・旭日50銭（明治39年の型）・小型50銭（大正11年の鳳凰の型）</strong>に分かれます。日本銀行の貨幣博物館の一覧では、竜の型は直径30.90mm・13.5g・銀80%で、含まれる銀は約{ryu.toFixed(1)}g、最新の田中貴金属の銀の店頭買取価格（1g {AG_B}円・{pubLabel}）で換算すると<strong>約{yen(ryu * AG_B)}円</strong>です（当サイトの計算）。同じ50銭でも、型によって銀の値は2倍以上違います。<strong>古銭買取店の掲示額の例では、ふつうの年の竜50銭が1,375円、旭日50銭が1,033円、小型50銭が479円</strong>です（アンティーリンク・税込・{SHOP_DATE}確認）。</p>
+
+        <h2>50銭銀貨の買取価格の例（古銭買取店の掲示額）</h2>
+        <div className="table-wrapper">
+          <table>
+            <thead><tr><th>種類</th><th>ふつうの年・状態</th><th>銀の値に対する割合</th><th>高く掲示されている年・型</th></tr></thead>
+            <tbody>
+              {SHOP.map((s) => (
+                <tr key={s.id}><td><a href={`https://antylink.jp/buyinglist/${s.id}/`} target="_blank" rel="noopener noreferrer">{s.name}</a></td><td>{s.common}</td><td>約{s.pct}%</td><td>{s.rare}</td></tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-warm-gray">出典: 古銭買取専門店アンティーリンク「買取価格」各ページ（税込・{SHOP_DATE}10:15更新の表示を同日に確認）。1店の掲示額の例で、ふつうの年の価格は銀の価格に合わせて変わります。割合は、同じ日の田中貴金属の銀の店頭買取価格（1g {SHOP_AG}円）で計算した「含まれる銀の値」と比べた当サイトの計算で、旭日竜は美品の価格で計算しています。</p>
+        <p>ふつうの年の掲示額は、含まれる銀の値の{Math.min(...SHOP.map((s) => s.pct))}〜{Math.max(...SHOP.map((s) => s.pct))}%でした。年号によって価格が大きく変わるため、竜50銭は<strong>明治9年・10年・18年・35年</strong>、小型は<strong>昭和13年</strong>かどうかを先に見ておくと、見積もりを比べやすくなります。</p>
 
         <h2>五十銭銀貨の型と含まれる銀（日本銀行 貨幣博物館の一覧）</h2>
         <div className="table-wrapper">
@@ -95,7 +120,7 @@ export default function GojissenGinkaPage() {
             </tbody>
           </table>
         </div>
-        <p className="text-sm text-warm-gray">出典: 日本銀行金融研究所 貨幣博物館「明治以降の貨幣（2022年8月現在）」。「呼び名」は一般的な呼び方に合わせた当サイトの分類で、一覧の名称はいずれも「五十銭銀貨」です。明治4年・5年の型は裏面が旭日ですが、表面の龍に合わせて竜に分類しています。含まれる銀＝重さ×品位、銀の値＝含まれる銀×田中貴金属の銀の店頭買取価格（当サイトの計算）で、買取価格そのものではありません。</p>
+        <p className="text-sm text-warm-gray">出典: 日本銀行金融研究所 貨幣博物館「明治以降の貨幣（2022年8月現在）」。「呼び名」は一般的な呼び方に合わせた当サイトの分類で、一覧の名称はいずれも「五十銭銀貨」です。明治4年・5年の型は、片面が龍・もう片面が旭日のため「旭日竜」としています。含まれる銀＝重さ×品位、銀の値＝含まれる銀×田中貴金属の銀の店頭買取価格（当サイトの計算）で、買取価格そのものではありません。</p>
 
         <h2>直径を測れば型が分かる</h2>
         <p>五十銭銀貨は、型が変わるたびに直径が小さくなっています。一覧の数字では、<strong>竜の型 30.90mm（明治4年の型のみ31.51mm）→ 旭日の型 27.27mm → 小型 23.50mm</strong>で、隣り合う型の差は3mm以上あります。図柄がすり減って読みにくい場合でも、定規やノギスで直径を測れば、どの型かの見当がつきます。</p>
@@ -106,9 +131,9 @@ export default function GojissenGinkaPage() {
 
         <h2>売る前に確認しておくこと</h2>
         <ul>
-          <li><strong>銀の値は下限の目安</strong>: 上の表の値は、含まれる銀を地金として評価した場合の計算です。古銭としての評価は、年号・状態によって異なり、当サイトでは扱っていません。</li>
+          <li><strong>銀の値は買取価格ではない</strong>: 上の表の値は、含まれる銀を地金として評価した場合の計算です。古銭としての評価は、年号・状態によって異なります。ふつうの年は、店の掲示額が銀の値を下回ることがあります（上の買取価格の例）。</li>
           <li><strong>地金の買取店では扱いが分かれる</strong>: 田中貴金属のRE:TANAKAは「円表記のある法定通貨」を買取できないものに挙げ、歴史的価値など貴金属以外の価値は評価しないとしています（2026年12月11日確認）。銭表記の旧貨幣の扱いは同ページに記載がないため、持ち込む前に店舗へご確認ください。</li>
-          <li><strong>型ごとに分けておく</strong>: 枚数が多い場合は、直径で竜・旭日・小型に分けて重さを量っておくと、上の表と比べられます。表面は磨かないでください。</li>
+          <li><strong>型ごとに分けておく</strong>: 枚数が多い場合は、直径で旭日竜・竜・旭日・小型に分けて重さを量っておくと、上の表と比べられます。表面は磨かないでください。</li>
         </ul>
         <p>同じ時代の銀貨は<Link href="/articles/ichien-ginka/">一円銀貨</Link>・<Link href="/articles/nijissen-ginka/">二十銭銀貨</Link>・<Link href="/articles/jussen-ginka/">10銭銀貨</Link>、銀製品全般の売り方は<Link href="/articles/silver-kaitori/">銀の買取</Link>でご説明しています。</p>
 
@@ -128,6 +153,7 @@ export default function GojissenGinkaPage() {
         <h2>出典</h2>
         <ul className="text-sm">
           <li>日本銀行金融研究所 貨幣博物館「明治以降の貨幣（2022年8月現在）」<a href="https://www.imes.boj.or.jp/cm/history/haifu/mod/meijiiko_kahei.pdf" target="_blank" rel="noopener noreferrer">imes.boj.or.jp</a></li>
+          <li>古銭買取専門店アンティーリンク「旭日竜50銭銀貨の買取価格」<a href="https://antylink.jp/buyinglist/11924/" target="_blank" rel="noopener noreferrer">antylink.jp</a>ほか各種類のページ（2027年1月2日確認）</li>
           <li>田中貴金属工業 RE:TANAKA「お買取りができるもの／できないもの」<a href="https://gold.tanaka.co.jp/retanaka/service/" target="_blank" rel="noopener noreferrer">gold.tanaka.co.jp</a></li>
           <li>田中貴金属工業「本日の貴金属価格」<a href="https://gold.tanaka.co.jp/commodity/souba/" target="_blank" rel="noopener noreferrer">gold.tanaka.co.jp</a></li>
         </ul>
