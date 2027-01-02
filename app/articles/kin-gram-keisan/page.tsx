@@ -83,7 +83,7 @@ export default function KinGramKeisanPage() {
       <article className="prose">
         <h1 className="text-2xl md:text-3xl font-bold mb-2 !border-none !pb-0 !mt-0">【2026年最新】金買取の価格はこう決まる</h1>
         <p className="text-warm-gray text-sm mb-8">最終更新: {priceDateJa}（相場は毎朝自動更新）</p>
-        <p>金の買取価格は「1gあたりの買取単価 × 重量」で決まります。純度ごとの単価を知れば、自分でも概算できます。</p>
+        <p>金の買取価格は「1gあたりの買取単価 × 重量」で決まります。純度ごとの単価を知れば、自分でも概算できます。1gや3gなど少量の金を売る場合の条件は<Link href="/articles/kin-nangram-kara-kaitori/">金の買取は何グラムから</Link>でご説明しています。</p>
         <h2>ポイント</h2>
         <ul>
           <li>買取額＝1gあたり単価×重量が基本</li>

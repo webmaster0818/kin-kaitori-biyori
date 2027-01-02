@@ -171,7 +171,7 @@ export default function KeisankiPage() {
             ))}
           </div>
           <p className="text-sm text-warm-gray mt-4">
-            日々の相場推移は<Link href="/souba-dashboard/" className="text-accent-dark font-medium underline">金相場ダッシュボード</Link>、計算の仕組みは<Link href="/articles/kin-gram-keisan/" className="text-accent-dark font-medium underline">金買取の価格の決まり方</Link>にてご確認いただけます。
+            日々の相場推移は<Link href="/souba-dashboard/" className="text-accent-dark font-medium underline">金相場ダッシュボード</Link>、計算の仕組みは<Link href="/articles/kin-gram-keisan/" className="text-accent-dark font-medium underline">金買取の価格の決まり方</Link>にてご確認いただけます。数グラムの金を売れる条件と地金の手数料は<Link href="/articles/kin-nangram-kara-kaitori/" className="text-accent-dark font-medium underline">金の買取は何グラムから</Link>に掲載しています。
           </p>
         </section>
 
