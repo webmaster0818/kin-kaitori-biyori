@@ -137,11 +137,19 @@ export default function KinNecklaceKaitoriPage() {
 
         <h2>金ネックレスの買取相場一覧（目安・毎日変動）</h2>
 
-        <p>金ネックレスの買取価格は<strong>「純度（K24/K18/K14など）」×「重量（g）」</strong>で決まります。2026年現在の1gあたりの買取目安は以下のとおりです。</p>
+        <p>金ネックレスの買取価格は<strong>「純度（K24/K18/K14など）」×「重量（g）」</strong>で決まります。現在の1gあたりの買取目安は以下のとおりです。</p>
 
         <div className="table-wrapper">
-          
+          <table>
+            <thead><tr><th>純度</th><th>1gあたりの目安（{GP_DATE}時点）</th></tr></thead>
+            <tbody>
+              {["k24", "k22", "k18", "k14", "k10"].map((k) => (
+                <tr key={k}><td>{k.toUpperCase()}</td><td>約{Math.round(_GP[k]).toLocaleString()}円</td></tr>
+              ))}
+            </tbody>
+          </table>
         </div>
+        <p className="text-xs text-warm-gray">田中貴金属の公表値をもとに純度換算した目安（毎朝自動更新）。</p>
 
         <p>正確な重量は<strong>デジタルスケール（0.1g単位）</strong>で測定するのが最も確実です。自宅にスケールがない場合は、買取業者の店頭で正確に計量してもらえます。</p>
 

@@ -33,7 +33,7 @@ function ArticleSchema() {
     headline: "【2026年最新】梅田の金買取おすすめ｜大阪駅周辺の主要店舗と相場比較",
     description: "梅田・大阪駅周辺で金を高く売るための業者比較。JR大阪駅・阪急梅田・地下街の主要店舗、相場、出張・宅配の選び方を解説。",
     datePublished: "2026-05-18",
-    dateModified: "2026-10-12",
+    dateModified: "2027-01-02",
     author: {
       "@type": "Organization",
       name: "金買取びより編集部",
@@ -57,10 +57,10 @@ function FaqSchema() {
     "@type": "FAQPage",
     mainEntity: [
       { "@type": "Question", name: "梅田と心斎橋、どちらが高く売れる？", acceptedAnswer: { "@type": "Answer", text: "業者ごとに得意分野や査定基準が異なるため、エリアで一概には言えません。梅田・心斎橋の両方で見積もりを取って比較するのがおすすめです。" } },
-      { "@type": "Question", name: "梅田の買取店は何時まで営業？", acceptedAnswer: { "@type": "Answer", text: "店によって異なります。公式で確認できた梅田の3店では、ゴールドプラザ 大阪梅田本店が19時、大黒屋ブランド館 梅田店が19時30分、なんぼや 梅田本店が21時（最終受付20時30分）までです（2026年10月12日確認）。" } },
-      { "@type": "Question", name: "梅田から出張買取は呼べる？", acceptedAnswer: { "@type": "Answer", text: "可能。ウリエルは公式の出張対応エリアに大阪府を含めています（一部対応できない市町村あり）。大阪に本社がある福ちゃんも出張買取を行っていますが、対応地域は公式サイトに記載がないため、申し込み時にご確認ください。" } },
-      { "@type": "Question", name: "梅田で土日に利用できる店舗はありますか？", acceptedAnswer: { "@type": "Answer", text: "なんぼや 梅田本店（定休日なし）と大黒屋ブランド館 梅田店（年中無休・年末年始を除く）は土日も営業しています。ゴールドプラザ 大阪梅田本店は公式の店舗ページに定休日の記載がないため、来店前にご確認ください（2026年10月12日確認）。" } },
-      { "@type": "Question", name: "地下街の業者と地上の業者の差は？", acceptedAnswer: { "@type": "Answer", text: "地下街は梅田駅から直結でアクセス良好、地上は店舗が広く落ち着いて査定可。" } },
+      { "@type": "Question", name: "梅田の買取店は何時まで営業？", acceptedAnswer: { "@type": "Answer", text: "店によって異なります。通常の営業は、バイセルの3店が19時、大黒屋ブランド館 梅田店が19時30分までです（2027年1月2日確認）。ゴールドプラザ 大阪梅田本店は19時、なんぼや 梅田本店は21時（最終受付20時30分）までです（2026年10月12日確認）。" } },
+      { "@type": "Question", name: "梅田から出張買取は呼べる？", acceptedAnswer: { "@type": "Answer", text: "可能。ウリエルは公式の出張対応エリアに大阪府を含めています（一部対応できない市町村あり）。福ちゃんも、当日に訪問する「即日出張買取」の対象地域に大阪府全域を挙げています（予約状況により当日の訪問が難しい場合あり。いずれも2027年1月2日確認）。" } },
+      { "@type": "Question", name: "梅田で土日に利用できる店舗はありますか？", acceptedAnswer: { "@type": "Answer", text: "大黒屋ブランド館 梅田店（年中無休・年末年始を除く。2027年1月2日確認）となんぼや 梅田本店（定休日なし。2026年10月12日確認）は土日も営業しています。バイセル エキマルシェ大阪クロスト店も定休日なしと案内しています（2027年1月2日確認）。ゴールドプラザ 大阪梅田本店とバイセルの残り2店は、公式の店舗ページに曜日の定休日の記載がないため、来店前にご確認ください。" } },
+      { "@type": "Question", name: "地下街の業者と地上の業者の差は？", acceptedAnswer: { "@type": "Answer", text: "地下街か地上かによる査定額の差は、各社の公式サイトには記載がありません。掲載店舗の階数は、大黒屋ブランド館 梅田店とバイセル 梅田第1ビル店が1階、バイセル エキマルシェ大阪クロスト店が地下1階、なんぼや 梅田本店が地下2階、バイセル 梅田阪急17番街店が5階、ゴールドプラザ 大阪梅田本店が8階です。" } },
     ],
   };
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqData) }} />;
@@ -116,24 +116,27 @@ export default function Page() {
           <p className="text-warm-gray text-sm mb-8">最終更新: {priceDateJa}（相場は毎朝自動更新）</p>
 
 
-          <p>梅田エリア（大阪駅・阪急梅田・阪神梅田）は関西最大の商業地区。買取業者の競争が激しく、<strong>相見積もりで高値が出やすい</strong>地域です。</p>
+          <p>梅田エリア（大阪駅・阪急梅田・阪神梅田）で金を売れる店舗の所在地と営業時間を、各社の公式サイトの記載にもとづいて整理しました。買取額は業者によって異なるため、<strong>複数の店舗で見積もりを取って比較する</strong>ことをおすすめします。</p>
 
           <h2>1. 梅田エリアの金買取事情</h2>
-          <p>大阪府の人口880万人の経済中心地。福ちゃん本社所在地、大手買取業者の関西本店が集中。</p>
+          <p>当ページには、JR大阪駅・梅田駅周辺の6店舗（大黒屋ブランド館・なんぼや・ゴールドプラザが各1店、バイセルが3店）を掲載しています。福ちゃんの梅田店は、現在「バイセル 梅田第1ビル店」として営業しています（福ちゃん公式の店舗一覧、2027年1月2日確認）。</p>
 
           <h2>2. 梅田の主要金買取店</h2>
           <ul>
-            <li><strong>福ちゃん</strong>: 本社は大阪市東成区（運営 株式会社REGATE）。公式の店舗一覧は全国11店舗で、大阪府内は豊中店（2026年10月11日確認。梅田に店舗はなし）</li>
-            <li><strong>大黒屋ブランド館 梅田店</strong>: 大阪市北区芝田2-2-4 合同屋ビル1F（地下鉄梅田駅5番出口より徒歩2分・阪急大阪梅田駅 茶屋町口より徒歩3分）。10:30〜19:30、年中無休（年末年始を除く）。質預かり・買取の店で、金・プラチナ・記念金貨も取り扱い</li>
+            <li><strong>福ちゃん</strong>: 本社は大阪市東成区（運営 株式会社REGATE）。公式の店舗一覧で「福ちゃん」として営業しているのは9店舗で、大阪府内は豊中店のみ（2027年1月2日確認）。旧・梅田店と旧・心斎橋店は、現在「バイセル」として営業</li>
+            <li><strong>バイセル 梅田第1ビル店</strong>（旧・福ちゃん 梅田店）: 大阪市北区梅田1-3-1 大阪駅前第一ビル1F（JR大阪駅より徒歩約4分）。10:00〜19:00（入居施設の営業時間に準じる）。年末年始は2026年12月29日〜2027年1月3日が休業</li>
+            <li><strong>バイセル 梅田阪急17番街店</strong>: 大阪市北区芝田1-1-4 阪急17番街5F（JR大阪駅 御堂筋口から徒歩6分）。10:00〜19:00（入居施設の営業時間に準じる）。年末年始は2026年12月29日〜2027年1月3日が休業</li>
+            <li><strong>バイセル エキマルシェ大阪クロスト店</strong>: 大阪市北区梅田3-1-1 JR大阪駅内クロスト B1F。10:00〜19:00、定休日なし（2027年1月1日は休業）</li>
+            <li><strong>大黒屋ブランド館 梅田店</strong>: 大阪市北区芝田2-2-4 合同屋ビル1F（地下鉄梅田駅5番出口より徒歩2分・阪急大阪梅田駅 茶屋町口より徒歩3分）。10:30〜19:30、年中無休（年末年始を除く）。質預かり・買取の店で、金・プラチナ・記念金貨も取り扱い。完全個室の査定ブースあり</li>
             <li><strong>なんぼや 梅田本店</strong>: 大阪市北区茶屋町1-27 ABC-MART梅田ビルB2F。10:00〜21:00（最終受付20:30）、定休日なし。ブランド品のほか金・貴金属も買取</li>
-            <li><strong>ゴールドプラザ 大阪梅田本店</strong>: 大阪市北区梅田1-12-17 JRE梅田スクエアビル8F（JR大阪駅から徒歩3分）。10:00〜19:00（定休日は公式の店舗ページに記載なし）。金・プラチナ・ダイヤ・宝石のほか、ブランド品・時計も買取</li>
+            <li><strong>ゴールドプラザ 大阪梅田本店</strong>: 大阪市北区梅田1-12-17 JRE梅田スクエアビル8F（JR大阪駅 中央口より徒歩5分）。10:00〜19:00（2026年10月12日確認）。2026年12月30日〜2027年1月3日は休業で、年始の営業は1月4日からの予定（2027年1月2日確認）。金・プラチナ・ダイヤ・宝石のほか、ブランド品・時計も買取</li>
           </ul>
-          <p>ジュエルカフェは公式の店舗一覧で大阪府内が堺市・富田林市の2店舗のみで、梅田に店舗はありません。</p>
-          <p className="text-xs text-warm-gray">出典：<a href="https://shichi.e-daikoku.com/shop/umeda/" target="_blank" rel="noopener noreferrer nofollow">大黒屋ブランド館 梅田店</a>／<a href="https://nanboya.com/shop/osaka/umeda-brandshop/" target="_blank" rel="noopener noreferrer nofollow">なんぼや 梅田本店</a>／<a href="https://goldplaza.jp/shop/osaka/" target="_blank" rel="noopener noreferrer nofollow">ゴールドプラザ 大阪梅田本店</a>／<a href="https://www.jewel-cafe.jp/shop/" target="_blank" rel="noopener noreferrer nofollow">ジュエルカフェ 店舗案内</a>（いずれも2026年10月12日確認）</p>
+          <p>ジュエルカフェは公式の店舗一覧で大阪府内が堺市・富田林市の2店舗のみで、梅田に店舗はありません（2026年10月12日確認）。</p>
+          <p className="text-xs text-warm-gray">出典：<a href="https://shichi.e-daikoku.com/shop/umeda/" target="_blank" rel="noopener noreferrer nofollow">大黒屋ブランド館 梅田店</a>／<a href="https://nanboya.com/shop/osaka/umeda-brandshop/" target="_blank" rel="noopener noreferrer nofollow">なんぼや 梅田本店</a>／<a href="https://goldplaza.jp/shop/osaka" target="_blank" rel="noopener noreferrer nofollow">ゴールドプラザ 大阪梅田本店</a>／<a href="https://buysell-kaitori.com/store/umeda-daiichibiru/" target="_blank" rel="noopener noreferrer nofollow">バイセル 梅田第1ビル店</a>・<a href="https://buysell-kaitori.com/store/umeda-hankyu17bangai/" target="_blank" rel="noopener noreferrer nofollow">梅田阪急17番街店</a>／<a href="https://www.fuku-chan.info/store/" target="_blank" rel="noopener noreferrer nofollow">福ちゃん 店舗一覧</a>／<a href="https://www.fuku-chan.info/shuccho/sokujitu/" target="_blank" rel="noopener noreferrer nofollow">同 即日出張買取</a>／<a href="https://www.jewel-cafe.jp/shop/" target="_blank" rel="noopener noreferrer nofollow">ジュエルカフェ 店舗案内</a>（なんぼや・ジュエルカフェは2026年10月12日確認、ほかは2027年1月2日確認）</p>
 
           <h2>3. 梅田で高く売る5つのコツ</h2>
           <ol>
-            <li>福ちゃん（地元本社）+全国大手の両方で見積もり</li>
+            <li>梅田駅周辺の複数の店舗で見積もりを取る</li>
             <li>梅田・心斎橋・難波エリアで広く比較</li>
             <li>金相場の高い日を狙う</li>
             <li>付属品を揃える</li>
@@ -150,19 +153,19 @@ export default function Page() {
 </details>
 <details className="border-b border-warm-border py-4 group not-prose">
   <summary className="font-bold cursor-pointer flex justify-between items-center"><span>梅田の買取店は何時まで営業？</span><span className="text-2xl ml-4 group-open:rotate-45 transition-transform">+</span></summary>
-  <p className="mt-3 text-sm leading-relaxed">店によって異なります。公式で確認できた梅田の3店では、ゴールドプラザ 大阪梅田本店が19時、大黒屋ブランド館 梅田店が19時30分、なんぼや 梅田本店が21時（最終受付20時30分）までです（2026年10月12日確認）。</p>
+  <p className="mt-3 text-sm leading-relaxed">店によって異なります。通常の営業は、バイセルの3店が19時、大黒屋ブランド館 梅田店が19時30分までです（2027年1月2日確認）。ゴールドプラザ 大阪梅田本店は19時、なんぼや 梅田本店は21時（最終受付20時30分）までです（2026年10月12日確認）。</p>
 </details>
 <details className="border-b border-warm-border py-4 group not-prose">
   <summary className="font-bold cursor-pointer flex justify-between items-center"><span>梅田から出張買取は呼べる？</span><span className="text-2xl ml-4 group-open:rotate-45 transition-transform">+</span></summary>
-  <p className="mt-3 text-sm leading-relaxed">可能。ウリエルは公式の出張対応エリアに大阪府を含めています（一部対応できない市町村あり）。大阪に本社がある福ちゃんも出張買取を行っていますが、対応地域は公式サイトに記載がないため、申し込み時にご確認ください。</p>
+  <p className="mt-3 text-sm leading-relaxed">可能。ウリエルは公式の出張対応エリアに大阪府を含めています（一部対応できない市町村あり）。福ちゃんも、当日に訪問する「即日出張買取」の対象地域に大阪府全域を挙げています（予約状況により当日の訪問が難しい場合あり。いずれも2027年1月2日確認）。</p>
 </details>
 <details className="border-b border-warm-border py-4 group not-prose">
   <summary className="font-bold cursor-pointer flex justify-between items-center"><span>梅田で土日に利用できる店舗はありますか？</span><span className="text-2xl ml-4 group-open:rotate-45 transition-transform">+</span></summary>
-  <p className="mt-3 text-sm leading-relaxed">なんぼや 梅田本店（定休日なし）と大黒屋ブランド館 梅田店（年中無休・年末年始を除く）は土日も営業しています。ゴールドプラザ 大阪梅田本店は公式の店舗ページに定休日の記載がないため、来店前にご確認ください（2026年10月12日確認）。</p>
+  <p className="mt-3 text-sm leading-relaxed">大黒屋ブランド館 梅田店（年中無休・年末年始を除く。2027年1月2日確認）となんぼや 梅田本店（定休日なし。2026年10月12日確認）は土日も営業しています。バイセル エキマルシェ大阪クロスト店も定休日なしと案内しています（2027年1月2日確認）。ゴールドプラザ 大阪梅田本店とバイセルの残り2店は、公式の店舗ページに曜日の定休日の記載がないため、来店前にご確認ください。</p>
 </details>
 <details className="border-b border-warm-border py-4 group not-prose">
   <summary className="font-bold cursor-pointer flex justify-between items-center"><span>地下街の業者と地上の業者の差は？</span><span className="text-2xl ml-4 group-open:rotate-45 transition-transform">+</span></summary>
-  <p className="mt-3 text-sm leading-relaxed">地下街は梅田駅から直結でアクセス良好、地上は店舗が広く落ち着いて査定可。</p>
+  <p className="mt-3 text-sm leading-relaxed">地下街か地上かによる査定額の差は、各社の公式サイトには記載がありません。掲載店舗の階数は、大黒屋ブランド館 梅田店とバイセル 梅田第1ビル店が1階、バイセル エキマルシェ大阪クロスト店が地下1階、なんぼや 梅田本店が地下2階、バイセル 梅田阪急17番街店が5階、ゴールドプラザ 大阪梅田本店が8階です。</p>
 </details>
 
           <GoldPriceTrend />

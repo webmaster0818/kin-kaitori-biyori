@@ -212,7 +212,7 @@ export default function PlatinumKaitoriPage() {
 
           <p>海外のハイブランド（カルティエ、ティファニー、ハリーウィンストンなど）では<strong>Pt950</strong>が主流です。</p>
 
-          <h3>プラチナ価格の推移（2020年〜2026年）</h3>
+          <h3>プラチナ価格の推移（2020年〜{goldData.date.slice(0, 4)}年）</h3>
 
           <div className="table-wrapper">
             <table>
@@ -230,7 +230,8 @@ export default function PlatinumKaitoriPage() {
                 <tr><td>2023年</td><td>約4,200円</td><td>+10.5%</td></tr>
                 <tr><td>2024年</td><td>約4,600円</td><td>+9.5%</td></tr>
                 <tr><td>2025年</td><td>約5,000円</td><td>+8.7%</td></tr>
-                <tr><td>2026年（{LP_DATE}時点）</td><td>約{LP_PT}円</td><td>—</td></tr>
+                <tr><td>2026年（12月30日時点）</td><td>約7,709円</td><td>—</td></tr>
+                <tr><td>{goldData.date.slice(0, 4)}年（{LP_DATE}時点）</td><td>約{LP_PT}円</td><td>—</td></tr>
               </tbody>
             </table>
           </div>

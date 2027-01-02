@@ -242,7 +242,7 @@ export default function KinTakakuUruPage() {
           <li><strong>インフレが進んでいるとき：</strong>通貨の価値が下がると、実物資産である金の需要が高まる</li>
         </ul>
 
-        <h3>2026年現在の状況</h3>
+        <h3>現在の状況</h3>
 
         <p>{LP_DATE}時点、金価格は歴史的な高値圏にあります。K24（純金）は1gあたり約{LP_K24}円前後で推移しており（田中貴金属の公表値をもとに純度換算した目安・毎朝自動更新）、<strong>10年前（約4,400円）の3倍以上</strong>です。多くのアナリストは高止まりを予想していますが、短期的に相場が下落する可能性もあります。</p>
 
@@ -495,7 +495,7 @@ export default function KinTakakuUruPage() {
 
         <ol>
           <li><strong>複数業者に相見積もりを取る</strong>（最も重要。一括査定が効率的）</li>
-          <li><strong>相場が高いタイミングで売る</strong>（2026年現在は歴史的高値圏）</li>
+          <li><strong>相場が高いタイミングで売る</strong>（現在の相場は「コツ2」をご覧ください）</li>
           <li><strong>付属品・保証書を揃える</strong>（ブランド品は特に重要）</li>
           <li><strong>純度・重量を事前に確認する</strong>（概算額を把握して交渉力アップ）</li>
           <li><strong>信頼できる業者を選ぶ</strong>（査定無料・内訳説明・古物商許可）</li>

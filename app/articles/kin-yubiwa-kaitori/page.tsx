@@ -146,10 +146,6 @@ export default function KinYubiwaKaitoriPage() {
 
         <p>金の指輪の買取価格は、ネックレスと同様に<strong>「素材の純度」×「重量」</strong>で算出されます。</p>
 
-        <div className="table-wrapper">
-          
-        </div>
-
         <p>メンズの印台リングは<strong>10〜30gと重量がある</strong>ため、K18であれば10万円以上の高額買取が期待できます。逆にK10のピンキーリングは1〜3gと軽いため、1本の買取額は約{_gy(_GP.k10 * 1)}〜{_gy(_GP.k10 * 3)}円（{GP_DATE}時点の目安）です。</p>
 
         <h2>結婚指輪・婚約指輪の買取</h2>
@@ -171,10 +167,6 @@ export default function KinYubiwaKaitoriPage() {
         <h3>ブランドリングの高額買取</h3>
 
         <p>ブランドリングは<strong>金属 + 宝石 + ブランド価値</strong>のトリプルで評価されます。人気ブランドの定番モデルは、金の素材価値だけの査定と比べて<strong>2〜5倍以上</strong>の買取価格になることも珍しくありません。</p>
-
-        <div className="table-wrapper">
-          
-        </div>
 
         <p>ブランドリングを売る場合は、<strong>金買取専門店とブランド買取専門店の両方に見積もりを取る</strong>ことをおすすめします。金の素材価値だけを見る業者では、ブランドの付加価値が評価されず損をする可能性があります。</p>
 
